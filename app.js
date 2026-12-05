@@ -199,6 +199,7 @@ const SERVICES = [
   {n:"ولي أمر",d:"مدرسة ابنك + شكوى أو رسالة",h:"#/role/parent",ic:"👪",pub:1,kw:"ولي امر اولياء شكوى رسالة"},
   {n:"مدرسة / معلم",d:"أدوات المعلم والمدرسة ورفع الملفات",h:"#/role/school",ic:"🏫",pub:1,kw:"معلم مدرسة رفع ملفات مذكرة"},
   {n:"دليل المدارس",d:"كل مدارس الإدارة بالمرحلة والنوعية ومدير المدرسة",h:"#/directory",ic:"🏫",pub:1,kw:"دليل مدارس مدرسة مدير تليفون مرحلة نوعية حكومي خاص تجريبي مجتمعي"},
+  {n:"دورات مجانية",d:"دورات عربية مجانية بلينك اشتراك مباشر — للطلبة والمدرسين",h:"#/free",ic:"🎓",pub:1,kw:"دورات مجانية كورس تعلم شهادة طلبة مدرسين"},
   {n:"الدورات المتاحة",d:"دورات ومواعيد وأماكن",h:"#/courses",ic:"🎫",pub:1,kw:"دورات دورة تدريب حجز مواعيد"},
   {n:"احجز حصتك",d:"طلب حجز في دورة برقم متابعة",h:"#/book",ic:"📝",pub:1,kw:"حجز حصتك طلب دورة"},
   {n:"الدورات الخاصة",d:"اطلب دورة خاصة لمدرستك",h:"#/private",ic:"🏫",pub:1,kw:"دورة خاصة مدارس جهة"},
@@ -663,6 +664,51 @@ function dirCard(s){
    <p>📞 ${ok?`<a href="tel:${esc(ph)}">${esc(ph)}</a> · <a href="${esc(w)}" target="_blank" rel="noopener">واتساب</a>`:"—"}</p>
   </div>`;
 }
+let FREE=null;
+async function freeList(){
+  if(FREE) return FREE;
+  try{
+    const r=await fetch("free-courses.json?v="+Math.floor(Date.now()/600000),{cache:"default"});
+    const d=await r.json();
+    FREE = (d.items||[]);
+  }catch(e){ FREE=[]; }
+  return FREE;
+}
+function freeCard(c){
+  const st=c.status==="ok";
+  return `<div class="box dcard">
+   <div class="dhead"><b>${esc(c.title)}</b><span class="tag">${esc(c.category||"")}</span></div>
+   <p class="muted">${esc(c.provider||"")}${c.cert?' · <span class="tag ok">شهادة مجانية</span>':""}</p>
+   <p>${st?`<a class="btn" href="${esc(c.url)}" target="_blank" rel="noopener">اشترك</a>`:`<span class="muted">مش متاح دلوقتي</span>`}</p>
+  </div>`;
+}
+async function freePage(){
+  pageShell("🎓 دورات مجانية","دورات مجانية",`<div class="box">
+   <p class="muted">دورات عربية مجانية من منصات معروفة، وكل كارت فيه لينك الاشتراك المباشر. اللينكات بتتفحص كل يوم.</p>
+   <div class="drow">
+    <button class="btn sm fa" data-a="all" type="button">الكل</button>
+    <button class="btn sm off fa" data-a="students" type="button">للطلبة</button>
+    <button class="btn sm off fa" data-a="teachers" type="button">للمدرسين</button>
+   </div>
+   <div id="fc" class="muted">جاري التحميل...</div>
+  </div>
+  <div id="fr" class="grid dgrid"></div>`);
+  const items = await freeList();
+  let aud="all";
+  const out=document.getElementById("fr"), cnt=document.getElementById("fc");
+  const draw=()=>{
+    const list = items.filter(c=> aud==="all" ? true : (c.audience||[]).indexOf(aud)>=0);
+    cnt.textContent = list.length+" دورة";
+    out.innerHTML = list.map(freeCard).join("") || '<div class="box">مفيش دورات في التبويب ده دلوقتي.</div>';
+  };
+  document.querySelectorAll(".fa").forEach(b=>{
+    b.onclick=()=>{ aud=b.getAttribute("data-a");
+      document.querySelectorAll(".fa").forEach(x=>{x.classList.add("off");});
+      b.classList.remove("off"); draw(); };
+  });
+  draw();
+}
+
 async function directoryPage(){
   pageShell("🏫 دليل المدارس","دليل المدارس",`<div class="box">
    <input id="dq" type="search" placeholder="🔎 ابحث باسم المدرسة أو المدير">
@@ -1092,6 +1138,7 @@ function route(){
   if(h[0]==="complaint") return complaintPage(h[1]);
   if(h[0]==="track") return trackPage();
   if(h[0]==="directory") return directoryPage();
+  if(h[0]==="free") return freePage();
   if(h[0]==="courses") return coursesPage();
   if(h[0]==="book") return bookPage(h[1]);
   if(h[0]==="private") return privatePage();

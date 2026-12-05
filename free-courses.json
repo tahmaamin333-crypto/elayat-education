@@ -1,0 +1,126 @@
+{
+ "generatedAt": "2026-12-05T13:33:10Z",
+ "source": "free-arabic-courses",
+ "counts": {
+  "total": 9
+ },
+ "items": [
+  {
+   "id": "f-bccbead7",
+   "title": "مهارات التفاوض المهني",
+   "provider": "رواق",
+   "url": "https://rwaq.org/course/a/",
+   "category": "أخرى",
+   "audience": [
+    "students"
+   ],
+   "cert": null,
+   "status": "ok",
+   "checkedAt": "2026-12-05T13:33:10Z"
+  },
+  {
+   "id": "f-c89af3b2",
+   "title": "التجارة الإلكترونية",
+   "provider": "رواق",
+   "url": "https://rwaq.org/course/course-v1-rwaq-206-2022/",
+   "category": "أخرى",
+   "audience": [
+    "students"
+   ],
+   "cert": null,
+   "status": "ok",
+   "checkedAt": "2026-12-05T13:33:10Z"
+  },
+  {
+   "id": "f-8fc15f42",
+   "title": "التخطيط الاستراتيجي الشخصي",
+   "provider": "رواق",
+   "url": "https://rwaq.org/course/b/",
+   "category": "أخرى",
+   "audience": [
+    "students"
+   ],
+   "cert": null,
+   "status": "ok",
+   "checkedAt": "2026-12-05T13:33:10Z"
+  },
+  {
+   "id": "f-6fdce876",
+   "title": "التدبير الإداري المرتكز على النتائج",
+   "provider": "رواق",
+   "url": "https://rwaq.org/course/riyali-4/",
+   "category": "أخرى",
+   "audience": [
+    "students"
+   ],
+   "cert": null,
+   "status": "ok",
+   "checkedAt": "2026-12-05T13:33:10Z"
+  },
+  {
+   "id": "f-279f65bf",
+   "title": "الترويج الذاتي على منصات التواصل الاجتماعي",
+   "provider": "رواق",
+   "url": "https://rwaq.org/course/financialsustainability/",
+   "category": "مهارات وإدارة",
+   "audience": [
+    "students"
+   ],
+   "cert": null,
+   "status": "ok",
+   "checkedAt": "2026-12-05T13:33:10Z"
+  },
+  {
+   "id": "f-5aa29cef",
+   "title": "التصنيع بإستخدام الطباعة ثلاثية الأبعاد",
+   "provider": "رواق",
+   "url": "https://rwaq.org/course/course-v1-rwaq-125-2022/",
+   "category": "أخرى",
+   "audience": [
+    "students"
+   ],
+   "cert": null,
+   "status": "ok",
+   "checkedAt": "2026-12-05T13:33:10Z"
+  },
+  {
+   "id": "f-6ea0d962",
+   "title": "السلامة والصحة المهنية",
+   "provider": "رواق",
+   "url": "https://rwaq.org/course/course-v1-rwaq-012-2025/",
+   "category": "أخرى",
+   "audience": [
+    "students"
+   ],
+   "cert": null,
+   "status": "ok",
+   "checkedAt": "2026-12-05T13:33:10Z"
+  },
+  {
+   "id": "f-45c8ca7d",
+   "title": "العلاقات العامة ومهارات الاتصال",
+   "provider": "رواق",
+   "url": "https://rwaq.org/course/hackercertification/",
+   "category": "أخرى",
+   "audience": [
+    "students"
+   ],
+   "cert": null,
+   "status": "ok",
+   "checkedAt": "2026-12-05T13:33:10Z"
+  },
+  {
+   "id": "f-19c806e0",
+   "title": "العمليات الرشيقة Lean Operations",
+   "provider": "رواق",
+   "url": "https://rwaq.org/course/islamic_legislation/",
+   "category": "أخرى",
+   "audience": [
+    "students"
+   ],
+   "cert": null,
+   "status": "ok",
+   "checkedAt": "2026-12-05T13:33:10Z"
+  }
+ ]
+}
