@@ -1,0 +1,266 @@
+{
+ "generatedAt": "2026-12-04T23:01:30.518Z",
+ "note": "مذكرات وملخصات ومراجعات للطلبة. كل مذكرة بتفتح على صفحتها عند المصدر الأصلي، والموقع مش بيستضيف نسخة منها.",
+ "total": 16,
+ "byStage": {
+  "إعدادي": {
+   "total": 11,
+   "grades": {
+    "1": 2,
+    "2": 2,
+    "3": 7
+   }
+  },
+  "ثانوي": {
+   "total": 2,
+   "grades": {
+    "?": 2
+   }
+  },
+  "غير محدد": {
+   "total": 3,
+   "grades": {
+    "4": 2,
+    "5": 1
+   }
+  }
+ },
+ "sources": [
+  {
+   "url": "https://mozkrat.com/grade/primary-2",
+   "note": "مذكرات - صفحة صف",
+   "status": "unreachable",
+   "found": 0
+  },
+  {
+   "url": "https://mozkrat.com/grade/primary-5",
+   "note": "مذكرات - صفحة صف",
+   "status": "unreachable",
+   "found": 0
+  },
+  {
+   "url": "https://mozkrat.com/grade/prep-2",
+   "note": "مذكرات - صفحة صف",
+   "status": "unreachable",
+   "found": 0
+  },
+  {
+   "url": "https://mozkrat.com/grade/secondary-2",
+   "note": "مذكرات - صفحة صف",
+   "status": "unreachable",
+   "found": 0
+  },
+  {
+   "url": "https://mozakira.com/",
+   "note": "مذكرة",
+   "status": "ok",
+   "found": 3
+  },
+  {
+   "url": "https://www.zakrooly.com/",
+   "note": "ذاكرولي",
+   "status": "ok",
+   "found": 4
+  },
+  {
+   "url": "https://www.ktateeb.com/",
+   "note": "كتاتيب",
+   "status": "ok",
+   "found": 9
+  }
+ ],
+ "items": [
+  {
+   "title": "بالاجابات .. امتحانات شهر نوفمبر للصف الاول الاعدادي 2027 في جميع المواد",
+   "url": "https://www.zakrooly.com/2022/11/nov-p1.html",
+   "kind": "page",
+   "stage": "إعدادي",
+   "grade": 1,
+   "term": 0,
+   "host": "zakrooly.com",
+   "source": "ذاكرولي",
+   "sourceUrl": "https://www.zakrooly.com/",
+   "trust": "unofficial"
+  },
+  {
+   "title": "تحميل إجابة تقييمات الوحدة الأولى لغة عربية الصف الأول الإعدادي الترم الأول المنهج الجديد PDF",
+   "url": "https://www.ktateeb.com/2026/11/answers-unit1-assessments-arabic-prep1-term1.html",
+   "kind": "page",
+   "stage": "إعدادي",
+   "grade": 1,
+   "term": 1,
+   "host": "ktateeb.com",
+   "source": "كتاتيب",
+   "sourceUrl": "https://www.ktateeb.com/",
+   "trust": "unofficial"
+  },
+  {
+   "title": "بالاجابات .. امتحانات شهر نوفمبر للصف الثاني الاعدادي 2027 في جميع المواد",
+   "url": "https://www.zakrooly.com/2022/11/nov-p2.html",
+   "kind": "page",
+   "stage": "إعدادي",
+   "grade": 2,
+   "term": 0,
+   "host": "zakrooly.com",
+   "source": "ذاكرولي",
+   "sourceUrl": "https://www.zakrooly.com/",
+   "trust": "unofficial"
+  },
+  {
+   "title": "تحميل بنك أسئلة الوحدة الأولى لغة عربية الصف الثاني الإعدادي الترم الأول PDF بالإجابات",
+   "url": "https://www.ktateeb.com/2026/11/arabic-unit1-questions-bank-prep2-term1.html",
+   "kind": "page",
+   "stage": "إعدادي",
+   "grade": 2,
+   "term": 1,
+   "host": "ktateeb.com",
+   "source": "كتاتيب",
+   "sourceUrl": "https://www.ktateeb.com/",
+   "trust": "unofficial"
+  },
+  {
+   "title": "تحميل 35 قطعة نحو متوقعة بالإجابات الصف الثالث الإعدادي الترم الأول نظام جديد PDF",
+   "url": "https://www.ktateeb.com/2026/11/35-expected-nahw-passages-answers-prep3-term1.html",
+   "kind": "page",
+   "stage": "إعدادي",
+   "grade": 3,
+   "term": 1,
+   "host": "ktateeb.com",
+   "source": "كتاتيب",
+   "sourceUrl": "https://www.ktateeb.com/",
+   "trust": "unofficial"
+  },
+  {
+   "title": "تحميل أهم 100 سؤال في المشتقات لغة عربية الصف الثالث الإعدادي الترم الأول نظام جديد PDF بالإجابات",
+   "url": "https://www.ktateeb.com/2026/11/100-questions-moshtaqat-arabic-prep3-term1.html",
+   "kind": "page",
+   "stage": "إعدادي",
+   "grade": 3,
+   "term": 1,
+   "host": "ktateeb.com",
+   "source": "كتاتيب",
+   "sourceUrl": "https://www.ktateeb.com/",
+   "trust": "unofficial"
+  },
+  {
+   "title": "تحميل إجابات كل قطع النحو الواردة في كتاب التقييمات الصف الثالث الإعدادي الترم الأول نظام جديد PDF",
+   "url": "https://www.ktateeb.com/2026/11/answers-all-nahw-passages-assessments-book-prep3-term1.html",
+   "kind": "page",
+   "stage": "إعدادي",
+   "grade": 3,
+   "term": 1,
+   "host": "ktateeb.com",
+   "source": "كتاتيب",
+   "sourceUrl": "https://www.ktateeb.com/",
+   "trust": "unofficial"
+  },
+  {
+   "title": "تحميل إجابة تقييمات الوحدة الأولى والثانية علوم الصف الثالث الإعدادي الترم الأول نظام جديد PDF",
+   "url": "https://www.ktateeb.com/2026/11/answers-unit1-unit2-assessments-science-prep3-term1.html",
+   "kind": "page",
+   "stage": "إعدادي",
+   "grade": 3,
+   "term": 1,
+   "host": "ktateeb.com",
+   "source": "كتاتيب",
+   "sourceUrl": "https://www.ktateeb.com/",
+   "trust": "unofficial"
+  },
+  {
+   "title": "تحميل إجابة تقييمات الوحدة الأولى والثانية والثالثة دراسات اجتماعية الصف الثالث الإعدادي الترم الأول نظام جديد PDF",
+   "url": "https://www.ktateeb.com/2026/11/answers-unit1-unit2-unit3-assessments-social-studies-prep3-term1.html",
+   "kind": "page",
+   "stage": "إعدادي",
+   "grade": 3,
+   "term": 1,
+   "host": "ktateeb.com",
+   "source": "كتاتيب",
+   "sourceUrl": "https://www.ktateeb.com/",
+   "trust": "unofficial"
+  },
+  {
+   "title": "تحميل إجابة تقييمات الوحدة الثانية لغة عربية الصف الثالث الإعدادي الترم الأول نظام جديد PDF",
+   "url": "https://www.ktateeb.com/2026/11/answers-unit2-assessments-arabic-prep3-term1.html",
+   "kind": "page",
+   "stage": "إعدادي",
+   "grade": 3,
+   "term": 1,
+   "host": "ktateeb.com",
+   "source": "كتاتيب",
+   "sourceUrl": "https://www.ktateeb.com/",
+   "trust": "unofficial"
+  },
+  {
+   "title": "تحميل إجابة كتاب تقييمات اللغة الإنجليزية الصف الثالث الإعدادي الترم الأول PDF",
+   "url": "https://www.ktateeb.com/2026/11/answers-english-assessments-book-prep3-term1.html",
+   "kind": "page",
+   "stage": "إعدادي",
+   "grade": 3,
+   "term": 1,
+   "host": "ktateeb.com",
+   "source": "كتاتيب",
+   "sourceUrl": "https://www.ktateeb.com/",
+   "trust": "unofficial"
+  },
+  {
+   "title": "بالإجابات .. امتحانات شهر نوفمبر اولى ثانوي 2027 في جميع المواد",
+   "url": "https://www.zakrooly.com/2024/11/s1-nov.html",
+   "kind": "page",
+   "stage": "ثانوي",
+   "grade": 0,
+   "term": 0,
+   "host": "zakrooly.com",
+   "source": "ذاكرولي",
+   "sourceUrl": "https://www.zakrooly.com/",
+   "trust": "unofficial"
+  },
+  {
+   "title": "بالإجابات .. امتحانات شهر نوفمبر تانيه ثانوي 2027 في جميع المواد",
+   "url": "https://www.zakrooly.com/2024/11/s2-nov.html",
+   "kind": "page",
+   "stage": "ثانوي",
+   "grade": 0,
+   "term": 0,
+   "host": "zakrooly.com",
+   "source": "ذاكرولي",
+   "sourceUrl": "https://www.zakrooly.com/",
+   "trust": "unofficial"
+  },
+  {
+   "title": "مراجعة | لغة انجليزية | الصف الرابع الابتدائي | الترم الأول 2027 pdf",
+   "url": "https://mozakira.com/prim-4-term-1-english-review/",
+   "kind": "page",
+   "stage": "",
+   "grade": 4,
+   "term": 1,
+   "host": "mozakira.com",
+   "source": "مذكرة",
+   "sourceUrl": "https://mozakira.com/",
+   "trust": "unofficial"
+  },
+  {
+   "title": "مراجعة رياضيات الصف الرابع الابتدائي … الترم الأول pdf",
+   "url": "https://mozakira.com/prim-4-term-1-math-review/",
+   "kind": "page",
+   "stage": "",
+   "grade": 4,
+   "term": 1,
+   "host": "mozakira.com",
+   "source": "مذكرة",
+   "sourceUrl": "https://mozakira.com/",
+   "trust": "unofficial"
+  },
+  {
+   "title": "أقوى مراجعة اللغة الإنجليزية الصف الخامس الابتدائي الترم الأول 2026-2027 pdf",
+   "url": "https://mozakira.com/prim-5-term-1-english-review/",
+   "kind": "page",
+   "stage": "",
+   "grade": 5,
+   "term": 1,
+   "host": "mozakira.com",
+   "source": "مذكرة",
+   "sourceUrl": "https://mozakira.com/",
+   "trust": "unofficial"
+  }
+ ]
+}
