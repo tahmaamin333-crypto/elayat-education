@@ -1,0 +1,32 @@
+name: الدورات المتاحة
+# الأداة اللي بتملأ باب «الدورات المتاحة» بدورات حقيقية في مجال التربية والتعليم،
+# الأولوية للجيزة. بتشتغل يدويًا من تبويب Actions (Run workflow)،
+# وكل تشغيل بيفحص كل لينك من جديد وبينشر المتاح بس.
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: available-courses
+  cancel-in-progress: false
+jobs:
+  fill:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: تدوير الأداة وفحص اللينكات
+        run: python3 tools/fill_available_courses.py
+      - name: حفظ النتيجة لو اتغيرت
+        run: |
+          if [ -n "$(git status --porcelain courses-available.json)" ]; then
+            git config user.name "courses-bot"
+            git config user.email "actions@users.noreply.github.com"
+            git add courses-available.json
+            git commit -m "chore: تحديث الدورات المتاحة"
+            git push
+          else
+            echo "no change"
+          fi
