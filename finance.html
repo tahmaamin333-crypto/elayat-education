@@ -191,6 +191,7 @@ footer a{color:var(--purple-d)}
 <script>
 (function(){
   var FB_PAGE = "https://www.facebook.com/people/%D9%85%D8%B3%D8%AA%D8%B4%D8%A7%D8%B1%D9%83-%D8%A7%D9%84%D9%85%D9%88%D8%AC%D9%87-%D8%A7%D9%84%D9%85%D8%A7%D9%84%D9%8A-%D9%88%D8%A7%D9%84%D8%A7%D8%AF%D8%A7%D8%B1%D9%8A/61590376295918/";
+  var FB_PLUGIN = "https://www.facebook.com/profile.php?id=61590376295918";
   var url = location.origin + location.pathname;
   var inp = document.getElementById("siteurl"), btn = document.getElementById("copybtn");
   if (inp) inp.value = url;
@@ -207,7 +208,7 @@ footer a{color:var(--purple-d)}
     var w = Math.min(500, Math.max(300, Math.round(box.clientWidth) - 4));
     var h = w < 400 ? 580 : 640;
     box.innerHTML = '<iframe title="منشورات صفحة مستشارك الموجه المالي والاداري" src="https://www.facebook.com/plugins/page.php?href='
-      + encodeURIComponent(FB_PAGE) + '&tabs=timeline&width=' + w + '&height=' + h
+      + encodeURIComponent(FB_PLUGIN) + '&tabs=timeline&width=' + w + '&height=' + h
       + '&small_header=true&adapt_container_width=true&hide_cover=false&show_facepile=false&locale=ar_AR"'
       + ' width="' + w + '" height="' + h + '" style="border:none;overflow:hidden" scrolling="no" frameborder="0"'
       + ' allowfullscreen="true" allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share"></iframe>';
