@@ -59,8 +59,8 @@
   }
   function tk(){
     var e=document.getElementById("tk");if(!e||!posts||!posts.length)return;
-    var sig=posts.map(function(p){return (p.when||"")+(p.text||"").slice(0,24);}).join("|");
-    if(e.getAttribute("data-prsig")===sig)return;
+    if((e.textContent||"").indexOf("العلاقات العامة:")>-1)return;
+    var sig="1";
     var it=posts.map(function(p){var f=(p.text||"").split("\n")[0].replace(/\s+/g," ").slice(0,120).replace(/[<>&"]/g," ");
       return "<span><b>العلاقات العامة:</b> "+f+"</span>";}).join("");
     e.innerHTML=it+e.innerHTML;e.setAttribute("data-prsig",sig);
