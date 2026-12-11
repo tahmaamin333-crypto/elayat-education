@@ -31,6 +31,10 @@
     var app = document.getElementById("app"); if(!app) return;
     var wrap = app.querySelector(".wrap"); if(!wrap) return;
     if(document.getElementById("prfeed")) return;
+    var hh = wrap.querySelector("h2");
+    var ht = hh ? (hh.textContent || "") : "";
+    if(ht.indexOf("\u0627\u0644\u0639\u0644\u0627\u0642\u0627\u062a \u0627\u0644\u0639\u0627\u0645\u0629") < 0) return;  // قسم العلاقات العامة بس
+    if(ht.indexOf("\u062a\u0633\u062c\u064a\u0644 \u0627\u0644\u062f\u062e\u0648\u0644") > -1) return;
     style();
     var card = document.createElement("div");
     card.id = "prfeed";
