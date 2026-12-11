@@ -11,7 +11,7 @@ window.SITE = {
   googleClientId: "159916538145-jcf5lklt4n2v3g1kqk7r5lmkofrpli4m.apps.googleusercontent.com",
   // روابط صفحات الإدارة على فيسبوك (تظهر في قسم العلاقات العامة)
   facebook: [
-    {n: "ادارة العلاقات العامه بادارة العياط", url: "https://www.facebook.com/profile.php?id=100036605847151", d: "الصفحة الرسمية لقسم العلاقات العامة"}
+    // {n: "صفحة إدارة العياط التعليمية", url: "https://www.facebook.com/..."}
   ],
   forms: {
 parent_message: "https://docs.google.com/forms/d/e/1FAIpQLScze60o3ktknuDbVuW9Tmblgyt0_92vzNQiRPOJSjFliQ178g/viewform",
@@ -33,8 +33,7 @@ parent_message: "https://docs.google.com/forms/d/e/1FAIpQLScze60o3ktknuDbVuW9Tmb
     {t:"روابط الوزارة الهامة", d:"المنصات التعليمية وروابط الخدمات", url:"https://moe.gov.eg/ar/important-links/"},
     {t:"مركز معلومات الوزارة", d:"البوابة الإلكترونية للوزارة", url:"https://emis.gov.eg/"},
     {t:"نتائج الامتحانات (بيانات التلميذ)", d:"الاستعلام عن النتيجة من الموقع الرسمي فقط", url:"https://student.emis.gov.eg/exresults/"},
-    {t:"مديرية التربية والتعليم بالجيزة", d:"موقع المديرية", url:"https://www.gizaedu.net/"}
-  ],
+    {t:"مديرية التربية والتعليم بالجيزة", d:"موقع المديرية", url:"https://www.gizaedu.net/"}  ],
   faq: [
     {q:"إزاي أقدم شكوى؟", a:"من الصفحة الرئيسية اختر «تقديم شكوى»، اختر المدرسة والقسم واكتب الرسالة. هتاخد رقم متابعة."},
     {q:"إزاي أعرف شكواي وصلت فين؟", a:"افتح «متابعة شكوى» واكتب الرقم. بتشوف حالة الشكوى فقط: تم الاستلام أو قيد المراجعة أو تم الرد."},
