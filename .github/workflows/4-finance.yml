@@ -1,0 +1,33 @@
+name: التوجيه المالي والإداري
+on:
+  schedule:
+    - cron: '15 */2 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: finance-section
+  cancel-in-progress: false
+jobs:
+  finance:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - name: تحديث نوافذ الأبواب وفحص المصادر
+        run: node tools/finance.mjs
+      - name: التحقق من صحة الملف
+        run: node -e "const d=require('./finance.json'); if(!Array.isArray(d.babs)||!d.babs.length) throw new Error('finance.json ناقص'); console.log('أبواب:', d.babs.length)"
+      - name: حفظ التحديث
+        run: |
+          git config user.name "finance-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add finance.json
+          if git diff --staged --quiet; then
+            echo "مفيش تغيير في نوافذ الأبواب"
+          else
+            git commit -m "تحديث نوافذ التوجيه المالي والإداري"
+            git push
+          fi
