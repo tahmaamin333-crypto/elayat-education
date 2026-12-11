@@ -60,6 +60,78 @@
     a.textContent="افتح الصفحة على فيسبوك ←"; art.appendChild(a);
     return art;
   }
+  function hideEmpty(){
+    if(!onPr()) return;
+    var app=document.getElementById("app"); if(!app) return;
+    var wrap=app.querySelector(".wrap"); if(!wrap) return;
+    var boxes=Array.prototype.slice.call(wrap.querySelectorAll(".box"));
+    boxes.forEach(function(x){
+      if(x.id==="prposts") return;
+      var t=x.textContent||"";
+      if(t.indexOf("\u0625\u0639\u0644\u0627\u0646\u0627\u062a \u0648\u062a\u0639\u0644\u064a\u0645\u0627\u062a \u0627\u0644\u0642\u0633\u0645")>-1 && t.indexOf("\u0644\u0627 \u062a\u0648\u062c\u062f \u0625\u0639\u0644\u0627\u0646\u0627\u062a")>-1){
+        x.style.display="none";
+      }
+    });
+  }
+  function draw(){
+    if(!onPr()) return;
+    var app=document.getElementById("app"); if(!app) return;
+    var wrap=app.querySelector(".wrap"); if(!wrap) return;
+    if(document.getElementById("prposts")) return;
+    var hh=wrap.querySelector("h2"); var ht=hh?(hh.textContent||""):"";
+    if(ht.indexOf("\u0627\u0644\u0639\u0644\u0627\u0642\u0627\u062a \u0627\u0644\u0639\u0627\u0645\u0629")<0) return;
+    if(ht.indexOf("\u062a\u0633\u062c\u064a\u0644 \u0627\u0644\u062f\u062e\u0648\u0644")>-1) return;
+    var boxes=Array.prototype.slice.call(wrap.querySelectorAll(".box"));
+    var ann=boxes.filter(function(x){ return (x.textContent||"").indexOf("\u0625\u0639\u0644\u0627\u0646\u0627\u062a \u0648\u062a\u0639\u0644\u064a\u0645\u0627\u062a \u0627\u0644\u0642\u0633\u0645")>-1; })[0];
+    style();
+    var box=document.createElement("div"); box.className="box"; box.id="prposts";
+    var h3=document.createElement("h3"); h3.textContent="\uD83D\uDCE3 \u0622\u062e\u0631 3 \u0645\u0646\u0634\u0648\u0631\u0627\u062a \u0645\u0646 \u0635\u0641\u062d\u0629 \u0627\u0644\u0639\u0644\u0627\u0642\u0627\u062a \u0627\u0644\u0639\u0627\u0645\u0629"; box.appendChild(h3);
+    var note=document.createElement("p"); note.className="prpmuted"; note.textContent="\u0645\u0646\u0642\u0648\u0644\u0629 \u0628\u0627\u0644\u0646\u0635 \u0645\u0646 \u0635\u0641\u062d\u0629 \u00ab\u0627\u062f\u0627\u0631\u0629 \u0627\u0644\u0639\u0644\u0627\u0642\u0627\u062a \u0627\u0644\u0639\u0627\u0645\u0647 \u0628\u0627\u062f\u0627\u0631\u0629 \u0627\u0644\u0639\u064a\u0627\u0637\u00bb \u0639\u0644\u0649 \u0641\u064a\u0633\u0628\u0648\u0643."; box.appendChild(note);
+    POSTS.forEach(function(p){ box.appendChild(card(p)); });
+    if(ann){
+      wrap.insertBefore(box, ann);
+    } else {
+      var muted=wrap.querySelector("p.muted");
+      if(muted && muted.nextSibling) wrap.insertBefore(box, muted.nextSibling); else wrap.appendChild(box);
+    }
+    hideEmpty();
+  }
+  function boot(){
+    draw(); hideEmpty();
+    if(!window.__prpObs){
+      window.__prpObs=true;
+      window.addEventListener("hashchange", function(){ setTimeout(draw,150); });
+      setInterval(function(){ draw(); hideEmpty(); },900);
+    }
+  }
+  if(document.readyState==="loading") document.addEventListener("DOMContentLoaded", boot); else boot();
+})();
+    ".prp-a{display:inline-block;margin-top:8px;font-size:13px;color:#3f1c72}";
+  function onPr(){ return (location.hash||"").indexOf("#/pr") === 0; }
+  function style(){
+    if(document.getElementById("prpcss")) return;
+    var s=document.createElement("style"); s.id="prpcss"; s.textContent=CSS; document.head.appendChild(s);
+  }
+  function card(p){
+    var art=document.createElement("article"); art.className="prp";
+    var h=document.createElement("div"); h.className="prp-h";
+    var b=document.createElement("b"); b.textContent=p.title; h.appendChild(b);
+    var m=document.createElement("span"); m.className="prp-m"; m.textContent=p.when+(p.kind?" · "+p.kind:""); h.appendChild(m);
+    art.appendChild(h);
+    var lines=p.body.split("\n");
+    var lead=lines.slice(0,p.leadLines||1).join("\n");
+    var rest=lines.slice(p.leadLines||1).join("\n").trim();
+    var t=document.createElement("p"); t.className="prp-t"; t.textContent=lead; art.appendChild(t);
+    if(rest){
+      var det=document.createElement("details");
+      var sum=document.createElement("summary"); sum.textContent="اقرأ المنشور كامل"; det.appendChild(sum);
+      var full=document.createElement("div"); full.className="prp-full"; full.textContent=rest; det.appendChild(full);
+      art.appendChild(det);
+    }
+    var a=document.createElement("a"); a.className="prp-a"; a.href=PAGE; a.target="_blank"; a.rel="noopener";
+    a.textContent="افتح الصفحة على فيسبوك ←"; art.appendChild(a);
+    return art;
+  }
   function draw(){
     if(!onPr()) return;
     var app=document.getElementById("app"); if(!app) return;
