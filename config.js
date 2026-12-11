@@ -11,7 +11,7 @@ window.SITE = {
   googleClientId: "159916538145-jcf5lklt4n2v3g1kqk7r5lmkofrpli4m.apps.googleusercontent.com",
   // روابط صفحات الإدارة على فيسبوك (تظهر في قسم العلاقات العامة)
   facebook: [
-    // {n: "صفحة إدارة العياط التعليمية", url: "https://www.facebook.com/..."}
+    {n: "ادارة العلاقات العامه بادارة العياط", url: "https://www.facebook.com/profile.php?id=100036605847151", d: "الصفحة الرسمية لقسم العلاقات العامة"}
   ],
   forms: {
 parent_message: "https://docs.google.com/forms/d/e/1FAIpQLScze60o3ktknuDbVuW9Tmblgyt0_92vzNQiRPOJSjFliQ178g/viewform",
