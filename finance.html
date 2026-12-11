@@ -59,6 +59,19 @@ footer{color:var(--muted);font-size:13.5px;text-align:center;padding:18px 10px 0
 footer a{color:var(--purple-d)}
 .loading{color:var(--muted);text-align:center;padding:26px 0}
 .fb{display:flex;flex-wrap:wrap;gap:10px}
+
+.ann{background:linear-gradient(160deg,#fff7ec 0%,#fff 60%);border:1px solid #f3ddbe;border-right:4px solid var(--orange);border-radius:var(--radius);padding:16px 16px 14px;margin-bottom:14px}
+.ann h3{margin:0 0 6px;font-size:18px;color:var(--purple-d)}
+.ann p{margin:0 0 10px;font-size:15px}
+.copyrow{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.copyrow input{flex:1 1 240px;min-width:0;padding:10px 12px;border:1px solid var(--line);border-radius:10px;font:inherit;font-size:14px;background:#fff;direction:ltr;text-align:left}
+.copyrow button{background:var(--purple);color:#fff;border:0;border-radius:10px;padding:10px 16px;font:inherit;font-size:14.5px;cursor:pointer}
+.copyrow button:active{background:var(--purple-d)}
+.fbfeed{margin-bottom:16px}
+.fbfeed h3{margin:0 0 4px;font-size:18px}
+.fbframe{margin:10px 0 6px;overflow:hidden;border-radius:12px}
+.fbframe iframe{display:block;border:0;width:100%;max-width:100%}
+.small{font-size:13.5px}
 </style>
 </head>
 <body>
@@ -73,6 +86,23 @@ footer a{color:var(--purple-d)}
     <div class="sub" id="sub">قسم داخل بوابة إدارة العياط التعليمية</div>
     <p id="intro">جاري التحميل…</p>
   </section>
+
+  <div class="ann" id="ann">
+    <h3>📌 إعلان ثابت</h3>
+    <p><b>قسم التوجيه المالي والإداري</b> له صفحة على بوابة إدارة العياط التعليمية، فيها الأبواب والمستندات وخطوات الإجراء. العنوان جاهز تحت، انسخه وابعته للمدرسة أو للزملاء.</p>
+    <div class="copyrow">
+      <input id="siteurl" readonly aria-label="عنوان صفحة القسم">
+      <button type="button" id="copybtn">انسخ العنوان</button>
+    </div>
+  </div>
+
+  <div class="card fbfeed" id="fbfeed">
+    <h3>📣 آخر منشورات الصفحة على فيسبوك</h3>
+    <p class="muted small">صفحة «مستشارك الموجه المالي والاداري» — المنشورات بتتحدث من فيسبوك.</p>
+    <div class="fbframe" id="fbframe"></div>
+    <p class="muted small">لو النافذة مش ظاهرة عندك، <a id="fblink" href="#" target="_blank" rel="noopener">افتح الصفحة على فيسبوك</a>.</p>
+  </div>
+
 
   <div class="acts" id="acts"></div>
 
@@ -155,6 +185,35 @@ footer a{color:var(--purple-d)}
     });
   }
   boot();
+})();
+</script>
+
+<script>
+(function(){
+  var FB_PAGE = "https://www.facebook.com/people/%D9%85%D8%B3%D8%AA%D8%B4%D8%A7%D8%B1%D9%83-%D8%A7%D9%84%D9%85%D9%88%D8%AC%D9%87-%D8%A7%D9%84%D9%85%D8%A7%D9%84%D9%8A-%D9%88%D8%A7%D9%84%D8%A7%D8%AF%D8%A7%D8%B1%D9%8A/61590376295918/";
+  var url = location.origin + location.pathname;
+  var inp = document.getElementById("siteurl"), btn = document.getElementById("copybtn");
+  if (inp) inp.value = url;
+  if (btn) btn.addEventListener("click", function(){
+    var done = function(){ var o = btn.textContent; btn.textContent = "تم النسخ ✓"; setTimeout(function(){ btn.textContent = o; }, 2000); };
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(url).then(done, function(){ inp.select(); try{ document.execCommand("copy"); done(); }catch(e){} });
+    } else { inp.select(); try{ document.execCommand("copy"); done(); }catch(e){} }
+  });
+  var link = document.getElementById("fblink"); if (link) link.href = FB_PAGE;
+  var box = document.getElementById("fbframe");
+  function draw(){
+    if (!box) return;
+    var w = Math.min(500, Math.max(300, Math.round(box.clientWidth) - 4));
+    var h = w < 400 ? 580 : 640;
+    box.innerHTML = '<iframe title="منشورات صفحة مستشارك الموجه المالي والاداري" src="https://www.facebook.com/plugins/page.php?href='
+      + encodeURIComponent(FB_PAGE) + '&tabs=timeline&width=' + w + '&height=' + h
+      + '&small_header=true&adapt_container_width=true&hide_cover=false&show_facepile=false&locale=ar_AR"'
+      + ' width="' + w + '" height="' + h + '" style="border:none;overflow:hidden" scrolling="no" frameborder="0"'
+      + ' allowfullscreen="true" allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share"></iframe>';
+  }
+  draw();
+  var t; window.addEventListener("resize", function(){ clearTimeout(t); t = setTimeout(draw, 400); });
 })();
 </script>
 </body>
