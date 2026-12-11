@@ -77,6 +77,11 @@
     return html;
   }
 
+  function hideEmpty() {
+    var e = document.getElementById("cl");
+    if (e && (e.textContent || "").indexOf("لا توجد دورات منشورة") > -1) e.style.display = "none";
+  }
+
   function draw() {
     if (!isCourses()) return;
     var app = document.getElementById("app");
@@ -98,10 +103,15 @@
         while (wrap.firstChild) holder.insertBefore(wrap.firstChild, anchor);
 
         // لو مفيش دورات داخلية منشورة، شيل سطر «لا توجد دورات منشورة حالياً»
-        var empty = document.getElementById("cl");
-        if (empty && (data.items || []).length
-          && (empty.textContent || "").indexOf("لا توجد دورات منشورة") > -1) {
-          empty.style.display = "none";
+        if ((data.items || []).length) {
+          hideEmpty();
+          var cl = document.getElementById("cl");
+          if (cl && window.MutationObserver && !cl.__avcObs) {
+            cl.__avcObs = new MutationObserver(hideEmpty);
+            cl.__avcObs.observe(cl, { childList: true, subtree: true, characterData: true });
+          }
+          setTimeout(hideEmpty, 500);
+          setTimeout(hideEmpty, 1500);
         }
       })
       .catch(function () { /* لو الملف مش موجود الباب بيفضل زي ما هو */ });
