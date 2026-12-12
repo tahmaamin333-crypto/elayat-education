@@ -68,8 +68,10 @@
     var list = b.querySelector("#hrq-list");
     if (!list) return;
     list.innerHTML = "";
-    var N = data.length, per = Math.min(PER, N);
-    var cycles = Math.ceil(N / PER);
+    var N = data.length - (data.length % PER);
+    if (N < PER) return;
+    var per = PER;
+    var cycles = N / PER;
     var start = (today().n % cycles) * PER;
     for (var i = 0; i < per; i++) {
       var item = data[(start + i) % N];
