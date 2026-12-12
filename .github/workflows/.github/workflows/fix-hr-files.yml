@@ -1,0 +1,30 @@
+name: ترتيب ملفات قسم شؤون العاملين
+on:
+  push:
+    paths:
+      - '.github/workflows/fix-hr-files.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  fix:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: إعادة التسمية وحذف الملفات الزيادة
+        run: |
+          set -e
+          git config user.name "hr-fix-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git mv -f 1-hr-175-questions.pdf hr-175-questions.pdf
+          git mv -f 2-hr-questions.json hr-questions.json
+          git mv -f 3-dept-hrq.js dept-hrq.js
+          git rm -f 4-index.html 5-hr-175-questions.pdf 6-hr-questions.json 7-dept-hrq.js 8-index.html
+          git rm -f refs/175-questions-hr.pdf refs/175-questions-hr-old.pdf
+          if ! grep -q 'dept-hrq.js' index.html; then
+            sed -i 's#<script src="dept-pin.js?v=1" defer></script>#<script src="dept-pin.js?v=1" defer></script>\n<script src="dept-hrq.js?v=1" defer></script>#' index.html
+          fi
+          git rm -f .github/workflows/fix-hr-files.yml
+          git add -A
+          git commit -m "شؤون العاملين: أسماء ملفات نضيفة + تشغيل أداة الأسئلة اليومية"
+          git push
