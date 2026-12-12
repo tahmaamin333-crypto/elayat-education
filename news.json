@@ -1,12 +1,12 @@
 {
- "generatedAt": "2026-12-11T17:29:32.640Z",
+ "generatedAt": "2026-12-12T09:02:51.446Z",
  "sources": [
   {
    "id": "masrawy",
    "name": "مصراوي - التعليم",
    "url": "https://www.masrawy.com/news/education",
-   "status": "ok",
-   "count": 12
+   "status": "empty",
+   "count": 0
   },
   {
    "id": "edu-news",
@@ -58,114 +58,6 @@
   }
  ],
  "items": [
-  {
-   "title": "جامعة العاصمة تكشف تفاصيل مشاجرة طالبات داخل الحرم الجامعي",
-   "url": "https://www.masrawy.com/news/education-universityeducation/details/2026/12/11/3092498/%D8%AC%D8%A7%D9%85%D8%B9%D8%A9-%D8%A7%D9%84%D8%B9%D8%A7%D8%B5%D9%85%D8%A9-%D8%AA%D9%83%D8%B4%D9%81-%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84-%D9%85%D8%B4%D8%A7%D8%AC%D8%B1%D8%A9-%D8%B7%D8%A7%D9%84%D8%A8%D8%A7%D8%AA-%D8%AF%D8%A7%D8%AE%D9%84-%D8%A7%D9%84%D8%AD%D8%B1%D9%85-%D8%A7%D9%84%D8%AC%D8%A7%D9%85%D8%B9%D9%8A#education-latestNews",
-   "date": "2026-12-11T00:00:00.000Z",
-   "image": "https://media.gemini.media/img/large/2026/12/11/2026_12_11_15_58_19_906.webp",
-   "excerpt": "أعلنت جامعة العاصمة إحالة واقعة مشاجرة بين عدد من الطالبات داخل الحرم الجامعي إلى الشؤون القانونية تمهيد ا لاتخاذ الإجراءات اللازمة وفق ا لنتائج التحقيق | مصراوي",
-   "source": "مصراوي - التعليم",
-   "sourceId": "masrawy"
-  },
-  {
-   "title": "التعليم العالي: عالمة بجامعة القاهرة تفوز بجائزة العلوم الطبية لعام 2026",
-   "url": "https://www.masrawy.com/news/education-universityeducation/details/2026/12/11/3092365/%D8%A7%D9%84%D8%AA%D8%B9%D9%84%D9%8A%D9%85-%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%8A-%D8%B9%D8%A7%D9%84%D9%85%D8%A9-%D8%A8%D8%AC%D8%A7%D9%85%D8%B9%D8%A9-%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9-%D8%AA%D9%81%D9%88%D8%B2-%D8%A8%D8%AC%D8%A7%D8%A6%D8%B2%D8%A9-%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85-%D8%A7%D9%84%D8%B7%D8%A8%D9%8A%D8%A9-%D9%84%D8%B9%D8%A7%D9%85-2026#education-latestNews",
-   "date": "2026-12-11T00:00:00.000Z",
-   "image": "https://media.gemini.media/img/large/2026/12/11/2026_12_11_10_40_44_750.webp",
-   "excerpt": "التعليم العالي عالمة بجامعة القاهرة تفوز بجائزة العلوم الطبية الدكتورة شيماء الجعفري | مصراوي",
-   "source": "مصراوي - التعليم",
-   "sourceId": "masrawy"
-  },
-  {
-   "title": "7 عادات غذائية خاطئة تهدد صحة المراهقين.. باحثة توضح طرق تجنبها",
-   "url": "https://www.masrawy.com/news/education-universityeducation/details/2026/12/11/3092332/7-%D8%B9%D8%A7%D8%AF%D8%A7%D8%AA-%D8%BA%D8%B0%D8%A7%D8%A6%D9%8A%D8%A9-%D8%AE%D8%A7%D8%B7%D8%A6%D8%A9-%D8%AA%D9%87%D8%AF%D8%AF-%D8%B5%D8%AD%D8%A9-%D8%A7%D9%84%D9%85%D8%B1%D8%A7%D9%87%D9%82%D9%8A%D9%86-%D8%A8%D8%A7%D8%AD%D8%AB%D8%A9-%D8%AA%D9%88%D8%B6%D8%AD-%D8%B7%D8%B1%D9%82-%D8%AA%D8%AC%D9%86%D8%A8%D9%87%D8%A7#education-latestNews",
-   "date": "2026-12-11T00:00:00.000Z",
-   "image": "https://media.gemini.media/img/large/2026/8/16/2026_8_16_2_44_15_766.webp",
-   "excerpt": "باحثة بالمركز القومي للبحوث تحذر من 7 عادات غذائية خاطئة بين المراهقين وتوضح طرق تجنبها للحفاظ على صحتهم وتركيزهم ونموهم السليم للتفاصيل | مصراوي",
-   "source": "مصراوي - التعليم",
-   "sourceId": "masrawy"
-  },
-  {
-   "title": "من غزة إلى عين شمس.. تدخل طبي دقيق ينقذ حياة مريض فلسطيني بقسطرة القلب",
-   "url": "https://www.masrawy.com/news/education-universityeducation/details/2026/12/11/3092331/%D9%85%D9%86-%D8%BA%D8%B2%D8%A9-%D8%A5%D9%84%D9%89-%D8%B9%D9%8A%D9%86-%D8%B4%D9%85%D8%B3-%D8%AA%D8%AF%D8%AE%D9%84-%D8%B7%D8%A8%D9%8A-%D8%AF%D9%82%D9%8A%D9%82-%D9%8A%D9%86%D9%82%D8%B0-%D8%AD%D9%8A%D8%A7%D8%A9-%D9%85%D8%B1%D9%8A%D8%B6-%D9%81%D9%84%D8%B3%D8%B7%D9%8A%D9%86%D9%8A-%D8%A8%D9%82%D8%B3%D8%B7%D8%B1%D8%A9-%D8%A7%D9%84%D9%82%D9%84%D8%A8#education-latestNews",
-   "date": "2026-12-11T00:00:00.000Z",
-   "image": "https://media.gemini.media/img/large/2026/2/15/2026_2_15_12_39_22_802.webp",
-   "excerpt": "تدخل طبي بمستشفيات جامعة عين شمس ينقذ مريض ا فلسطيني ا من غزة بعد استبدال الصمام الأورطي بالقسطرة وتحسن كفاءة القلب خلال 48 ساعة للتفاصيل | مصراوي",
-   "source": "مصراوي - التعليم",
-   "sourceId": "masrawy"
-  },
-  {
-   "title": "المصرية للتعلم الإلكتروني تخرج دفعة جديدة من برامجها المشتركة مع جامعة",
-   "url": "https://www.masrawy.com/news/education-universityeducation/details/2026/12/10/3092042/%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A%D8%A9-%D9%84%D9%84%D8%AA%D8%B9%D9%84%D9%85-%D8%A7%D9%84%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A-%D8%AA%D8%AE%D8%B1%D8%AC-%D8%AF%D9%81%D8%B9%D8%A9-%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9-%D9%85%D9%86-%D8%A8%D8%B1%D8%A7%D9%85%D8%AC%D9%87%D8%A7-%D8%A7%D9%84%D9%85%D8%B4%D8%AA%D8%B1%D9%83%D8%A9-%D9%85%D8%B9-%D8%AC%D8%A7%D9%85%D8%B9%D8%A9#education-latestNews",
-   "date": "2026-12-10T00:00:00.000Z",
-   "image": "https://media.gemini.media/img/large/2026/12/10/2026_12_10_14_53_14_703.webp",
-   "excerpt": "احتفلت الجامعة المصرية للتعلم الإلكتروني الأهلية وجامعة مدينة السادات بتخريج دفعة العام الجامعي 2025 2026 من البرامج الأكاديمية المشتركة مع التأكيد على أهمية تطوير المهارات والتعلم | مصراوي",
-   "source": "مصراوي - التعليم",
-   "sourceId": "masrawy"
-  },
-  {
-   "title": "بحضور داليا البحيري ونقيب الإعلاميين.. إعلام جامعة 6 أكتوبر تحتفل بمرور",
-   "url": "https://www.masrawy.com/news/education-universityeducation/details/2026/12/10/3092033/%D8%A8%D8%AD%D8%B6%D9%88%D8%B1-%D8%AF%D8%A7%D9%84%D9%8A%D8%A7-%D8%A7%D9%84%D8%A8%D8%AD%D9%8A%D8%B1%D9%8A-%D9%88%D9%86%D9%82%D9%8A%D8%A8-%D8%A7%D9%84%D8%A5%D8%B9%D9%84%D8%A7%D9%85%D9%8A%D9%8A%D9%86-%D8%A5%D8%B9%D9%84%D8%A7%D9%85-%D8%AC%D8%A7%D9%85%D8%B9%D8%A9-6-%D8%A3%D9%83%D8%AA%D9%88%D8%A8%D8%B1-%D8%AA%D8%AD%D8%AA%D9%81%D9%84-%D8%A8%D9%85%D8%B1%D9%88%D8%B1#education-latestNews",
-   "date": "2026-12-10T00:00:00.000Z",
-   "image": "https://media.gemini.media/img/large/2026/12/10/2026_12_10_14_35_12_107.webp",
-   "excerpt": "احتفلت كلية الإعلام وفنون الاتصال بجامعة 6 أكتوبر بمرور 30 عام ا على تأسيسها بحضور قيادات الجامعة والفنانة داليا البحيري ونقيب الإعلاميين ورئيس قطاع القنوات الإخبارية بالشركة المتح | مصراوي",
-   "source": "مصراوي - التعليم",
-   "sourceId": "masrawy"
-  },
-  {
-   "title": "الجامعة الأمريكية تعلن اليوم الفائز بميدالية نجيب محفوظ للأدب 2026",
-   "url": "https://www.masrawy.com/news/education-universityeducation/details/2026/12/10/3091808/-%D8%A7%D9%84%D8%AC%D8%A7%D9%85%D8%B9%D8%A9-%D8%A7%D9%84%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D9%8A%D8%A9-%D8%AA%D8%B9%D9%84%D9%86-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D9%81%D8%A7%D8%A6%D8%B2-%D8%A8%D9%85%D9%8A%D8%AF%D8%A7%D9%84%D9%8A%D8%A9-%D9%86%D8%AC%D9%8A%D8%A8-%D9%85%D8%AD%D9%81%D9%88%D8%B8-%D9%84%D9%84%D8%A3%D8%AF%D8%A8-2026-#education-latestNews",
-   "date": "2026-12-10T00:00:00.000Z",
-   "image": "https://media.gemini.media/img/large/2026/8/29/2026_8_29_0_23_42_28.webp",
-   "excerpt": "تستضيف دار نشر الجامعة الأمريكية بالقاهرة غد ا الخميس الموافق 10 ديسمبر 2026 حفل إعلان الفائز بميدالية نجيب محفوظ للأدب لعام 2026 وذلك بالقاعة الشرقية في حرم الجامعة بميدان التحرير | مصراوي",
-   "source": "مصراوي - التعليم",
-   "sourceId": "masrawy"
-  },
-  {
-   "title": "الجامعة الأمريكية بالقاهرة تستضيف إطلاق مبادرة للنهوض بأبحاث صحة الدماغ",
-   "url": "https://www.masrawy.com/news/education-universityeducation/details/2026/12/10/3091776/%D8%A7%D9%84%D8%AC%D8%A7%D9%85%D8%B9%D8%A9-%D8%A7%D9%84%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D9%8A%D8%A9-%D8%A8%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9-%D8%AA%D8%B3%D8%AA%D8%B6%D9%8A%D9%81-%D8%A5%D8%B7%D9%84%D8%A7%D9%82-%D9%85%D8%A8%D8%A7%D8%AF%D8%B1%D8%A9-%D9%84%D9%84%D9%86%D9%87%D9%88%D8%B6-%D8%A8%D8%A3%D8%A8%D8%AD%D8%A7%D8%AB-%D8%B5%D8%AD%D8%A9-%D8%A7%D9%84%D8%AF%D9%85%D8%A7%D8%BA#education-latestNews",
-   "date": "2026-12-10T00:00:00.000Z",
-   "image": "https://media.gemini.media/img/large/2026/8/29/2026_8_29_0_23_42_28.webp",
-   "excerpt": "المبادرة تستهدف تعزيز التعاون البحثي وتبادل البيانات بين المؤسسات الأفريقية ودعم أبحاث الخرف وألزهايمر والشيخوخة المعرفية مع الحفاظ على سيادة المؤسسات على بياناتها | مصراوي",
-   "source": "مصراوي - التعليم",
-   "sourceId": "masrawy"
-  },
-  {
-   "title": "جامعة عين شمس تنظم ندوة لمواجهة مخاطر الإدمان واستدراج الشباب للتعاطي",
-   "url": "https://www.masrawy.com/news/education-universityeducation/details/2026/12/10/3091775/%D8%AC%D8%A7%D9%85%D8%B9%D8%A9-%D8%B9%D9%8A%D9%86-%D8%B4%D9%85%D8%B3-%D8%AA%D9%86%D8%B8%D9%85-%D9%86%D8%AF%D9%88%D8%A9-%D9%84%D9%85%D9%88%D8%A7%D8%AC%D9%87%D8%A9-%D9%85%D8%AE%D8%A7%D8%B7%D8%B1-%D8%A7%D9%84%D8%A5%D8%AF%D9%85%D8%A7%D9%86-%D9%88%D8%A7%D8%B3%D8%AA%D8%AF%D8%B1%D8%A7%D8%AC-%D8%A7%D9%84%D8%B4%D8%A8%D8%A7%D8%A8-%D9%84%D9%84%D8%AA%D8%B9%D8%A7%D8%B7%D9%8A#education-latestNews",
-   "date": "2026-12-10T00:00:00.000Z",
-   "image": "https://media.gemini.media/img/large/2026/12/10/2026_12_10_0_5_43_338.webp",
-   "excerpt": "كلية التربية تستعرض مخاطر المخدرات التخليقية والحشيش والكحوليات وطرق استدراج الشباب إلى التعاطي وآليات الوقاية وحماية الطلاب | مصراوي",
-   "source": "مصراوي - التعليم",
-   "sourceId": "masrawy"
-  },
-  {
-   "title": "وزير التعليم العالي يتابع الحالة الصحية لطلاب كفر الشيخ المصابين في حادث",
-   "url": "https://www.masrawy.com/news/education-universityeducation/details/2026/12/9/3091639/%D9%88%D8%B2%D9%8A%D8%B1-%D8%A7%D9%84%D8%AA%D8%B9%D9%84%D9%8A%D9%85-%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%8A-%D9%8A%D8%AA%D8%A7%D8%A8%D8%B9-%D8%A7%D9%84%D8%AD%D8%A7%D9%84%D8%A9-%D8%A7%D9%84%D8%B5%D8%AD%D9%8A%D8%A9-%D9%84%D8%B7%D9%84%D8%A7%D8%A8-%D9%83%D9%81%D8%B1-%D8%A7%D9%84%D8%B4%D9%8A%D8%AE-%D8%A7%D9%84%D9%85%D8%B5%D8%A7%D8%A8%D9%8A%D9%86-%D9%81%D9%8A-%D8%AD%D8%A7%D8%AF%D8%AB#education-latestNews",
-   "date": "2026-12-09T00:00:00.000Z",
-   "image": "https://media.gemini.media/img/large/2026/6/14/2026_6_14_21_24_28_648.webp",
-   "excerpt": "تابع الدكتور عبدالعزيز قنصوة وزير التعليم العالي الحالة الصحية لـ 13 مصاب ا في حادث سقوط ميكروباص بترعة ميت يزيد بكفر الشيخ ووج ه بتوفير الرعاية الطبية الكاملة للطلاب المصابين | مصراوي",
-   "source": "مصراوي - التعليم",
-   "sourceId": "masrawy"
-  },
-  {
-   "title": "الجامعة الألمانية بالقاهرة تعلن تفاصيل برنامج ماجستير إدارة الأعمال MBA",
-   "url": "https://www.masrawy.com/news/education-universityeducation/details/2026/12/9/3091539/%D8%A7%D9%84%D8%AC%D8%A7%D9%85%D8%B9%D8%A9-%D8%A7%D9%84%D8%A3%D9%84%D9%85%D8%A7%D9%86%D9%8A%D8%A9-%D8%A8%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9-%D8%AA%D8%B9%D9%84%D9%86-%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84-%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC-%D9%85%D8%A7%D8%AC%D8%B3%D8%AA%D9%8A%D8%B1-%D8%A5%D8%AF%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D8%A3%D8%B9%D9%85%D8%A7%D9%84-mba#education-latestNews",
-   "date": "2026-12-09T00:00:00.000Z",
-   "image": "https://media.gemini.media/img/large/2026/12/9/2026_12_9_16_17_9_132.webp",
-   "excerpt": "البرنامج يستهدف خريجي الجامعات والعاملين بمختلف القطاعات لتطوير مهاراتهم الإدارية والقيادية ويمنح الدارسين فرصة الاختيار بين 9 تخصصات متنوعة | مصراوي",
-   "source": "مصراوي - التعليم",
-   "sourceId": "masrawy"
-  },
-  {
-   "title": "بمناسبة اليوم الدولي لمكافحة الفساد.. التعليم العالي تؤكد تعزيز النزاهة",
-   "url": "https://www.masrawy.com/news/education-universityeducation/details/2026/12/9/3091353/%D8%A8%D9%85%D9%86%D8%A7%D8%B3%D8%A8%D8%A9-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A-%D9%84%D9%85%D9%83%D8%A7%D9%81%D8%AD%D8%A9-%D8%A7%D9%84%D9%81%D8%B3%D8%A7%D8%AF-%D8%A7%D9%84%D8%AA%D8%B9%D9%84%D9%8A%D9%85-%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%8A-%D8%AA%D8%A4%D9%83%D8%AF-%D8%AA%D8%B9%D8%B2%D9%8A%D8%B2-%D8%A7%D9%84%D9%86%D8%B2%D8%A7%D9%87%D8%A9#education-latestNews",
-   "date": "2026-12-09T00:00:00.000Z",
-   "image": "https://media.gemini.media/img/large/2026/12/3/2026_12_3_11_39_55_412.webp",
-   "excerpt": "أكدت وزارة التعليم العالي أهمية ترسيخ مبادئ النزاهة والشفافية والمساءلة داخل مؤسسات التعليم العالي تزامن ا مع اليوم الدولي لمكافحة الفساد مشيرة إلى تجديد المجلس الأعلى للجامعات اعت | مصراوي",
-   "source": "مصراوي - التعليم",
-   "sourceId": "masrawy"
-  },
   {
    "title": "تحديث إجراءات تسجيل استمارة الثانوية العامة 2027 إلكترونياً والأوراق المطلوبة للتقديم",
    "url": "https://edu-news.org/ar/news/2026-12-11/%D8%A5%D8%AC%D8%B1%D8%A7%D8%A1%D8%A7%D8%AA-%D8%AA%D8%B3%D8%AC%D9%8A%D9%84-%D8%A7%D8%B3%D8%AA%D9%85%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%88%D9%8A%D8%A9-%D8%A7%D9%84%D8%B9%D8%A7%D9%85%D8%A9-2027-%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A%D8%A7-%D9%88%D8%A7%D9%84%D8%A3%D9%88%D8%B1%D8%A7/",
@@ -251,8 +143,8 @@
    "title": "تحديث تعطيل الدراسة بجميع مدارس الإسكندرية والمعاهد الأزهرية غداً بسبب سوء الأحوال الجوية",
    "url": "https://edu-news.org/ar/news/2026-12-09/%D8%AA%D8%B9%D8%B7%D9%8A%D9%84-%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9-%D8%A8%D8%AC%D9%85%D9%8A%D8%B9-%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D8%A7%D9%84%D8%A5%D8%B3%D9%83%D9%86%D8%AF%D8%B1%D9%8A%D8%A9-%D9%88%D8%A7%D9%84%D9%85%D8%B9%D8%A7%D9%87%D8%AF-%D8%A7%D9%84%D8%A3%D8%B2%D9%87%D8%B1%D9%8A%D8%A9-%D8%BA%D8%AF%D8%A7-%D8%A8/",
    "date": null,
-   "image": "https://cdn.sanity.io/images/f7bqs4ud/production/65dec7c8494c0ffa8ec9bfe3c3c965ec24f53b85-935x179.png?w=1200&amp;h=630&amp;fit=crop&amp;auto=format",
-   "excerpt": "أعلن محافظ الإسكندرية تعطيل الدراسة غداً الخميس بجميع المدارس والمعاهد الأزهرية، حرصاً على سلامة الطلاب وسط تقلبات جوية حادة وأمطار غزيرة.",
+   "image": null,
+   "excerpt": "",
    "source": "أخبار التعليم",
    "sourceId": "edu-news"
   },
@@ -269,8 +161,8 @@
    "title": "تحديث محافظ دمياط يقرر تعطيل الدراسة بجميع مدارس المحافظة بسبب سوء الأحوال الجوية",
    "url": "https://edu-news.org/ar/news/2026-12-09/%D9%85%D8%AD%D8%A7%D9%81%D8%B8-%D8%AF%D9%85%D9%8A%D8%A7%D8%B7-%D9%8A%D9%82%D8%B1%D8%B1-%D8%AA%D8%B9%D8%B7%D9%8A%D9%84-%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9-%D8%A8%D8%AC%D9%85%D9%8A%D8%B9-%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D8%A7%D9%84%D9%85%D8%AD%D8%A7%D9%81%D8%B8%D8%A9-%D8%A8%D8%B3%D8%A8%D8%A8-%D8%B3%D9%88%D8%A1/",
    "date": null,
-   "image": "https://cdn.sanity.io/images/f7bqs4ud/production/65dec7c8494c0ffa8ec9bfe3c3c965ec24f53b85-935x179.png?w=1200&amp;h=630&amp;fit=crop&amp;auto=format",
-   "excerpt": "قرر محافظ دمياط تعطيل الدراسة بجميع مدارس المحافظة غداً الخميس، نظراً لسوء الأحوال الجوية وحرصاً على سلامة الطلاب.",
+   "image": null,
+   "excerpt": "",
    "source": "أخبار التعليم",
    "sourceId": "edu-news"
   },
@@ -287,8 +179,8 @@
    "title": "تحديث وفاة طالب وإصابة اثنين آخرين بحالة تسمم غذائي في محافظة أسيوط",
    "url": "https://edu-news.org/ar/news/2026-12-09/%D9%88%D9%81%D8%A7%D8%A9-%D8%B7%D8%A7%D9%84%D8%A8-%D9%88%D8%A5%D8%B5%D8%A7%D8%A8%D8%A9-%D8%A7%D8%AB%D9%86%D9%8A%D9%86-%D8%A2%D8%AE%D8%B1%D9%8A%D9%86-%D8%A8%D8%AD%D8%A7%D9%84%D8%A9-%D8%AA%D8%B3%D9%85%D9%85-%D8%BA%D8%B0%D8%A7%D8%A6%D9%8A-%D9%81%D9%8A-%D9%85%D8%AD%D8%A7%D9%81%D8%B8%D8%A9-%D8%A3%D8%B3%D9%8A%D9%88/",
    "date": null,
-   "image": "https://cdn.sanity.io/images/f7bqs4ud/production/65dec7c8494c0ffa8ec9bfe3c3c965ec24f53b85-935x179.png?w=1200&amp;h=630&amp;fit=crop&amp;auto=format",
-   "excerpt": "شهدت محافظة أسيوط واقعة مؤسفة إثر تعرض ثلاثة طلاب لحالة اشتباه تسمم غذائي، مما أسفر عن وفاة أحدهم وإصابة الآخرين بحالة حرجة.",
+   "image": null,
+   "excerpt": "",
    "source": "أخبار التعليم",
    "sourceId": "edu-news"
   },
@@ -296,8 +188,8 @@
    "title": "تحديث وزير التعليم العالي يتابع الحالة الصحية لطلاب جامعة كفر الشيخ المصابين",
    "url": "https://edu-news.org/ar/news/2026-12-09/%D9%88%D8%B2%D9%8A%D8%B1-%D8%A7%D9%84%D8%AA%D8%B9%D9%84%D9%8A%D9%85-%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%8A-%D9%8A%D8%AA%D8%A7%D8%A8%D8%B9-%D8%A7%D9%84%D8%AD%D8%A7%D9%84%D8%A9-%D8%A7%D9%84%D8%B5%D8%AD%D9%8A%D8%A9-%D9%84%D8%B7%D9%84%D8%A7%D8%A8-%D8%AC%D8%A7%D9%85%D8%B9%D8%A9-%D9%83%D9%81%D8%B1-%D8%A7%D9%84%D8%B4%D9%8A/",
    "date": null,
-   "image": null,
-   "excerpt": "",
+   "image": "https://cdn.sanity.io/images/f7bqs4ud/production/65dec7c8494c0ffa8ec9bfe3c3c965ec24f53b85-935x179.png?w=1200&amp;h=630&amp;fit=crop&amp;auto=format",
+   "excerpt": "أجرى وزير التعليم العالي اتصالاً برئيس جامعة كفر الشيخ للاطمئنان على الطلاب المصابين في حادث سقوط ميكروباص بترعة ميت يزيد وتوفير الرعاية الطبية لهم.",
    "source": "أخبار التعليم",
    "sourceId": "edu-news"
   },
@@ -305,8 +197,8 @@
    "title": "تحديث الرئيس السيسي يشهد اختبارات كشف الهيئة للمتقدمين بالأكاديمية العسكرية المصرية",
    "url": "https://edu-news.org/ar/news/2026-12-09/%D8%A7%D9%84%D8%B1%D8%A6%D9%8A%D8%B3-%D8%A7%D9%84%D8%B3%D9%8A%D8%B3%D9%8A-%D9%8A%D8%B4%D9%87%D8%AF-%D8%A7%D8%AE%D8%AA%D8%A8%D8%A7%D8%B1%D8%A7%D8%AA-%D9%83%D8%B4%D9%81-%D8%A7%D9%84%D9%87%D9%8A%D8%A6%D8%A9-%D9%84%D9%84%D9%85%D8%AA%D9%82%D8%AF%D9%85%D9%8A%D9%86-%D8%A8%D8%A7%D9%84%D8%A3%D9%83%D8%A7%D8%AF%D9%8A%D9%85%D9%8A%D8%A9/",
    "date": null,
-   "image": null,
-   "excerpt": "",
+   "image": "https://cdn.sanity.io/images/f7bqs4ud/production/65dec7c8494c0ffa8ec9bfe3c3c965ec24f53b85-935x179.png?w=1200&amp;h=630&amp;fit=crop&amp;auto=format",
+   "excerpt": "شهد الرئيس عبد الفتاح السيسي اختبارات كشف الهيئة للمتقدمين لبرنامج الأطراف الصناعية، وطالبات كليتي التمريض والتربية الرياضية بالأكاديمية العسكرية، مؤكداً على أهمية توطين صناعة الأطراف الصناعية.",
    "source": "أخبار التعليم",
    "sourceId": "edu-news"
   },
@@ -314,8 +206,8 @@
    "title": "تحديث منطقة الشرقية الأزهرية تفتح باب التقدم لأعمال كنترول الشهادتين الابتدائية والإعدادية",
    "url": "https://edu-news.org/ar/news/2026-12-09/%D9%85%D9%86%D8%B7%D9%82%D8%A9-%D8%A7%D9%84%D8%B4%D8%B1%D9%82%D9%8A%D8%A9-%D8%A7%D9%84%D8%A3%D8%B2%D9%87%D8%B1%D9%8A%D8%A9-%D8%AA%D9%81%D8%AA%D8%AD-%D8%A8%D8%A7%D8%A8-%D8%A7%D9%84%D8%AA%D9%82%D8%AF%D9%85-%D9%84%D8%A3%D8%B9%D9%85%D8%A7%D9%84-%D9%83%D9%86%D8%AA%D8%B1%D9%88%D9%84-%D8%A7%D9%84%D8%B4%D9%87%D8%A7%D8%AF%D8%AA/",
    "date": null,
-   "image": null,
-   "excerpt": "",
+   "image": "https://cdn.sanity.io/images/f7bqs4ud/production/65dec7c8494c0ffa8ec9bfe3c3c965ec24f53b85-935x179.png?w=1200&amp;h=630&amp;fit=crop&amp;auto=format",
+   "excerpt": "أعلنت منطقة الشرقية الأزهرية عن فتح باب التقديم للعمل بلجان النظام والمراقبة للشهادتين الابتدائية والإعدادية، مع تحديد ضوابط صارمة للمتقدمين وموعد نهائي لتسليم الطلبات.",
    "source": "أخبار التعليم",
    "sourceId": "edu-news"
   },
@@ -323,8 +215,8 @@
    "title": "تحديث إعلان حاجتها لـ 88 معلماً بنظام أجر الحصة في أسيوط",
    "url": "https://edu-news.org/ar/news/2026-12-09/%D8%A5%D8%B9%D9%84%D8%A7%D9%86-%D8%AD%D8%A7%D8%AC%D8%AA%D9%87%D8%A7-%D9%84%D9%80-88-%D9%85%D8%B9%D9%84%D9%85%D8%A7-%D8%A8%D9%86%D8%B8%D8%A7%D9%85-%D8%A3%D8%AC%D8%B1-%D8%A7%D9%84%D8%AD%D8%B5%D8%A9-%D9%81%D9%8A-%D8%A3%D8%B3%D9%8A%D9%88%D8%B7/",
    "date": null,
-   "image": null,
-   "excerpt": "",
+   "image": "https://cdn.sanity.io/images/f7bqs4ud/production/65dec7c8494c0ffa8ec9bfe3c3c965ec24f53b85-935x179.png?w=1200&amp;h=630&amp;fit=crop&amp;auto=format",
+   "excerpt": "أعلنت المنطقة الأزهرية في محافظة أسيوط عن فتح باب التعاقد مع 88 معلماً للعمل بنظام أجر الحصة، وذلك لسد العجز في تخصص مادة الرياضيات.",
    "source": "أخبار التعليم",
    "sourceId": "edu-news"
   },
@@ -332,8 +224,8 @@
    "title": "تحديث صندوق «داعم» الجديد: تمويل مشروعات التعليم والصحة ضمن جهاز مستقبل مصر",
    "url": "https://edu-news.org/ar/news/2026-12-09/%D8%B5%D9%86%D8%AF%D9%88%D9%82-%C2%AB%D8%AF%D8%A7%D8%B9%D9%85%C2%BB-%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF-%D8%AA%D9%85%D9%88%D9%8A%D9%84-%D9%85%D8%B4%D8%B1%D9%88%D8%B9%D8%A7%D8%AA-%D8%A7%D9%84%D8%AA%D8%B9%D9%84%D9%8A%D9%85-%D9%88%D8%A7%D9%84%D8%B5%D8%AD%D8%A9-%D8%B6%D9%85%D9%86-%D8%AC%D9%87%D8%A7%D8%B2-%D9%85%D8%B3/",
    "date": null,
-   "image": null,
-   "excerpt": "",
+   "image": "https://cdn.sanity.io/images/f7bqs4ud/production/65dec7c8494c0ffa8ec9bfe3c3c965ec24f53b85-935x179.png?w=1200&amp;h=630&amp;fit=crop&amp;auto=format",
+   "excerpt": "يستهدف صندوق «داعم» التابع لجهاز مستقبل مصر للتنمية المستدامة المساهمة في تمويل مشروعات خدمية وتنموية في قطاعات التعليم والصحة والإسكان والبنية التحتية.",
    "source": "أخبار التعليم",
    "sourceId": "edu-news"
   },
@@ -350,8 +242,8 @@
    "title": "تحديث انخفاض درجات الحرارة لأقل من 10 درجات وتعطيل الدراسة بشمال سيناء",
    "url": "https://edu-news.org/ar/news/2026-12-09/%D8%A7%D9%86%D8%AE%D9%81%D8%A7%D8%B6-%D8%AF%D8%B1%D8%AC%D8%A7%D8%AA-%D8%A7%D9%84%D8%AD%D8%B1%D8%A7%D8%B1%D8%A9-%D9%84%D8%A3%D9%82%D9%84-%D9%85%D9%86-10-%D8%AF%D8%B1%D8%AC%D8%A7%D8%AA-%D9%88%D8%AA%D8%B9%D8%B7%D9%8A%D9%84-%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9-%D8%A8%D8%B4%D9%85%D8%A7%D9%84-%D8%B3/",
    "date": null,
-   "image": null,
-   "excerpt": "",
+   "image": "https://cdn.sanity.io/images/f7bqs4ud/production/65dec7c8494c0ffa8ec9bfe3c3c965ec24f53b85-935x179.png?w=1200&amp;h=630&amp;fit=crop&amp;auto=format",
+   "excerpt": "شهدت عدة محافظات مصرية انخفاضاً ملحوظاً في درجات الحرارة الصغرى، حيث سجلت سانت كاترين صفر درجة مئوية، بينما قررت محافظة شمال سيناء تعطيل الدراسة بسبب سوء الأحوال الجوية.",
    "source": "أخبار التعليم",
    "sourceId": "edu-news"
   },
@@ -359,8 +251,8 @@
    "title": "تحديث إصدار معايير أكاديمية جديدة لتطوير كليات التربية وعصر الذكاء الاصطناعي",
    "url": "https://edu-news.org/ar/news/2026-12-08/%D8%A5%D8%B5%D8%AF%D8%A7%D8%B1-%D9%85%D8%B9%D8%A7%D9%8A%D9%8A%D8%B1-%D8%A3%D9%83%D8%A7%D8%AF%D9%8A%D9%85%D9%8A%D8%A9-%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9-%D9%84%D8%AA%D8%B7%D9%88%D9%8A%D8%B1-%D9%83%D9%84%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D8%AA%D8%B1%D8%A8%D9%8A%D8%A9-%D9%88%D8%B9%D8%B5%D8%B1-%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1/",
    "date": null,
-   "image": null,
-   "excerpt": "",
+   "image": "https://cdn.sanity.io/images/f7bqs4ud/production/65dec7c8494c0ffa8ec9bfe3c3c965ec24f53b85-935x179.png?w=1200&amp;h=630&amp;fit=crop&amp;auto=format",
+   "excerpt": "تستعد الهيئة القومية لضمان جودة التعليم والاعتماد لإصدار معايير أكاديمية جديدة لقطاع التربية لمواكبة تطورات الذكاء الاصطناعي.",
    "source": "أخبار التعليم",
    "sourceId": "edu-news"
   },
@@ -368,8 +260,8 @@
    "title": "تحديث جامعة بنها تفتتح مركزاً للمحاكاة الطبية ومعمل حاسب آلي بفرع العبور",
    "url": "https://edu-news.org/ar/news/2026-12-08/%D8%AC%D8%A7%D9%85%D8%B9%D8%A9-%D8%A8%D9%86%D9%87%D8%A7-%D8%AA%D9%81%D8%AA%D8%AA%D8%AD-%D9%85%D8%B1%D9%83%D8%B2%D8%A7-%D9%84%D9%84%D9%85%D8%AD%D8%A7%D9%83%D8%A7%D8%A9-%D8%A7%D9%84%D8%B7%D8%A8%D9%8A%D8%A9-%D9%88%D9%85%D8%B9%D9%85%D9%84-%D8%AD%D8%A7%D8%B3%D8%A8-%D8%A2%D9%84%D9%8A-%D8%A8%D9%81%D8%B1%D8%B9-%D8%A7/",
    "date": null,
-   "image": null,
-   "excerpt": "",
+   "image": "https://cdn.sanity.io/images/f7bqs4ud/production/65dec7c8494c0ffa8ec9bfe3c3c965ec24f53b85-935x179.png?w=1200&amp;h=630&amp;fit=crop&amp;auto=format",
+   "excerpt": "افتتح الدكتور ناصر الجيزاوي، رئيس جامعة بنها، مركزاً للمهارات والمحاكاة الطبية ومعمل حاسب آلي بمقر الجامعة في مدينة العبور، لدعم التدريب العملي للطلاب.",
    "source": "أخبار التعليم",
    "sourceId": "edu-news"
   },
@@ -377,8 +269,8 @@
    "title": "تحديث القاهرة تستضيف معرض الطلاب الوافدين في دورته الرابعة 20 يناير المقبل",
    "url": "https://edu-news.org/ar/news/2026-12-08/%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9-%D8%AA%D8%B3%D8%AA%D8%B6%D9%8A%D9%81-%D9%85%D8%B9%D8%B1%D8%B6-%D8%A7%D9%84%D8%B7%D9%84%D8%A7%D8%A8-%D8%A7%D9%84%D9%88%D8%A7%D9%81%D8%AF%D9%8A%D9%86-%D9%81%D9%8A-%D8%AF%D9%88%D8%B1%D8%AA%D9%87-%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%D8%A9-20-%D9%8A%D9%86%D8%A7%D9%8A/",
    "date": null,
-   "image": null,
-   "excerpt": "",
+   "image": "https://cdn.sanity.io/images/f7bqs4ud/production/65dec7c8494c0ffa8ec9bfe3c3c965ec24f53b85-935x179.png?w=1200&amp;h=630&amp;fit=crop&amp;auto=format",
+   "excerpt": "تنطلق الدورة الرابعة من معرض الطلاب الوافدين بالقاهرة في 20 يناير 2027، لربط الجامعات المصرية بالطلاب الدوليين وتعزيز مكانة مصر كوجهة تعليمية إقليمية ودولية.",
    "source": "أخبار التعليم",
    "sourceId": "edu-news"
   },
@@ -386,16 +278,16 @@
    "title": "تحديث طالبات جامعة بنها يحصدن 5 ميداليات في بطولة الجامعات المصرية للملاكمة",
    "url": "https://edu-news.org/ar/news/2026-12-08/%D8%B7%D8%A7%D9%84%D8%A8%D8%A7%D8%AA-%D8%AC%D8%A7%D9%85%D8%B9%D8%A9-%D8%A8%D9%86%D9%87%D8%A7-%D9%8A%D8%AD%D8%B5%D8%AF%D9%86-5-%D9%85%D9%8A%D8%AF%D8%A7%D9%84%D9%8A%D8%A7%D8%AA-%D9%81%D9%8A-%D8%A8%D8%B7%D9%88%D9%84%D8%A9-%D8%A7%D9%84%D8%AC%D8%A7%D9%85%D8%B9%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A%D8%A9/",
    "date": null,
-   "image": null,
-   "excerpt": "",
+   "image": "https://cdn.sanity.io/images/f7bqs4ud/production/65dec7c8494c0ffa8ec9bfe3c3c965ec24f53b85-935x179.png?w=1200&amp;h=630&amp;fit=crop&amp;auto=format",
+   "excerpt": "حققت طالبات منتخب جامعة بنها المركز الثالث في بطولة الجامعات المصرية للملاكمة، بعد فوزهن بخمس ميداليات متنوعة في منافسات البطولة.",
    "source": "أخبار التعليم",
    "sourceId": "edu-news"
   },
   {
-   "title": "من قاعات الدراسة إلى المستشفيات.. «صحة الجيزة» تبحث ربط. خريجي الطب باحتياجات سوق العمل",
-   "url": "https://taleemalyoum.com/?p=60342",
+   "title": "من قاعات الدراسة إلى أسواق العمل.. جودة غانم المدير التنفيذى للمجلس التعليمى الكندى يكشف ملامح جديدة لتأهيل الشباب وفتح آفاق التوظيف الدولي",
+   "url": "https://taleemalyoum.com/?p=60356",
    "date": null,
-   "image": null,
+   "image": "https://taleemalyoum.com/wp-content/uploads/2026/12/20250905222103513.jpg",
    "excerpt": "",
    "source": "التعليم اليوم",
    "sourceId": "taleem-alyoum"
