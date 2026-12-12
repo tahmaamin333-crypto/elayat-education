@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T03:21:52.699Z",
+  "generatedAt": "2026-12-12T19:37:14.962Z",
   "version": 1,
   "title": "التوجيه المالي والإداري",
   "subtitle": "قسم داخل بوابة إدارة العياط التعليمية",
@@ -133,14 +133,7 @@
         }
       ],
       "notes": "أرقام المصروفات مش ثابتة ومش منشورة هنا، لأنها بتتغير بقرار كل عام. خُد الرقم من النشرة المعتمدة.",
-      "updates": [
-        {
-          "t": "من غزة إلى عين شمس.. تدخل طبي دقيق ينقذ حياة مريض فلسطيني بقسطرة القلب",
-          "url": "https://www.masrawy.com/news/education-universityeducation/details/2026/12/11/3092331/%D9%85%D9%86-%D8%BA%D8%B2%D8%A9-%D8%A5%D9%84%D9%89-%D8%B9%D9%8A%D9%86-%D8%B4%D9%85%D8%B3-%D8%AA%D8%AF%D8%AE%D9%84-%D8%B7%D8%A8%D9%8A-%D8%AF%D9%82%D9%8A%D9%82-%D9%8A%D9%86%D9%82%D8%B0-%D8%AD%D9%8A%D8%A7%D8%A9-%D9%85%D8%B1%D9%8A%D8%B6-%D9%81%D9%84%D8%B3%D8%B7%D9%8A%D9%86%D9%8A-%D8%A8%D9%82%D8%B3%D8%B7%D8%B1%D8%A9-%D8%A7%D9%84%D9%82%D9%84%D8%A8#education-latestNews",
-          "date": "2026-12-11T00:00:00.000Z",
-          "src": "مصراوي - التعليم"
-        }
-      ]
+      "updates": []
     },
     {
       "id": "pay",
@@ -185,12 +178,6 @@
       ],
       "notes": "مدد الإجازات وأحكام البدلات بترجع لقانون الخدمة المدنية والقرارات المنظمة له. الصفحة بتشرح الإجراء، والنص الرسمي بيتقرأ من مصدره.",
       "updates": [
-        {
-          "t": "جامعة العاصمة تكشف تفاصيل مشاجرة طالبات داخل الحرم الجامعي",
-          "url": "https://www.masrawy.com/news/education-universityeducation/details/2026/12/11/3092498/%D8%AC%D8%A7%D9%85%D8%B9%D8%A9-%D8%A7%D9%84%D8%B9%D8%A7%D8%B5%D9%85%D8%A9-%D8%AA%D9%83%D8%B4%D9%81-%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84-%D9%85%D8%B4%D8%A7%D8%AC%D8%B1%D8%A9-%D8%B7%D8%A7%D9%84%D8%A8%D8%A7%D8%AA-%D8%AF%D8%A7%D8%AE%D9%84-%D8%A7%D9%84%D8%AD%D8%B1%D9%85-%D8%A7%D9%84%D8%AC%D8%A7%D9%85%D8%B9%D9%8A#education-latestNews",
-          "date": "2026-12-11T00:00:00.000Z",
-          "src": "مصراوي - التعليم"
-        },
         {
           "t": "تحديث إجراءات تسجيل استمارة الثانوية العامة 2027 إلكترونياً والأوراق المطلوبة للتقديم",
           "url": "https://edu-news.org/ar/news/2026-12-11/%D8%A5%D8%AC%D8%B1%D8%A7%D8%A1%D8%A7%D8%AA-%D8%AA%D8%B3%D8%AC%D9%8A%D9%84-%D8%A7%D8%B3%D8%AA%D9%85%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%88%D9%8A%D8%A9-%D8%A7%D9%84%D8%B9%D8%A7%D9%85%D8%A9-2027-%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A%D8%A7-%D9%88%D8%A7%D9%84%D8%A3%D9%88%D8%B1%D8%A7/",
@@ -504,14 +491,7 @@
       ],
       "links": [],
       "notes": "الحوكمة هنا عملية مش نظرية: الفصل بين التحصيل والمراجعة هو اللي بيحمي الموظف قبل المؤسسة.",
-      "updates": [
-        {
-          "t": "جامعة عين شمس تنظم ندوة لمواجهة مخاطر الإدمان واستدراج الشباب للتعاطي",
-          "url": "https://www.masrawy.com/news/education-universityeducation/details/2026/12/10/3091775/%D8%AC%D8%A7%D9%85%D8%B9%D8%A9-%D8%B9%D9%8A%D9%86-%D8%B4%D9%85%D8%B3-%D8%AA%D9%86%D8%B8%D9%85-%D9%86%D8%AF%D9%88%D8%A9-%D9%84%D9%85%D9%88%D8%A7%D8%AC%D9%87%D8%A9-%D9%85%D8%AE%D8%A7%D8%B7%D8%B1-%D8%A7%D9%84%D8%A5%D8%AF%D9%85%D8%A7%D9%86-%D9%88%D8%A7%D8%B3%D8%AA%D8%AF%D8%B1%D8%A7%D8%AC-%D8%A7%D9%84%D8%B4%D8%A8%D8%A7%D8%A8-%D9%84%D9%84%D8%AA%D8%B9%D8%A7%D8%B7%D9%8A#education-latestNews",
-          "date": "2026-12-10T00:00:00.000Z",
-          "src": "مصراوي - التعليم"
-        }
-      ]
+      "updates": []
     }
   ],
   "facebook": [
@@ -527,35 +507,35 @@
       "status": "blocked",
       "code": 403,
       "note": "بيرفض القراءة الآلية (بيتفتح من المتصفح)",
-      "checkedAt": "2026-12-12T03:21:47.758Z"
+      "checkedAt": "2026-12-12T19:37:10.841Z"
     },
     {
       "url": "https://moe.gov.eg/ar/important-links/",
       "status": "blocked",
       "code": 403,
       "note": "بيرفض القراءة الآلية (بيتفتح من المتصفح)",
-      "checkedAt": "2026-12-12T03:21:50.933Z"
+      "checkedAt": "2026-12-12T19:37:11.365Z"
     },
     {
       "url": "https://www.gizaedu.net/",
       "status": "ok",
       "code": 200,
       "note": "مقروء",
-      "checkedAt": "2026-12-12T03:21:51.594Z"
+      "checkedAt": "2026-12-12T19:37:12.187Z"
     },
     {
       "url": "https://emis.gov.eg/",
       "status": "ok",
       "code": 200,
       "note": "مقروء",
-      "checkedAt": "2026-12-12T03:21:52.427Z"
+      "checkedAt": "2026-12-12T19:37:14.653Z"
     },
     {
       "url": "https://docs.google.com/forms/d/e/1FAIpQLSdtDb9L6FHlTaaOyPecjlzyE3qB8osutUb_hcB_rrHD5pdgJw/viewform",
       "status": "ok",
       "code": 200,
       "note": "مقروء",
-      "checkedAt": "2026-12-12T03:21:52.699Z"
+      "checkedAt": "2026-12-12T19:37:14.962Z"
     }
   ]
 }
