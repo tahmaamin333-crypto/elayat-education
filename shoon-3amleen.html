@@ -15,15 +15,19 @@ header p{margin:0;opacity:.9;font-size:.95rem}
 .hero{background:#fff;border:1px solid #dbe6e2;border-radius:14px;padding:18px;margin:-34px auto 22px;box-shadow:0 6px 18px rgba(13,92,74,.10);text-align:center}
 .hero h2{margin:0 0 8px;color:var(--g);font-size:1.15rem}
 .hero p{margin:0 0 14px;font-size:.9rem;color:#5b6b66;line-height:1.7}
+.hero .row{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
 .btn{display:inline-block;background:var(--g);color:#fff;text-decoration:none;padding:11px 20px;border-radius:10px;font-weight:600;font-size:.95rem}
 .btn:active{background:var(--g2)}
-.btn.big{padding:14px 28px;font-size:1.05rem}
+.btn2{display:inline-block;background:#fff;color:var(--g);border:2px solid var(--g);text-decoration:none;padding:9px 16px;border-radius:10px;font-weight:600;font-size:.95rem}
+.btn.big{padding:14px 26px;font-size:1.02rem}
+.btn2.big{padding:12px 22px;font-size:1.02rem}
 h2.sec{font-size:1.05rem;color:var(--g);margin:26px 4px 12px;padding-right:10px;border-right:5px solid var(--g)}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:12px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px}
 .card{background:#fff;border:1px solid #dbe6e2;border-radius:12px;padding:14px;display:flex;flex-direction:column;gap:8px}
 .card .t{font-weight:600;font-size:.95rem;line-height:1.5}
 .card .m{font-size:.8rem;color:#6b7c77}
-.card .btn{margin-top:auto;text-align:center;padding:9px 12px;font-size:.9rem}
+.card .row{margin-top:auto;display:flex;gap:8px}
+.card .row a{flex:1;text-align:center;padding:9px 6px;font-size:.88rem}
 footer{text-align:center;padding:26px 16px;color:#6b7c77;font-size:.8rem}
 @media(max-width:420px){header h1{font-size:1.25rem}.grid{grid-template-columns:1fr}}
 </style>
@@ -36,118 +40,134 @@ footer{text-align:center;padding:26px 16px;color:#6b7c77;font-size:.8rem}
 <div class="wrap">
   <div class="hero">
     <h2>قاعدة معرفة شؤون العاملين</h2>
-    <p>كل الملفات في كتاب واحد: ١١٢ صفحة، فهرس بالمواضيع وأرقام الصفحات، ونص قابل للبحث والنسخ.<br>١٨ ملفًا مرتبة في ٧ أقسام.</p>
-    <a class="btn big" href="refs/39-00-qaeedat-maarefa-shoon-3amleen.pdf" download="قاعدة معرفة شؤون العاملين.pdf">⬇ تحميل القاعدة كاملة (PDF)</a>
+    <p>كل الملفات في كتاب واحد: ١٦٢ صفحة، فهرس بالمواضيع وأرقام الصفحات، ونص قابل للبحث والنسخ.<br>٢٠ ملفًا مرتبة في ٨ أقسام.</p>
+    <div class="row">
+      <a class="btn2 big" href="refs/1-00-qaeedat-maarefa-shoon-3amleen.pdf" target="_blank" rel="noopener">👁 معاينة القاعدة</a>
+      <a class="btn big" href="refs/1-00-qaeedat-maarefa-shoon-3amleen.pdf" download="قاعدة معرفة شؤون العاملين.pdf">⬇ تحميل القاعدة كاملة</a>
+    </div>
   </div>
   <h2 class="sec">تعريفات وأوصاف وظيفية</h2>
 <div class="grid">
   <div class="card">
     <div class="t">الوصف الوظيفي: أمين فني مخازن</div>
-    <div class="m">5 صفحة · 2.2 م.ب</div>
-    <a class="btn" href="refs/5-01-wasf-ameen-fanni-makhazen.pdf" download="الوصف الوظيفي: أمين فني مخازن.pdf">⬇ تحميل الملف</a>
+    <div class="m">5 صفحة · PDF</div>
+    <div class="row"><a class="btn2" href="refs/5-01-wasf-ameen-fanni-makhazen.pdf" target="_blank" rel="noopener">👁 معاينة</a><a class="btn" href="refs/5-01-wasf-ameen-fanni-makhazen.pdf" download="الوصف الوظيفي: أمين فني مخازن.pdf">⬇ تحميل</a></div>
   </div>
   <div class="card">
     <div class="t">بطاقة وصف وظيفي: مدير شؤون الطلبة والامتحانات</div>
-    <div class="m">1 صفحة · 0.5 م.ب</div>
-    <a class="btn" href="refs/6-02-bitaqa-wasf-mudir-shoun-talaba.pdf" download="بطاقة وصف وظيفي: مدير شؤون الطلبة والامتحانات.pdf">⬇ تحميل الملف</a>
+    <div class="m">1 صفحة · PDF</div>
+    <div class="row"><a class="btn2" href="refs/6-02-bitaqa-wasf-mudir-shoun-talaba.pdf" target="_blank" rel="noopener">👁 معاينة</a><a class="btn" href="refs/6-02-bitaqa-wasf-mudir-shoun-talaba.pdf" download="بطاقة وصف وظيفي: مدير شؤون الطلبة والامتحانات.pdf">⬇ تحميل</a></div>
   </div>
 </div>
 <h2 class="sec">الترقية</h2>
 <div class="grid">
   <div class="card">
     <div class="t">ملف الترقية كامل</div>
-    <div class="m">9 صفحة · 2.0 م.ب</div>
-    <a class="btn" href="refs/7-03-malaf-tarqiya-kamel.pdf" download="ملف الترقية كامل.pdf">⬇ تحميل الملف</a>
+    <div class="m">9 صفحة · PDF</div>
+    <div class="row"><a class="btn2" href="refs/7-03-malaf-tarqiya-kamel.pdf" target="_blank" rel="noopener">👁 معاينة</a><a class="btn" href="refs/7-03-malaf-tarqiya-kamel.pdf" download="ملف الترقية كامل.pdf">⬇ تحميل</a></div>
   </div>
 </div>
 <h2 class="sec">الإجازات</h2>
 <div class="grid">
   <div class="card">
     <div class="t">ضوابط منح الإجازات بجميع أنواعها</div>
-    <div class="m">2 صفحة · 0.2 م.ب</div>
-    <a class="btn" href="refs/8-04-dawabet-manh-egazat.pdf" download="ضوابط منح الإجازات بجميع أنواعها.pdf">⬇ تحميل الملف</a>
+    <div class="m">2 صفحة · PDF</div>
+    <div class="row"><a class="btn2" href="refs/8-04-dawabet-manh-egazat.pdf" target="_blank" rel="noopener">👁 معاينة</a><a class="btn" href="refs/8-04-dawabet-manh-egazat.pdf" download="ضوابط منح الإجازات بجميع أنواعها.pdf">⬇ تحميل</a></div>
   </div>
   <div class="card">
     <div class="t">إجازة اعتيادية - نموذج طلب</div>
-    <div class="m">1 صفحة · 4.2 م.ب</div>
-    <a class="btn" href="refs/9-05-egaza-eteadiya-namozag.pdf" download="إجازة اعتيادية - نموذج طلب.pdf">⬇ تحميل الملف</a>
+    <div class="m">1 صفحة · PDF</div>
+    <div class="row"><a class="btn2" href="refs/9-05-egaza-eteadiya-namozag.pdf" target="_blank" rel="noopener">👁 معاينة</a><a class="btn" href="refs/9-05-egaza-eteadiya-namozag.pdf" download="إجازة اعتيادية - نموذج طلب.pdf">⬇ تحميل</a></div>
   </div>
   <div class="card">
     <div class="t">قيام وعودة من الإجازة</div>
-    <div class="m">1 صفحة · 0.2 م.ب</div>
-    <a class="btn" href="refs/10-06-qiyam-wa-awda-men-egaza.pdf" download="قيام وعودة من الإجازة.pdf">⬇ تحميل الملف</a>
+    <div class="m">1 صفحة · PDF</div>
+    <div class="row"><a class="btn2" href="refs/10-06-qiyam-wa-awda-men-egaza.pdf" target="_blank" rel="noopener">👁 معاينة</a><a class="btn" href="refs/10-06-qiyam-wa-awda-men-egaza.pdf" download="قيام وعودة من الإجازة.pdf">⬇ تحميل</a></div>
   </div>
   <div class="card">
     <div class="t">رأي التنظيم والإدارة في تأثير إجازة الوضع على الإجازات الاعتيادية</div>
-    <div class="m">3 صفحة · 1.0 م.ب</div>
-    <a class="btn" href="refs/11-07-raay-tanzim-egazet-wada.pdf" download="رأي التنظيم والإدارة في تأثير إجازة الوضع على الإجازات الاعتيادية.pdf">⬇ تحميل الملف</a>
+    <div class="m">3 صفحة · PDF</div>
+    <div class="row"><a class="btn2" href="refs/11-07-raay-tanzim-egazet-wada.pdf" target="_blank" rel="noopener">👁 معاينة</a><a class="btn" href="refs/11-07-raay-tanzim-egazet-wada.pdf" download="رأي التنظيم والإدارة في تأثير إجازة الوضع على الإجازات الاعتيادية.pdf">⬇ تحميل</a></div>
   </div>
 </div>
 <h2 class="sec">المأموريات والتكليفات والإشراف اليومي</h2>
 <div class="grid">
   <div class="card">
     <div class="t">سجل مأموريات العاملين 2025 - 2026</div>
-    <div class="m">2 صفحة · 0.1 م.ب</div>
-    <a class="btn" href="refs/12-08-segl-maamouriyat-2025-2026.pdf" download="سجل مأموريات العاملين 2025 - 2026.pdf">⬇ تحميل الملف</a>
+    <div class="m">2 صفحة · PDF</div>
+    <div class="row"><a class="btn2" href="refs/12-08-segl-maamouriyat-2025-2026.pdf" target="_blank" rel="noopener">👁 معاينة</a><a class="btn" href="refs/12-08-segl-maamouriyat-2025-2026.pdf" download="سجل مأموريات العاملين 2025 - 2026.pdf">⬇ تحميل</a></div>
   </div>
   <div class="card">
     <div class="t">سجل تكليفات المدرسة 2026 - 2027</div>
-    <div class="m">39 صفحة · 3.7 م.ب</div>
-    <a class="btn" href="refs/13-09-segl-taklifat-2026-2027.pdf" download="سجل تكليفات المدرسة 2026 - 2027.pdf">⬇ تحميل الملف</a>
+    <div class="m">39 صفحة · PDF</div>
+    <div class="row"><a class="btn2" href="refs/13-09-segl-taklifat-2026-2027.pdf" target="_blank" rel="noopener">👁 معاينة</a><a class="btn" href="refs/13-09-segl-taklifat-2026-2027.pdf" download="سجل تكليفات المدرسة 2026 - 2027.pdf">⬇ تحميل</a></div>
   </div>
   <div class="card">
     <div class="t">توزيع الإشراف اليومي</div>
-    <div class="m">1 صفحة · 0.1 م.ب</div>
-    <a class="btn" href="refs/14-10-tawzee-eshraf-yawmi.pdf" download="توزيع الإشراف اليومي.pdf">⬇ تحميل الملف</a>
+    <div class="m">1 صفحة · PDF</div>
+    <div class="row"><a class="btn2" href="refs/14-10-tawzee-eshraf-yawmi.pdf" target="_blank" rel="noopener">👁 معاينة</a><a class="btn" href="refs/14-10-tawzee-eshraf-yawmi.pdf" download="توزيع الإشراف اليومي.pdf">⬇ تحميل</a></div>
   </div>
   <div class="card">
     <div class="t">إخطار بانقطاع موظف</div>
-    <div class="m">1 صفحة · 0.0 م.ب</div>
-    <a class="btn" href="refs/3-11-ekhtar-bengtaa-muwazaf.pdf" download="إخطار بانقطاع موظف.pdf">⬇ تحميل الملف</a>
+    <div class="m">1 صفحة · PDF</div>
+    <div class="row"><a class="btn2" href="refs/2-11-ekhtar-bengtaa-muwazaf.pdf" target="_blank" rel="noopener">👁 معاينة</a><a class="btn" href="refs/2-11-ekhtar-bengtaa-muwazaf.pdf" download="إخطار بانقطاع موظف.pdf">⬇ تحميل</a></div>
   </div>
 </div>
 <h2 class="sec">التقارير</h2>
 <div class="grid">
   <div class="card">
     <div class="t">كيفية كتابة التقارير - جروب القيادات التربوية</div>
-    <div class="m">11 صفحة · 2.2 م.ب</div>
-    <a class="btn" href="refs/15-12-kayfeyet-ketabet-taqareer.pdf" download="كيفية كتابة التقارير - جروب القيادات التربوية.pdf">⬇ تحميل الملف</a>
+    <div class="m">11 صفحة · PDF</div>
+    <div class="row"><a class="btn2" href="refs/15-12-kayfeyet-ketabet-taqareer.pdf" target="_blank" rel="noopener">👁 معاينة</a><a class="btn" href="refs/15-12-kayfeyet-ketabet-taqareer.pdf" download="كيفية كتابة التقارير - جروب القيادات التربوية.pdf">⬇ تحميل</a></div>
   </div>
   <div class="card">
     <div class="t">التقارير السنوية لجميع العاملين بالتربية والتعليم</div>
-    <div class="m">12 صفحة · 0.2 م.ب</div>
-    <a class="btn" href="refs/16-13-taqareer-sanawiya.pdf" download="التقارير السنوية لجميع العاملين بالتربية والتعليم.pdf">⬇ تحميل الملف</a>
+    <div class="m">12 صفحة · PDF</div>
+    <div class="row"><a class="btn2" href="refs/16-13-taqareer-sanawiya.pdf" target="_blank" rel="noopener">👁 معاينة</a><a class="btn" href="refs/16-13-taqareer-sanawiya.pdf" download="التقارير السنوية لجميع العاملين بالتربية والتعليم.pdf">⬇ تحميل</a></div>
   </div>
   <div class="card">
     <div class="t">تقارير العمال - نموذج تقويم الكفاءات</div>
-    <div class="m">4 صفحة · 1.2 م.ب</div>
-    <a class="btn" href="refs/17-14-taqareer-ommal.pdf" download="تقارير العمال - نموذج تقويم الكفاءات.pdf">⬇ تحميل الملف</a>
+    <div class="m">4 صفحة · PDF</div>
+    <div class="row"><a class="btn2" href="refs/17-14-taqareer-ommal.pdf" target="_blank" rel="noopener">👁 معاينة</a><a class="btn" href="refs/17-14-taqareer-ommal.pdf" download="تقارير العمال - نموذج تقويم الكفاءات.pdf">⬇ تحميل</a></div>
   </div>
   <div class="card">
     <div class="t">إفادة على رأس العمل</div>
-    <div class="m">4 صفحة · 0.8 م.ب</div>
-    <a class="btn" href="refs/18-15-efada-ala-ras-alamal.pdf" download="إفادة على رأس العمل.pdf">⬇ تحميل الملف</a>
+    <div class="m">4 صفحة · PDF</div>
+    <div class="row"><a class="btn2" href="refs/18-15-efada-ala-ras-alamal.pdf" target="_blank" rel="noopener">👁 معاينة</a><a class="btn" href="refs/18-15-efada-ala-ras-alamal.pdf" download="إفادة على رأس العمل.pdf">⬇ تحميل</a></div>
   </div>
 </div>
 <h2 class="sec">الحوافز والحصص</h2>
 <div class="grid">
   <div class="card">
     <div class="t">حافز التطوير والحصص الزائدة للمعلمين</div>
-    <div class="m">4 صفحة · 0.1 م.ب</div>
-    <a class="btn" href="refs/19-16-hafez-tatweer-wa-hessas.pdf" download="حافز التطوير والحصص الزائدة للمعلمين.pdf">⬇ تحميل الملف</a>
+    <div class="m">4 صفحة · PDF</div>
+    <div class="row"><a class="btn2" href="refs/19-16-hafez-tatweer-wa-hessas.pdf" target="_blank" rel="noopener">👁 معاينة</a><a class="btn" href="refs/19-16-hafez-tatweer-wa-hessas.pdf" download="حافز التطوير والحصص الزائدة للمعلمين.pdf">⬇ تحميل</a></div>
   </div>
 </div>
 <h2 class="sec">أسئلة المقابلات الشخصية</h2>
 <div class="grid">
   <div class="card">
     <div class="t">أسئلة مدير ووكيل إدارة - كاملة</div>
-    <div class="m">3 صفحة · 1.0 م.ب</div>
-    <a class="btn" href="refs/20-17-asela-mudir-wa-wakil-edara.pdf" download="أسئلة مدير ووكيل إدارة - كاملة.pdf">⬇ تحميل الملف</a>
+    <div class="m">3 صفحة · PDF</div>
+    <div class="row"><a class="btn2" href="refs/20-17-asela-mudir-wa-wakil-edara.pdf" target="_blank" rel="noopener">👁 معاينة</a><a class="btn" href="refs/20-17-asela-mudir-wa-wakil-edara.pdf" download="أسئلة مدير ووكيل إدارة - كاملة.pdf">⬇ تحميل</a></div>
   </div>
   <div class="card">
     <div class="t">أسئلة المقابلة الشخصية لوظيفة وكيل ومدير مدرسة</div>
-    <div class="m">7 صفحة · 2.0 م.ب</div>
-    <a class="btn" href="refs/21-18-asela-moqabala-wakil-mudir.pdf" download="أسئلة المقابلة الشخصية لوظيفة وكيل ومدير مدرسة.pdf">⬇ تحميل الملف</a>
+    <div class="m">7 صفحة · PDF</div>
+    <div class="row"><a class="btn2" href="refs/21-18-asela-moqabala-wakil-mudir.pdf" target="_blank" rel="noopener">👁 معاينة</a><a class="btn" href="refs/21-18-asela-moqabala-wakil-mudir.pdf" download="أسئلة المقابلة الشخصية لوظيفة وكيل ومدير مدرسة.pdf">⬇ تحميل</a></div>
+  </div>
+  <div class="card">
+    <div class="t">أسئلة التوجيه الفني الجديدة - بعد حجب البيانات الشخصية</div>
+    <div class="m">13 صفحة · PDF</div>
+    <div class="row"><a class="btn2" href="refs/3-20-asela-tawgee-fanni-redacted.pdf" target="_blank" rel="noopener">👁 معاينة</a><a class="btn" href="refs/3-20-asela-tawgee-fanni-redacted.pdf" download="أسئلة التوجيه الفني الجديدة - بعد حجب البيانات الشخصية.pdf">⬇ تحميل</a></div>
+  </div>
+</div>
+<h2 class="sec">سجلات المجالس</h2>
+<div class="grid">
+  <div class="card">
+    <div class="t">سجل مجلس الأمناء والآباء والمعلمين 2023 - بعد حجب البيانات الشخصية</div>
+    <div class="m">36 صفحة · PDF</div>
+    <div class="row"><a class="btn2" href="refs/2-19-segl-maglis-omanaa-redacted.pdf" target="_blank" rel="noopener">👁 معاينة</a><a class="btn" href="refs/2-19-segl-maglis-omanaa-redacted.pdf" download="سجل مجلس الأمناء والآباء والمعلمين 2023 - بعد حجب البيانات الشخصية.pdf">⬇ تحميل</a></div>
   </div>
 </div>
 </div>
