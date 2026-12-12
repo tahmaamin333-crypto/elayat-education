@@ -1,0 +1,25 @@
+name: بنك أسئلة شؤون العاملين النهائي
+on:
+  push:
+    paths:
+      - '.github/workflows/fix-hr4.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  fix:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: تثبيت البنك المنضّف
+        run: |
+          set -e
+          git config user.name "hr-fix-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git mv -f 5-hr-questions.json hr-questions.json
+          git rm -f 4-hr-questions.json || true
+          git rm -f .github/workflows/fix-hr4.yml
+          node -e "const d=require('./hr-questions.json'); if(!Array.isArray(d)||d.length%4!==0) throw new Error('bad bank'); console.log('questions:',d.length)"
+          git add -A
+          git commit -m "بنك أسئلة شؤون العاملين: 136 سؤال وإجابة من غير تكرار"
+          git push
