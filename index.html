@@ -76,48 +76,81 @@
 })();
 </script>
 
+
+
 <script>
-/* زر حذف الإعلانات: يستبدل loadFeed بنسخة بتبعت هوية المستخدم وتوري زر الحذف لمن ليه حق */
+/* زر حذف الإعلانات: يقرأ إعلانات القسم بهوية المستخدم ويعرض زر الحذف للمصرح لهم */
 (function(){
- function install(){
-  if(typeof window.loadFeed !== 'function' || typeof window.jsonp !== 'function' || typeof window.esc !== 'function') return false;
-  if(window.__delInstalled) return true;
-  window.__delInstalled = true;
-  window.loadFeed = async function(dept){
-   var el = document.getElementById('feed'); if(!el) return;
-   el.innerHTML = "<p class='muted'>جاري تحميل الإعلانات...</p>";
-   var v = {}; try{ v = JSON.parse(localStorage.getItem('visitor')||'{}'); }catch(e){}
-   var q = '?dept=' + encodeURIComponent(dept) + '&phone=' + encodeURIComponent(v.phone||'') + '&email=' + encodeURIComponent(v.email||'');
-   var d = await jsonp(S.visitorsEndpoint + q, 'f');
-   if(!d || !d.length){ el.innerHTML = "<p class='muted'>لا توجد إعلانات بعد.</p>"; return; }
-   el.innerHTML = d.map(function(p){
-    var del = p.canDel ? '<div class="pdel"><button type="button" class="btn delbtn" data-id="'+p.id+'" data-dept="'+esc(p.dept||dept)+'" style="background:#b3261e;margin-top:8px">🗑 حذف الإعلان</button></div>' : '';
-    return '<div class="post">' +
-     (p.img ? '<img class="pimg" src="'+esc(p.img)+'" alt="" loading="lazy">' : '') +
-     '<div class="phead"><b>'+esc(p.name)+'</b><small>'+new Date(p.time).toLocaleString('ar-EG')+'</small></div>' +
-     '<p>'+esc(p.text)+'</p>' +
-     (p.link ? '<a href="'+esc(p.link)+'" target="_blank" rel="noopener">فتح الرابط ←</a>' : '') + del +
-    '</div>';
-   }).join('');
-   Array.prototype.forEach.call(el.querySelectorAll('button.delbtn'), function(b){
-    b.onclick = function(){ window.delAnnounce(b.getAttribute('data-id'), b.getAttribute('data-dept'), b); };
-   });
-  };
-  window.delAnnounce = async function(id, dept, btn){
-   if(!confirm('تأكيد حذف الإعلان؟ الحذف نهائي.')) return;
-   var v = {}; try{ v = JSON.parse(localStorage.getItem('visitor')||'{}'); }catch(e){}
-   var old = btn.textContent; btn.disabled = true; btn.textContent = 'جاري الحذف...';
-   var q = new URLSearchParams({action:'delpost', id:id, dept:dept, phone:v.phone||'', email:v.email||''});
-   var r = await jsonp(S.visitorsEndpoint + '?' + q.toString(), 'd');
-   if(r === 'ok'){ loadFeed(dept); return; }
-   if(r === 'denied') alert('مش مسموح لك تحذف الإعلان ده.');
-   else if(r === 'notfound') alert('الإعلان مش موجود، يمكن اتحذف قبل كده.');
-   else alert('تعذر الحذف الآن، جرب تاني.');
-   btn.disabled = false; btn.textContent = old;
-  };
-  return true;
- }
- setTimeout(install, 400); setTimeout(install, 1500); setTimeout(install, 3000);
+  var EP = (window.SITE && window.SITE.visitorsEndpoint) || '';
+  var lastDept = null, lastSig = '', seq = 0, busy = false;
+  function esc(s){ return String(s==null?'':s).replace(/[&<>"]/g, function(c){ return ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'})[c]; }); }
+  function jsonp(url){
+    return new Promise(function(res){
+      var cb = '__delcb' + (++seq);
+      var done = false;
+      window[cb] = function(d){ done = true; try{ res(d); } finally { try{ delete window[cb]; }catch(e){} } };
+      var s = document.createElement('script');
+      s.src = url + '&callback=' + cb;
+      s.onerror = function(){ if(!done){ try{ delete window[cb]; }catch(e){} res(null); } };
+      document.body.appendChild(s);
+      setTimeout(function(){ if(!done){ try{ delete window[cb]; }catch(e){} res(null); } }, 12000);
+    });
+  }
+  new MutationObserver(function(muts){
+    muts.forEach(function(m){
+      Array.prototype.forEach.call(m.addedNodes || [], function(n){
+        if(n && n.tagName === 'SCRIPT' && n.src && n.src.indexOf('dept=') > -1){
+          try{ var d = new URL(n.src).searchParams.get('dept'); if(d) lastDept = d; }catch(e){}
+        }
+      });
+    });
+  }).observe(document.documentElement, {childList:true, subtree:true});
+
+  function ident(){ var v = {}; try{ v = JSON.parse(localStorage.getItem('visitor')||'{}'); }catch(e){} return v; }
+  function render(feed, d, dept){
+    feed.innerHTML = d.map(function(p){
+      var del = p.canDel ? '<div class="pdel"><button type="button" class="btn delbtn" data-id="'+p.id+'" data-dept="'+esc(p.dept||dept)+'" style="background:#b3261e;margin-top:8px">🗑 حذف الإعلان</button></div>' : '';
+      return '<div class="post">' +
+        (p.img ? '<img class="pimg" src="'+esc(p.img)+'" alt="" loading="lazy">' : '') +
+        '<div class="phead"><b>'+esc(p.name)+'</b><small>'+new Date(p.time).toLocaleString('ar-EG')+'</small></div>' +
+        '<p>'+esc(p.text)+'</p>' +
+        (p.link ? '<a href="'+esc(p.link)+'" target="_blank" rel="noopener">فتح الرابط ←</a>' : '') + del +
+      '</div>';
+    }).join('');
+    Array.prototype.forEach.call(feed.querySelectorAll('button.delbtn'), function(b){
+      b.onclick = function(){ del(b.getAttribute('data-id'), b.getAttribute('data-dept'), b); };
+    });
+  }
+  async function sync(){
+    var feed = document.getElementById('feed');
+    if(!feed || !lastDept || !EP || busy) return;
+    var v = ident();
+    var hasPosts = feed.querySelector('.post');
+    var hasBtn = feed.querySelector('.delbtn');
+    busy = true;
+    var d = await jsonp(EP + '?dept=' + encodeURIComponent(lastDept) + '&phone=' + encodeURIComponent(v.phone||'') + '&email=' + encodeURIComponent(v.email||''));
+    busy = false;
+    if(!Array.isArray(d)) return;
+    var anyCan = d.some(function(p){ return p.canDel; });
+    var sig = JSON.stringify(d.map(function(p){ return [p.id, p.canDel?1:0]; })) + '|' + (v.phone||'') + '|' + (v.email||'');
+    if(sig === lastSig && (!anyCan || hasBtn)) return;
+    lastSig = sig;
+    render(feed, d, lastDept);
+  }
+  async function del(id, dept, btn){
+    if(!confirm('تأكيد حذف الإعلان؟ الحذف نهائي.')) return;
+    var v = ident(), old = btn.textContent;
+    btn.disabled = true; btn.textContent = 'جاري الحذف...';
+    var q = new URLSearchParams({action:'delpost', id:id, dept:dept, phone:v.phone||'', email:v.email||''});
+    var r = await jsonp(EP + '?' + q.toString());
+    if(r === 'ok'){ lastSig = ''; lastDept = dept; sync(); return; }
+    if(r === 'denied') alert('مش مسموح لك تحذف الإعلان ده.');
+    else if(r === 'notfound') alert('الإعلان مش موجود، يمكن اتحذف قبل كده.');
+    else alert('تعذر الحذف الآن، جرب تاني.');
+    btn.disabled = false; btn.textContent = old;
+  }
+  setInterval(sync, 1300);
+  window.addEventListener('hashchange', function(){ lastSig = ''; setTimeout(sync, 800); });
 })();
 </script>
 
