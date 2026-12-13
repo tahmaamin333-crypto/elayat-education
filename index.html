@@ -75,4 +75,50 @@
  setTimeout(inject,500); setTimeout(inject,1500);
 })();
 </script>
+
+<script>
+/* زر حذف الإعلانات: يستبدل loadFeed بنسخة بتبعت هوية المستخدم وتوري زر الحذف لمن ليه حق */
+(function(){
+ function install(){
+  if(typeof window.loadFeed !== 'function' || typeof window.jsonp !== 'function' || typeof window.esc !== 'function') return false;
+  if(window.__delInstalled) return true;
+  window.__delInstalled = true;
+  window.loadFeed = async function(dept){
+   var el = document.getElementById('feed'); if(!el) return;
+   el.innerHTML = "<p class='muted'>جاري تحميل الإعلانات...</p>";
+   var v = {}; try{ v = JSON.parse(localStorage.getItem('visitor')||'{}'); }catch(e){}
+   var q = '?dept=' + encodeURIComponent(dept) + '&phone=' + encodeURIComponent(v.phone||'') + '&email=' + encodeURIComponent(v.email||'');
+   var d = await jsonp(S.visitorsEndpoint + q, 'f');
+   if(!d || !d.length){ el.innerHTML = "<p class='muted'>لا توجد إعلانات بعد.</p>"; return; }
+   el.innerHTML = d.map(function(p){
+    var del = p.canDel ? '<div class="pdel"><button type="button" class="btn delbtn" data-id="'+p.id+'" data-dept="'+esc(p.dept||dept)+'" style="background:#b3261e;margin-top:8px">🗑 حذف الإعلان</button></div>' : '';
+    return '<div class="post">' +
+     (p.img ? '<img class="pimg" src="'+esc(p.img)+'" alt="" loading="lazy">' : '') +
+     '<div class="phead"><b>'+esc(p.name)+'</b><small>'+new Date(p.time).toLocaleString('ar-EG')+'</small></div>' +
+     '<p>'+esc(p.text)+'</p>' +
+     (p.link ? '<a href="'+esc(p.link)+'" target="_blank" rel="noopener">فتح الرابط ←</a>' : '') + del +
+    '</div>';
+   }).join('');
+   Array.prototype.forEach.call(el.querySelectorAll('button.delbtn'), function(b){
+    b.onclick = function(){ window.delAnnounce(b.getAttribute('data-id'), b.getAttribute('data-dept'), b); };
+   });
+  };
+  window.delAnnounce = async function(id, dept, btn){
+   if(!confirm('تأكيد حذف الإعلان؟ الحذف نهائي.')) return;
+   var v = {}; try{ v = JSON.parse(localStorage.getItem('visitor')||'{}'); }catch(e){}
+   var old = btn.textContent; btn.disabled = true; btn.textContent = 'جاري الحذف...';
+   var q = new URLSearchParams({action:'delpost', id:id, dept:dept, phone:v.phone||'', email:v.email||''});
+   var r = await jsonp(S.visitorsEndpoint + '?' + q.toString(), 'd');
+   if(r === 'ok'){ loadFeed(dept); return; }
+   if(r === 'denied') alert('مش مسموح لك تحذف الإعلان ده.');
+   else if(r === 'notfound') alert('الإعلان مش موجود، يمكن اتحذف قبل كده.');
+   else alert('تعذر الحذف الآن، جرب تاني.');
+   btn.disabled = false; btn.textContent = old;
+  };
+  return true;
+ }
+ setTimeout(install, 400); setTimeout(install, 1500); setTimeout(install, 3000);
+})();
+</script>
+
 </body></html>
