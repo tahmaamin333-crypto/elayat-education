@@ -57,17 +57,24 @@ function parseMeta(text) {
 const hostOf = (u) => { try { return new URL(u).hostname.replace(/^www\./, ''); } catch { return ''; } };
 const kindOf = (u) => (/\.pdf(\?|#|$)/i.test(u) ? 'pdf' : /\.docx?(\?|#|$)/i.test(u) ? 'doc' : 'page');
 
-async function fetchText(url, ms = 20000, tries = 2) {
+// إعادة محاولة: أي فشل (شبكة أو كود) بيتعاد مرتين بفاصل قصير قبل ما نعتبر المصدر واقف
+async function fetchText(url, ms = 20000, tries = 3) {
+  let last = { ok: false, status: 0, body: '' };
   for (let i = 0; i < tries; i++) {
     const c = new AbortController(); const t = setTimeout(() => c.abort(), ms);
     try {
       const r = await fetch(url, { headers: { 'user-agent': UA, 'accept-language': 'ar,en;q=0.8' }, redirect: 'follow', signal: c.signal });
-      if (r.status === 429 && i + 1 < tries) { clearTimeout(t); await new Promise(z => setTimeout(z, 4000)); continue; }
-      return { ok: r.ok, status: r.status, body: r.ok ? await r.text() : '' };
-    } catch (e) { return { ok: false, status: 0, body: '', error: String(e.message || e) }; }
-    finally { clearTimeout(t); }
+      if (r.ok) { clearTimeout(t); const body = await r.text(); return { ok: true, status: r.status, body }; }
+      last = { ok: false, status: r.status, body: '' };
+      if (i + 1 < tries) { clearTimeout(t); await new Promise(z => setTimeout(z, r.status === 429 ? 6000 : 3000)); continue; }
+      return last;
+    } catch (e) {
+      last = { ok: false, status: 0, body: '', error: String(e.message || e) };
+      if (i + 1 < tries) { clearTimeout(t); await new Promise(z => setTimeout(z, 3000)); continue; }
+      return last;
+    } finally { clearTimeout(t); }
   }
-  return { ok: false, status: 429, body: '' };
+  return last;
 }
 
 const seenUrl = new Set(), seenTitle = new Set();
@@ -155,6 +162,136 @@ try {
   }
   if (added) console.log(`+ ${added} من القائمة المتحققة`);
 } catch (e) { if (e.code !== 'ENOENT') console.log('notes-extra: ', e.message); }
+
+// دمج مع نسخة اليوم اللي قبله: العنصر القديم بيفضل لو رابطه لسه شغال، وبيتشال بس لو رجع 404 مؤكد
+let prevItems = [];
+try {
+  const { readFile } = await import('node:fs/promises');
+  const prev = JSON.parse(await readFile('notes.json', 'utf8'));
+  prevItems = Array.isArray(prev.items) ? prev.items : [];
+  const candidates = [];
+  for (const it of prevItems) {
+    if (!it || !it.url || !it.title) continue;
+    const key = String(it.url).split('#')[0].replace(/\/$/, '');
+    if (seenUrl.has(key) || seenTitle.has(norm(it.title).slice(0, 90))) continue;
+    candidates.push(it);
+  }
+  const alive = [], gone = [];
+  const LIMIT = 8;
+  for (let i = 0; i < candidates.length; i += LIMIT) {
+    const batch = candidates.slice(i, i + LIMIT);
+    const res = await Promise.all(batch.map(it => fetchText(it.url, 15000, 1).catch(() => ({ status: 0 }))));
+    batch.forEach((it, k) => {
+      const st = res[k] && res[k].status;
+      if (st === 404 || st === 410) gone.push(it); else alive.push(it);
+    });
+    await new Promise(z => setTimeout(z, 800));
+  }
+  let added = 0;
+  for (const it of alive) {
+    const key = String(it.url).split('#')[0].replace(/\/$/, '');
+    const nt = norm(it.title).slice(0, 90);
+    if (seenUrl.has(key) || seenTitle.has(nt)) continue;
+    seenUrl.add(key); seenTitle.add(nt);
+    items.push({ ...it });
+    added++;
+  }
+  console.log(`↺ دمج مع النسخة السابقة: اتضاف ${added}، واتشال ${gone.length} (رابطهم رجع 404)`);
+} catch (e) { if (e.code !== 'ENOENT') console.log('merge notes.json: ', e.message); }
+
+
+// ---- روابط مباشرة: بنحوّل صفحة المذكرة لرابط الملف نفسه لو المصدر بيسمح ----
+const NEEDS_CLICK = ['scribd.com', 'fr.scribd.com']; // محتاجة تسجيل/اشتراك، مفيش رابط مباشر
+
+function setDirect(it, url, kind) {
+  if (!it.pageUrl) it.pageUrl = it.url; // صفحة المذكرة الأصلية
+  it.url = url;
+  it.kind = kind || kindOf(url);
+  it.direct = true;
+}
+
+async function resolveDirect(it) {
+  const pageUrl = it.pageUrl || it.url;
+  if (NEEDS_CLICK.some(h => String(pageUrl).includes(h))) return false;
+  const r = await fetchText(pageUrl, 20000, 2);
+  if (!r.ok || !r.body) return false;
+  let html = r.body;
+
+  // مذكراتي: صفحة الملف فيها لينك /download/، وصفحة التحميل فيها triggerFinalDownload(<id>, 'الرابط')
+  let final = (html.match(/triggerFinalDownload\(\s*\d+\s*,\s*'([^']+)'\s*\)/) || [])[1];
+  if (!final) {
+    const dlHref = (html.match(/href="(https?:\/\/[^"]+\/download\/[^"]+)"/) || [])[1];
+    if (dlHref) {
+      const r2 = await fetchText(dlHref.replace(/&amp;/g, '&'), 20000, 1);
+      if (r2.ok && r2.body) {
+        final = (r2.body.match(/triggerFinalDownload\(\s*\d+\s*,\s*'([^']+)'\s*\)/) || [])[1];
+        html = r2.body;
+      }
+    }
+  }
+  if (final && /^https?:/i.test(final)) { setDirect(it, final.replace(/&amp;/g, '&'), 'pdf'); return true; }
+
+  // أي رابط جوجل درايف → رابط تحميل مباشر (بيقع لو الحصة اليومية خلصت)
+  const dv = html.match(/drive\.google\.com\/file\/d\/([\w-]{10,})/);
+  if (dv) { setDirect(it, 'https://drive.google.com/uc?export=download&id=' + dv[1], 'pdf'); return true; }
+
+  // أي رابط ملف مباشر في الصفحة
+  const fm = html.match(/href="([^"]+\.(?:pdf|docx?|zip))"/i);
+  if (fm) {
+    let u = null;
+    try { u = new URL(fm[1].replace(/&amp;/g, '&'), pageUrl).toString(); } catch (e) { u = null; }
+    if (u) { setDirect(it, u); return true; }
+  }
+  return false;
+}
+
+// روابط مباشرة اتحلّت برا التشغيل (المصدر بيحجب IP السيرفر) ومحفوظة في notes-direct.json
+let directMap = {};
+try {
+  const { readFile } = await import('node:fs/promises');
+  directMap = JSON.parse(await readFile('notes-direct.json', 'utf8')) || {};
+} catch (e) { if (e.code !== 'ENOENT') console.log('notes-direct: ', e.message); }
+{
+  let mapped = 0;
+  for (const it of items) {
+    if (it.direct) continue;
+    const u = directMap[String(it.pageUrl || it.url)];
+    if (u && /^https?:/i.test(u)) { setDirect(it, u, 'pdf'); mapped++; }
+  }
+  if (mapped) console.log('↧ روابط مباشرة من notes-direct.json: ' + mapped);
+}
+
+// احتفظ بالرابط المباشر اللي اتحل قبل كده (المصدر ساعات بيحجب تشغيل جديد، فمش عايزينه يضيع)
+{
+  let kept = 0;
+  const prevDirect = new Map();
+  for (const it of prevItems) {
+    if (it && it.direct && it.url && it.title) prevDirect.set(norm(it.title).slice(0, 90), it);
+  }
+  for (const it of items) {
+    if (it.direct) continue;
+    const p = prevDirect.get(norm(it.title).slice(0, 90));
+    if (p && /^https?:/i.test(p.url)) {
+      it.pageUrl = it.pageUrl || p.pageUrl || it.url;
+      it.url = p.url; it.kind = p.kind || 'pdf'; it.direct = true; kept++;
+    }
+  }
+  if (kept) console.log('♻ روابط مباشرة محفوظة من التشغيل السابق: ' + kept);
+}
+
+// تحويل صفحات المذكرات لروابط ملفات مباشرة (للمصادر اللي بتسمح بده)
+const RESOLVE_MAX = Number(process.env.NOTES_RESOLVE_MAX || 160);
+{
+  const pending = items.filter(it => !it.direct && it.kind === 'page');
+  let tried = 0, resolved = 0;
+  for (const it of pending) {
+    if (tried >= RESOLVE_MAX) break;
+    tried++;
+    try { if (await resolveDirect(it)) resolved++; } catch (e) {}
+    await new Promise(z => setTimeout(z, /mozkrat\.com/.test(it.pageUrl || it.url) ? 7000 : 900));
+  }
+  if (tried) console.log('↧ روابط مباشرة: ' + resolved + ' من ' + tried + ' صفحة');
+}
 
 const stOrder = { 'ابتدائي': 1, 'إعدادي': 2, 'ثانوي': 3 };
 items.sort((a, b) => (stOrder[a.stage] - stOrder[b.stage]) || (a.grade - b.grade) || (a.term - b.term) || a.title.localeCompare(b.title));
