@@ -121,8 +121,14 @@
       b.onclick = function(){ del(b.getAttribute('data-id'), b.getAttribute('data-dept'), b); };
     });
   }
+  function detectDept(){
+    var urls = Array.prototype.slice.call(document.scripts).map(function(s){ return s.src || ''; }).filter(function(u){ return u.indexOf('dept=') > -1; });
+    if(urls.length){ try{ return new URL(urls[urls.length-1]).searchParams.get('dept') || lastDept; }catch(e){} }
+    return lastDept;
+  }
   async function sync(){
     var feed = document.getElementById('feed');
+    if(!lastDept) lastDept = detectDept();
     if(!feed || !lastDept || !EP || busy) return;
     var v = ident();
     var hasPosts = feed.querySelector('.post');
