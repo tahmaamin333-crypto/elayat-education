@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T16:31:45.985Z",
+  "generatedAt": "2026-12-17T22:01:44.151Z",
   "version": 1,
   "title": "التوجيه المالي والإداري",
   "subtitle": "قسم داخل بوابة إدارة العياط التعليمية",
@@ -292,6 +292,12 @@
       "notes": "الصفحة مش بتعرض أرقام حسابات ولا موازنات ولا أرباح وخسائر. المستندات بتتسلم للقسم مباشرة.",
       "updates": [
         {
+          "t": "جامعة أسوان تشارك بـ32 أستاذًا في تقييم مشروعات معرض العلوم والهندسة (صور)",
+          "url": "https://www.masrawy.com/news/education-universityeducation/details/2026/12/17/3095658/%D8%AC%D8%A7%D9%85%D8%B9%D8%A9-%D8%A3%D8%B3%D9%88%D8%A7%D9%86-%D8%AA%D8%B4%D8%A7%D8%B1%D9%83-%D8%A8%D9%8032-%D8%A3%D8%B3%D8%AA%D8%A7%D8%B0-%D8%A7-%D9%81%D9%8A-%D8%AA%D9%82%D9%8A%D9%8A%D9%85-%D9%85%D8%B4%D8%B1%D9%88%D8%B9%D8%A7%D8%AA-%D9%85%D8%B9%D8%B1%D8%B6-%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85-%D9%88%D8%A7%D9%84%D9%87%D9%86%D8%AF%D8%B3%D8%A9-%D8%B5%D9%88%D8%B1-#education-latestNews",
+          "date": "2026-12-17T00:00:00.000Z",
+          "src": "مصراوي - التعليم"
+        },
+        {
           "t": "قرار جديد من التعليم العالي بشأن التقدم لبرنامج دعم المشروعات البحثية بين",
           "url": "https://www.masrawy.com/news/education-universityeducation/details/2026/12/16/3095204/%D9%82%D8%B1%D8%A7%D8%B1-%D8%AC%D8%AF%D9%8A%D8%AF-%D9%85%D9%86-%D8%A7%D9%84%D8%AA%D8%B9%D9%84%D9%8A%D9%85-%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%8A-%D8%A8%D8%B4%D8%A3%D9%86-%D8%A7%D9%84%D8%AA%D9%82%D8%AF%D9%85-%D9%84%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC-%D8%AF%D8%B9%D9%85-%D8%A7%D9%84%D9%85%D8%B4%D8%B1%D9%88%D8%B9%D8%A7%D8%AA-%D8%A7%D9%84%D8%A8%D8%AD%D8%AB%D9%8A%D8%A9-%D8%A8%D9%8A%D9%86#education-latestNews",
           "date": "2026-12-16T00:00:00.000Z",
@@ -302,12 +308,6 @@
           "url": "https://www.masrawy.com/news/education-universityeducation/details/2026/12/16/3095049/%D9%86%D8%A7%D8%AF%D9%8A-%D8%AC%D8%A7%D9%85%D8%B9%D8%A9-%D8%A7%D9%84%D8%B9%D8%A7%D8%B5%D9%85%D8%A9-%D9%8A%D8%B7%D8%B1%D8%AD-%D9%85%D8%B4%D8%B1%D9%88%D8%B9%D8%A7%D8%AA-%D8%A7%D8%B3%D8%AA%D8%AB%D9%85%D8%A7%D8%B1%D9%8A%D8%A9-%D9%88%D8%AA%D8%B1%D9%81%D9%8A%D9%87%D9%8A%D8%A9-%D8%A8%D9%86%D8%B8%D8%A7%D9%85-%D8%AD%D9%82-%D8%A7%D9%84%D8%A7%D9%86%D8%AA%D9%81%D8%A7%D8%B9-#education-latestNews",
           "date": "2026-12-16T00:00:00.000Z",
           "src": "مصراوي - التعليم"
-        },
-        {
-          "t": "تحديث جامعة الدلتا تعلن الفائزين بمسابقة المشروعات الطلابية وتكرم رواد الابتكار",
-          "url": "https://edu-news.org/ar/news/2026-12-15/%D8%AC%D8%A7%D9%85%D8%B9%D8%A9-%D8%A7%D9%84%D8%AF%D9%84%D8%AA%D8%A7-%D8%AA%D8%B9%D9%84%D9%86-%D8%A7%D9%84%D9%81%D8%A7%D8%A6%D8%B2%D9%8A%D9%86-%D8%A8%D9%85%D8%B3%D8%A7%D8%A8%D9%82%D8%A9-%D8%A7%D9%84%D9%85%D8%B4%D8%B1%D9%88%D8%B9%D8%A7%D8%AA-%D8%A7%D9%84%D8%B7%D9%84%D8%A7%D8%A8%D9%8A%D8%A9-%D9%88%D8%AA%D9%83%D8%B1%D9%85/",
-          "date": null,
-          "src": "أخبار التعليم"
         }
       ]
     },
@@ -520,35 +520,35 @@
       "status": "blocked",
       "code": 403,
       "note": "بيرفض القراءة الآلية (بيتفتح من المتصفح)",
-      "checkedAt": "2026-12-17T16:31:43.623Z"
+      "checkedAt": "2026-12-17T22:01:41.835Z"
     },
     {
       "url": "https://moe.gov.eg/ar/important-links/",
       "status": "blocked",
       "code": 403,
       "note": "بيرفض القراءة الآلية (بيتفتح من المتصفح)",
-      "checkedAt": "2026-12-17T16:31:44.254Z"
+      "checkedAt": "2026-12-17T22:01:42.358Z"
     },
     {
       "url": "https://www.gizaedu.net/",
       "status": "ok",
       "code": 200,
       "note": "مقروء",
-      "checkedAt": "2026-12-17T16:31:45.140Z"
+      "checkedAt": "2026-12-17T22:01:43.192Z"
     },
     {
       "url": "https://emis.gov.eg/",
       "status": "ok",
       "code": 200,
       "note": "مقروء",
-      "checkedAt": "2026-12-17T16:31:45.666Z"
+      "checkedAt": "2026-12-17T22:01:43.727Z"
     },
     {
       "url": "https://docs.google.com/forms/d/e/1FAIpQLSdtDb9L6FHlTaaOyPecjlzyE3qB8osutUb_hcB_rrHD5pdgJw/viewform",
       "status": "ok",
       "code": 200,
       "note": "مقروء",
-      "checkedAt": "2026-12-17T16:31:45.985Z"
+      "checkedAt": "2026-12-17T22:01:44.151Z"
     }
   ]
 }
