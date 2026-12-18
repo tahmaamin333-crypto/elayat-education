@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T22:01:44.151Z",
+  "generatedAt": "2026-12-18T01:29:05.106Z",
   "version": 1,
   "title": "التوجيه المالي والإداري",
   "subtitle": "قسم داخل بوابة إدارة العياط التعليمية",
@@ -520,35 +520,35 @@
       "status": "blocked",
       "code": 403,
       "note": "بيرفض القراءة الآلية (بيتفتح من المتصفح)",
-      "checkedAt": "2026-12-17T22:01:41.835Z"
+      "checkedAt": "2026-12-18T01:29:02.338Z"
     },
     {
       "url": "https://moe.gov.eg/ar/important-links/",
       "status": "blocked",
       "code": 403,
       "note": "بيرفض القراءة الآلية (بيتفتح من المتصفح)",
-      "checkedAt": "2026-12-17T22:01:42.358Z"
+      "checkedAt": "2026-12-18T01:29:02.912Z"
     },
     {
       "url": "https://www.gizaedu.net/",
       "status": "ok",
       "code": 200,
       "note": "مقروء",
-      "checkedAt": "2026-12-17T22:01:43.192Z"
+      "checkedAt": "2026-12-18T01:29:03.794Z"
     },
     {
       "url": "https://emis.gov.eg/",
       "status": "ok",
       "code": 200,
       "note": "مقروء",
-      "checkedAt": "2026-12-17T22:01:43.727Z"
+      "checkedAt": "2026-12-18T01:29:04.644Z"
     },
     {
       "url": "https://docs.google.com/forms/d/e/1FAIpQLSdtDb9L6FHlTaaOyPecjlzyE3qB8osutUb_hcB_rrHD5pdgJw/viewform",
       "status": "ok",
       "code": 200,
       "note": "مقروء",
-      "checkedAt": "2026-12-17T22:01:44.151Z"
+      "checkedAt": "2026-12-18T01:29:05.106Z"
     }
   ]
 }
