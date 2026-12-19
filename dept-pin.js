@@ -1,8 +1,8 @@
 (function(){
   var CSS="#dpin{margin:14px 0 6px}"+
    "#dpin .dpin-h{font-size:15px;font-weight:700;color:#3f1c72;margin:0 0 8px;display:flex;align-items:center;gap:6px}"+
-   "#dpin .dpin-g{display:grid;grid-template-columns:1fr 1fr;gap:12px}"+
-   "@media(max-width:420px){#dpin .dpin-g{grid-template-columns:1fr}}"+
+   "#dpin .dpin-g{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}"+
+   "@media(max-width:760px){#dpin .dpin-g{grid-template-columns:1fr}}"+
    "#dpin a.tile{display:block;text-decoration:none;border-radius:16px;padding:16px 14px;border:2px solid #7c4dff;background:linear-gradient(160deg,#f6f1ff 0%,#ffffff 70%);box-shadow:0 6px 18px rgba(91,42,158,.16);position:relative;overflow:hidden}"+
    "#dpin a.tile .ic{font-size:30px;line-height:1;margin-bottom:6px}"+
    "#dpin a.tile b{display:block;font-size:17px;color:#3f1c72;margin-bottom:4px}"+
@@ -13,13 +13,19 @@
     var gh=document.getElementById("ghome"); if(!gh) return;
     if(document.getElementById("dpin")) return;
     var fin=gh.querySelector('a.tile[href="#/role/finance"]');
+    var lk=gh.querySelector('a.tile[href="#/links"]');
     var pr=gh.querySelector('a.tile[href="#/pr"]');
     if(!fin||!pr) return;
     st();
     var box=document.createElement("div"); box.id="dpin";
     var h=document.createElement("div"); h.className="dpin-h"; h.textContent="⭐ أهم الأقسام";
     var g=document.createElement("div"); g.className="dpin-g";
-    [fin,pr].forEach(function(a){
+    var order=[fin,lk,pr].filter(Boolean);
+    if(lk){ var b=lk.querySelector("b"), sm=lk.querySelector("small");
+      if(b) b.textContent="الفيديوهات المتاحة للطلاب";
+      if(sm) sm.textContent="فيديوهات وقنوات لكل مرحلة وصف ومادة";
+    }
+    order.forEach(function(a){
       var c=a.cloneNode(true);
       c.classList.add("dpin-tile");
       g.appendChild(c);
