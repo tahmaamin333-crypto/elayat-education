@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>بوابة إدارة العياط التعليمية</title><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Noto+Naskh+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="style.css?v=29"></head>
+<body>
+<!-- معالم الجيزة: أهرامات وبرج القاهرة - رسم أصلي بالخطوط -->
+<svg class="landmarks" viewBox="0 0 1200 260" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+ <g fill="none" stroke="#5b2a9e" stroke-width="4" stroke-linejoin="round">
+  <path d="M90 245 L270 80 L450 245 Z"/>
+  <path d="M330 245 L450 120 L570 245 Z"/>
+  <path d="M480 245 L580 145 L680 245 Z"/>
+  <path d="M270 80 L270 245" stroke-width="2" opacity=".5"/>
+ </g>
+ <g fill="none" stroke="#f08a24" stroke-width="4" stroke-linecap="round">
+  <path d="M880 245 L892 130 L908 130 L920 245"/>
+  <ellipse cx="900" cy="116" rx="30" ry="16"/>
+  <path d="M888 130 L900 100 L912 130"/>
+  <path d="M886 160 L914 160 M884 190 L916 190 M882 220 L918 220"/>
+ </g>
+ <g fill="none" stroke="#5b2a9e" stroke-width="4" stroke-linecap="round">
+  <path d="M1040 245 L1040 170"/>
+  <path d="M1040 170 Q1010 140 985 155 M1040 170 Q1070 140 1095 155 M1040 170 Q1015 165 1000 185 M1040 170 Q1065 165 1080 185 M1040 170 L1040 140"/>
+ </g>
+ <path d="M0 246 L1200 246" stroke="#5b2a9e" stroke-width="3"/>
+</svg>
+<aside class="fp fp-l" aria-label="اختصارات الأقسام"><div class="fb r"><a href="finance.html">التوجيه المالي</a><a href="references.html">المراجع والإجراءات</a><a href="shoon-3amleen.html">مكتبة شؤون العاملين</a><a href="#/role/follow">المتابعة</a><span class="fl">الأقسام</span></div><div class="fb w"><a href="#/role/plan">التخطيط</a><a href="#/role/hr">شؤون العاملين</a><span class="fl">التخطيط والشؤون</span></div><div class="fb b"><a href="#/teachers">تنسيق المعلمين</a><a href="#/admins">تنسيق الإداريين</a><span class="fl">تنسيق</span></div></aside>
+<aside class="fp fp-r" aria-label="اختصارات الأقسام"><div class="fb r"><a href="#/pr">العلاقات العامة</a><a href="#/pay">الصرف والحوافز</a><span class="fl">إعلانات</span></div><div class="fb w"><a href="#/role/school">المدارس</a><span class="fl">مجتمع</span></div><div class="fb b"><a href="#/">الرئيسية</a><span class="fl">الإدارة</span></div></aside>
+<div class="top"><div class="wrap"><a class="brand" href="#/"><svg class="logo" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="22" fill="#5b2a9e"/><path d="M10 31V15c5-2 10-1 14 2 4-3 9-4 14-2v16c-5-2-10-1-14 2-4-3-9-4-14-2z" fill="#fff"/><path d="M24 17v16" stroke="#5b2a9e" stroke-width="2"/><circle cx="24" cy="10" r="3" fill="#f08a24"/></svg><span id="nm"></span></a><span id="who" class="who"></span><a class="btn wa" id="wa" target="_blank" rel="noopener">واتساب</a></div></div>
+<div class="ticker" id="ticker" aria-label="آخر الإعلانات"><span class="tk-label">📢 آخر الإعلانات</span><div class="tk-view"><div class="tk-track" id="tk"></div></div></div>
+<main id="app"></main>
+<footer><div class="wrap">مع تحيات <b id="own"></b> · <span id="ph"></span> · <a href="#" onclick="document.getElementById('wa').click();return false">تواصل واتساب</a></div></footer>
+<script src="https://accounts.google.com/gsi/client" async defer></script><script src="config.js?v=29"></script><script src="app.js?v=29"></script>
+<script src="dept-cta.js?v=1" defer></script>
+<script src="dept-feed.js?v=1" defer></script>
+<script src="dept-school.js?v=1" defer></script>
+<script src="pr-posts2.js?v=2" defer></script>
+<script src="courses-fill.js?v=3" defer></script>
+<script src="dept-pin.js?v=2" defer></script>
+<script src="dept-hrq.js?v=1" defer></script>
+<script src="dept-tools.js?v=1" defer></script>
+<script src="refs-block.js?v=1" defer></script>
+<script src="dept-posts.js?v=1" defer></script>
+
+<script>
+(function(){
+ function add(){
+  var app=document.getElementById('app'); if(!app) return;
+  var grids=app.querySelectorAll('.grid'); if(!grids.length) return;
+  var g=grids[grids.length-1];
+  if(g.querySelector('a[href="shoon-3amleen.html"]')) return;
+  var a=document.createElement('a'); a.className='tile'; a.href='shoon-3amleen.html';
+  a.innerHTML='<div class="ic">\ud83d\udcda</div><b>\u0645\u0643\u062a\u0628\u0629 \u0634\u0624\u0648\u0646 \u0627\u0644\u0639\u0627\u0645\u0644\u064a\u0646</b><small>\u0627\u0644\u0646\u0645\u0627\u0630\u062c \u0648\u0627\u0644\u0644\u0648\u0627\u0626\u062d \u0648\u0627\u0644\u0625\u062c\u0631\u0627\u0621\u0627\u062a</small>';
+  g.appendChild(a);
+ }
+ setTimeout(add,600); setTimeout(add,1800); setTimeout(add,3500);
+ window.addEventListener('hashchange',function(){setTimeout(add,600);setTimeout(add,1800);});
+})();
+</script>
+
+<script>
+(function(){
+ var BLOCK_ID='hr-library-block';
+ var CSS='background:linear-gradient(135deg,#0d5c4a,#0a4638);color:#fff;border-radius:14px;padding:18px 16px;margin:14px 0 18px;box-shadow:0 6px 18px rgba(13,92,74,.18);text-align:center';
+ var BTN='display:inline-block;background:#fff;color:#0d5c4a;text-decoration:none;font-weight:700;padding:12px 24px;border-radius:10px;font-size:1rem;margin-top:10px';
+ function inject(){
+  if(location.hash.indexOf('#/role/hr')!==0) return;
+  var app=document.getElementById('app'); if(!app) return;
+  if(app.querySelector('#'+BLOCK_ID)) return;
+  var wrap=app.querySelector('.wrap')||app;
+  var d=document.createElement('div'); d.id=BLOCK_ID; d.setAttribute('style',CSS);
+  d.innerHTML='<div style="font-size:1.15rem;font-weight:700;margin-bottom:6px">\u0645\u0643\u062a\u0628\u0629 \u0634\u0624\u0648\u0646 \u0627\u0644\u0639\u0627\u0645\u0644\u064a\u0646</div>'
+   +'<div style="font-size:.9rem;opacity:.92;line-height:1.7">\u0642\u0627\u0639\u062f\u0629 \u0645\u0639\u0631\u0641\u0629 \u0634\u0624\u0648\u0646 \u0627\u0644\u0639\u0627\u0645\u0644\u064a\u0646: 20 \u0645\u0644\u0641\u064b\u0627 \u0641\u064a 8 \u0623\u0642\u0633\u0627\u0645 \u2014 \u0646\u0645\u0627\u0630\u062c \u0648\u0644\u0648\u0627\u0626\u062d \u0648\u0625\u062c\u0631\u0627\u0621\u0627\u062a\u060c \u0645\u0639\u0627\u064a\u0646\u0629 \u0648\u062a\u062d\u0645\u064a\u0644 \u0628\u062f\u0648\u0646 \u062a\u0633\u062c\u064a\u0644 \u062f\u062e\u0648\u0644</div>'
+   +'<a href="shoon-3amleen.html" style="'+BTN+'">\ud83d\udcda \u0627\u0641\u062a\u062d \u0645\u0643\u062a\u0628\u0629 \u0634\u0624\u0648\u0646 \u0627\u0644\u0639\u0627\u0645\u0644\u064a\u0646</a>';
+  wrap.insertBefore(d, wrap.firstChild);
+ }
+ window.addEventListener('hashchange',function(){setTimeout(inject,120);});
+ var app=document.getElementById('app');
+ if(app){ new MutationObserver(function(){inject();}).observe(app,{childList:true}); }
+ setTimeout(inject,500); setTimeout(inject,1500);
+})();
+</script>
+
+
+
+<script>
+/* زر حذف الإعلانات: يقرأ إعلانات القسم بهوية المستخدم ويعرض زر الحذف للمصرح لهم */
+(function(){
+  var EP = (window.SITE && window.SITE.visitorsEndpoint) || '';
+  var lastDept = null, lastSig = '', seq = 0, busy = false;
+  function esc(s){ return String(s==null?'':s).replace(/[&<>"]/g, function(c){ return ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'})[c]; }); }
+  function jsonp(url){
+    return new Promise(function(res){
+      var cb = '__delcb' + (++seq);
+      var done = false;
+      window[cb] = function(d){ done = true; try{ res(d); } finally { try{ delete window[cb]; }catch(e){} } };
+      var s = document.createElement('script');
+      s.src = url + '&callback=' + cb;
+      s.onerror = function(){ if(!done){ try{ delete window[cb]; }catch(e){} res(null); } };
+      document.body.appendChild(s);
+      setTimeout(function(){ if(!done){ try{ delete window[cb]; }catch(e){} res(null); } }, 12000);
+    });
+  }
+  new MutationObserver(function(muts){
+    muts.forEach(function(m){
+      Array.prototype.forEach.call(m.addedNodes || [], function(n){
+        if(n && n.tagName === 'SCRIPT' && n.src && n.src.indexOf('dept=') > -1){
+          try{ var d = new URL(n.src).searchParams.get('dept'); if(d) lastDept = d; }catch(e){}
+        }
+      });
+    });
+  }).observe(document.documentElement, {childList:true, subtree:true});
+
+  function ident(){ var v = {}; try{ v = JSON.parse(localStorage.getItem('visitor')||'{}'); }catch(e){} return v; }
+  function render(feed, d, dept){
+    feed.innerHTML = d.map(function(p){
+      var del = p.canDel ? '<div class="pdel"><button type="button" class="btn delbtn" data-id="'+p.id+'" data-dept="'+esc(p.dept||dept)+'" style="background:#b3261e;margin-top:8px">🗑 حذف الإعلان</button></div>' : '';
+      return '<div class="post">' +
+        (p.img ? '<img class="pimg" src="'+esc(p.img)+'" alt="" loading="lazy">' : '') +
+        '<div class="phead"><b>'+esc(p.name)+'</b><small>'+new Date(p.time).toLocaleString('ar-EG')+'</small></div>' +
+        '<p>'+esc(p.text)+'</p>' +
+        (p.link ? '<a href="'+esc(p.link)+'" target="_blank" rel="noopener">فتح الرابط ←</a>' : '') + del +
+      '</div>';
+    }).join('');
+    Array.prototype.forEach.call(feed.querySelectorAll('button.delbtn'), function(b){
+      b.onclick = function(){ del(b.getAttribute('data-id'), b.getAttribute('data-dept'), b); };
+    });
+  }
+  function detectDept(){
+    var urls = Array.prototype.slice.call(document.scripts).map(function(s){ return s.src || ''; }).filter(function(u){ return u.indexOf('dept=') > -1; });
+    if(urls.length){ try{ return new URL(urls[urls.length-1]).searchParams.get('dept') || lastDept; }catch(e){} }
+    return lastDept;
+  }
+  async function sync(){
+    var feed = document.getElementById('feed');
+    if(!lastDept) lastDept = detectDept();
+    if(!feed || !lastDept || !EP || busy) return;
+    var v = ident();
+    var hasPosts = feed.querySelector('.post');
+    var hasBtn = feed.querySelector('.delbtn');
+    busy = true;
+    var d = await jsonp(EP + '?dept=' + encodeURIComponent(lastDept) + '&phone=' + encodeURIComponent(v.phone||'') + '&email=' + encodeURIComponent(v.email||''));
+    busy = false;
+    if(!Array.isArray(d)) return;
+    var anyCan = d.some(function(p){ return p.canDel; });
+    var sig = JSON.stringify(d.map(function(p){ return [p.id, p.canDel?1:0]; })) + '|' + (v.phone||'') + '|' + (v.email||'');
+    if(sig === lastSig && (!anyCan || hasBtn)) return;
+    lastSig = sig;
+    render(feed, d, lastDept);
+  }
+  async function del(id, dept, btn){
+    if(!confirm('تأكيد حذف الإعلان؟ الحذف نهائي.')) return;
+    var v = ident(), old = btn.textContent;
+    btn.disabled = true; btn.textContent = 'جاري الحذف...';
+    var q = new URLSearchParams({action:'delpost', id:id, dept:dept, phone:v.phone||'', email:v.email||''});
+    var r = await jsonp(EP + '?' + q.toString());
+    if(r === 'ok'){ lastSig = ''; lastDept = dept; sync(); return; }
+    if(r === 'denied') alert('مش مسموح لك تحذف الإعلان ده.');
+    else if(r === 'notfound') alert('الإعلان مش موجود، يمكن اتحذف قبل كده.');
+    else alert('تعذر الحذف الآن، جرب تاني.');
+    btn.disabled = false; btn.textContent = old;
+  }
+  setInterval(sync, 1300);
+  window.addEventListener('hashchange', function(){ lastSig = ''; setTimeout(sync, 800); });
+})();
+</script>
+
+</body></html>
