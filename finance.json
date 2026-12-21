@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T08:50:52.485Z",
+  "generatedAt": "2026-12-21T19:48:29.818Z",
   "version": 1,
   "title": "التوجيه المالي والإداري",
   "subtitle": "قسم داخل بوابة إدارة العياط التعليمية",
@@ -305,12 +305,6 @@
       "notes": "الصفحة مش بتعرض أرقام حسابات ولا موازنات ولا أرباح وخسائر. المستندات بتتسلم للقسم مباشرة.",
       "updates": [
         {
-          "t": "جامعة المنصورة تخصص 10 ملايين جنيه لتمويل 5 مشروعات بحثية وابتكارية",
-          "url": "https://www.masrawy.com/news/education-universityeducation/details/2026/12/19/3096399/%D8%AC%D8%A7%D9%85%D8%B9%D8%A9-%D8%A7%D9%84%D9%85%D9%86%D8%B5%D9%88%D8%B1%D8%A9-%D8%AA%D8%AE%D8%B5%D8%B5-10-%D9%85%D9%84%D8%A7%D9%8A%D9%8A%D9%86-%D8%AC%D9%86%D9%8A%D9%87-%D9%84%D8%AA%D9%85%D9%88%D9%8A%D9%84-5-%D9%85%D8%B4%D8%B1%D9%88%D8%B9%D8%A7%D8%AA-%D8%A8%D8%AD%D8%AB%D9%8A%D8%A9-%D9%88%D8%A7%D8%A8%D8%AA%D9%83%D8%A7%D8%B1%D9%8A%D8%A9#education-latestNews",
-          "date": "2026-12-19T00:00:00.000Z",
-          "src": "مصراوي - التعليم"
-        },
-        {
           "t": "تحديث مد فترة التقديم للنداء التاسع للمشروعات البحثية المشتركة بين مصر والصين",
           "url": "https://edu-news.org/ar/news/2026-12-16/%D9%85%D8%AF-%D9%81%D8%AA%D8%B1%D8%A9-%D8%A7%D9%84%D8%AA%D9%82%D8%AF%D9%8A%D9%85-%D9%84%D9%84%D9%86%D8%AF%D8%A7%D8%A1-%D8%A7%D9%84%D8%AA%D8%A7%D8%B3%D8%B9-%D9%84%D9%84%D9%85%D8%B4%D8%B1%D9%88%D8%B9%D8%A7%D8%AA-%D8%A7%D9%84%D8%A8%D8%AD%D8%AB%D9%8A%D8%A9-%D8%A7%D9%84%D9%85%D8%B4%D8%AA%D8%B1%D9%83%D8%A9-%D8%A8%D9%8A%D9%86/",
           "date": null,
@@ -541,35 +535,35 @@
       "status": "blocked",
       "code": 403,
       "note": "بيرفض القراءة الآلية (بيتفتح من المتصفح)",
-      "checkedAt": "2026-12-21T08:50:49.933Z"
+      "checkedAt": "2026-12-21T19:48:25.074Z"
     },
     {
       "url": "https://moe.gov.eg/ar/important-links/",
       "status": "blocked",
       "code": 403,
       "note": "بيرفض القراءة الآلية (بيتفتح من المتصفح)",
-      "checkedAt": "2026-12-21T08:50:50.521Z"
+      "checkedAt": "2026-12-21T19:48:25.713Z"
     },
     {
       "url": "https://www.gizaedu.net/",
       "status": "ok",
       "code": 200,
       "note": "مقروء",
-      "checkedAt": "2026-12-21T08:50:51.426Z"
+      "checkedAt": "2026-12-21T19:48:26.523Z"
     },
     {
       "url": "https://emis.gov.eg/",
       "status": "ok",
       "code": 200,
       "note": "مقروء",
-      "checkedAt": "2026-12-21T08:50:51.987Z"
+      "checkedAt": "2026-12-21T19:48:29.422Z"
     },
     {
       "url": "https://docs.google.com/forms/d/e/1FAIpQLSdtDb9L6FHlTaaOyPecjlzyE3qB8osutUb_hcB_rrHD5pdgJw/viewform",
       "status": "ok",
       "code": 200,
       "note": "مقروء",
-      "checkedAt": "2026-12-21T08:50:52.485Z"
+      "checkedAt": "2026-12-21T19:48:29.818Z"
     }
   ]
 }
