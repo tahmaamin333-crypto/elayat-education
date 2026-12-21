@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T21:33:57.817Z",
+  "generatedAt": "2026-12-21T01:14:39.284Z",
   "version": 1,
   "title": "التوجيه المالي والإداري",
   "subtitle": "قسم داخل بوابة إدارة العياط التعليمية",
@@ -141,6 +141,12 @@
       ],
       "notes": "أرقام المصروفات مش ثابتة ومش منشورة هنا، لأنها بتتغير بقرار كل عام. خُد الرقم من النشرة المعتمدة.",
       "updates": [
+        {
+          "t": "تحديث وزارة التعليم تحذر المدارس الخاصة من تحصيل مبالغ إضافية خارج المصروفات المقررة",
+          "url": "https://edu-news.org/ar/news/2026-12-20/%D9%88%D8%B2%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D8%AA%D8%B9%D9%84%D9%8A%D9%85-%D8%AA%D8%AD%D8%B0%D8%B1-%D8%A7%D9%84%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D8%A7%D9%84%D8%AE%D8%A7%D8%B5%D8%A9-%D9%85%D9%86-%D8%AA%D8%AD%D8%B5%D9%8A%D9%84-%D9%85%D8%A8%D8%A7%D9%84%D8%BA-%D8%A5%D8%B6%D8%A7%D9%81%D9%8A%D8%A9-%D8%AE%D8%A7%D8%B1%D8%AC/",
+          "date": null,
+          "src": "أخبار التعليم"
+        },
         {
           "t": "تحديث سقف جديد لمصروفات المدارس الخاصة والدولية ورد رسوم التقديم للغير مقبولين",
           "url": "https://edu-news.org/ar/news/2026-12-20/%D8%B3%D9%82%D9%81-%D8%AC%D8%AF%D9%8A%D8%AF-%D9%84%D9%85%D8%B5%D8%B1%D9%88%D9%81%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D8%A7%D9%84%D8%AE%D8%A7%D8%B5%D8%A9-%D9%88%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A%D8%A9-%D9%88%D8%B1%D8%AF-%D8%B1%D8%B3%D9%88%D9%85-%D8%A7%D9%84%D8%AA%D9%82%D8%AF%D9%8A%D9%85-%D9%84/",
@@ -535,35 +541,35 @@
       "status": "blocked",
       "code": 403,
       "note": "بيرفض القراءة الآلية (بيتفتح من المتصفح)",
-      "checkedAt": "2026-12-20T21:33:53.088Z"
+      "checkedAt": "2026-12-21T01:14:33.983Z"
     },
     {
       "url": "https://moe.gov.eg/ar/important-links/",
       "status": "blocked",
       "code": 403,
       "note": "بيرفض القراءة الآلية (بيتفتح من المتصفح)",
-      "checkedAt": "2026-12-20T21:33:53.876Z"
+      "checkedAt": "2026-12-21T01:14:34.583Z"
     },
     {
       "url": "https://www.gizaedu.net/",
       "status": "ok",
       "code": 200,
       "note": "مقروء",
-      "checkedAt": "2026-12-20T21:33:54.894Z"
+      "checkedAt": "2026-12-21T01:14:35.636Z"
     },
     {
       "url": "https://emis.gov.eg/",
       "status": "ok",
       "code": 200,
       "note": "مقروء",
-      "checkedAt": "2026-12-20T21:33:57.521Z"
+      "checkedAt": "2026-12-21T01:14:39.003Z"
     },
     {
       "url": "https://docs.google.com/forms/d/e/1FAIpQLSdtDb9L6FHlTaaOyPecjlzyE3qB8osutUb_hcB_rrHD5pdgJw/viewform",
       "status": "ok",
       "code": 200,
       "note": "مقروء",
-      "checkedAt": "2026-12-20T21:33:57.817Z"
+      "checkedAt": "2026-12-21T01:14:39.284Z"
     }
   ]
 }
