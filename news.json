@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-20T23:00:16.474Z",
+ "generatedAt": "2026-12-21T03:34:10.373Z",
  "sources": [
   {
    "id": "masrawy",
@@ -19,8 +19,8 @@
    "id": "taleem-alyoum",
    "name": "التعليم اليوم",
    "url": "https://taleemalyoum.com/",
-   "status": "empty",
-   "count": 0
+   "status": "ok",
+   "count": 25
   },
   {
    "id": "eltalim",
@@ -58,6 +58,15 @@
   }
  ],
  "items": [
+  {
+   "title": "آثار عين شمس تنظم ندوة علمية حول الأسرة والزواج والطلاق في مصر عبر العصور",
+   "url": "https://www.masrawy.com/news/education-universityeducation/details/2026/12/21/3096996/%D8%A2%D8%AB%D8%A7%D8%B1-%D8%B9%D9%8A%D9%86-%D8%B4%D9%85%D8%B3-%D8%AA%D9%86%D8%B8%D9%85-%D9%86%D8%AF%D9%88%D8%A9-%D8%B9%D9%84%D9%85%D9%8A%D8%A9-%D8%AD%D9%88%D9%84-%D8%A7%D9%84%D8%A3%D8%B3%D8%B1%D8%A9-%D9%88%D8%A7%D9%84%D8%B2%D9%88%D8%A7%D8%AC-%D9%88%D8%A7%D9%84%D8%B7%D9%84%D8%A7%D9%82-%D9%81%D9%8A-%D9%85%D8%B5%D8%B1-%D8%B9%D8%A8%D8%B1-%D8%A7%D9%84%D8%B9%D8%B5%D9%88%D8%B1#education-latestNews",
+   "date": "2026-12-21T00:00:00.000Z",
+   "image": "https://media.gemini.media/img/large/2026/1/13/2026_1_13_0_21_16_681.webp",
+   "excerpt": "نظمت كلية الآثار بجامعة عين شمس ندوة علمية حول الأسرة والزواج والطلاق في التراث المصري عبر العصور بمشاركة نخبة من أساتذة الآثار والتاريخ والقانون والطب لمناقشة تطور العلاقات الأسري | مصراوي",
+   "source": "مصراوي - التعليم",
+   "sourceId": "masrawy"
+  },
   {
    "title": "قصر العيني تكشف حقيقة حريق مستشفى الملك فهد",
    "url": "https://www.masrawy.com/news/education-universityeducation/details/2026/12/20/3096782/%D9%82%D8%B5%D8%B1-%D8%A7%D9%84%D8%B9%D9%8A%D9%86%D9%8A-%D8%AA%D9%83%D8%B4%D9%81-%D8%AD%D9%82%D9%8A%D9%82%D8%A9-%D8%AD%D8%B1%D9%8A%D9%82-%D9%85%D8%B3%D8%AA%D8%B4%D9%81%D9%89-%D8%A7%D9%84%D9%85%D9%84%D9%83-%D9%81%D9%87%D8%AF#education-latestNews",
@@ -158,15 +167,6 @@
    "sourceId": "masrawy"
   },
   {
-   "title": "وزير التعليم العالي يبحث مع وفد ياباني زيادة المنح الدراسية للطلاب الفلسطينيين",
-   "url": "https://www.masrawy.com/news/education-universityeducation/details/2026/12/19/3096301/%D9%88%D8%B2%D9%8A%D8%B1-%D8%A7%D9%84%D8%AA%D8%B9%D9%84%D9%8A%D9%85-%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%8A-%D9%8A%D8%A8%D8%AD%D8%AB-%D9%85%D8%B9-%D9%88%D9%81%D8%AF-%D9%8A%D8%A7%D8%A8%D8%A7%D9%86%D9%8A-%D8%B2%D9%8A%D8%A7%D8%AF%D8%A9-%D8%A7%D9%84%D9%85%D9%86%D8%AD-%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D9%8A%D8%A9-%D9%84%D9%84%D8%B7%D9%84%D8%A7%D8%A8-%D8%A7%D9%84%D9%81%D9%84%D8%B3%D8%B7%D9%8A%D9%86%D9%8A%D9%8A%D9%86#education-latestNews",
-   "date": "2026-12-19T00:00:00.000Z",
-   "image": "https://media.gemini.media/img/large/2026/12/19/2026_12_19_14_53_25_841.webp",
-   "excerpt": "بحث وزير التعليم العالي مع وفد ياباني برئاسة آبي توشيكو التوسع في المنح الدراسية المقدمة للطلاب الفلسطينيين من قطاع غزة التفاصيل من هنا | مصراوي",
-   "source": "مصراوي - التعليم",
-   "sourceId": "masrawy"
-  },
-  {
    "title": "تحديث وزارة التعليم تحذر المدارس الخاصة من تحصيل مبالغ إضافية خارج المصروفات المقررة",
    "url": "https://edu-news.org/ar/news/2026-12-20/%D9%88%D8%B2%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D8%AA%D8%B9%D9%84%D9%8A%D9%85-%D8%AA%D8%AD%D8%B0%D8%B1-%D8%A7%D9%84%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D8%A7%D9%84%D8%AE%D8%A7%D8%B5%D8%A9-%D9%85%D9%86-%D8%AA%D8%AD%D8%B5%D9%8A%D9%84-%D9%85%D8%A8%D8%A7%D9%84%D8%BA-%D8%A5%D8%B6%D8%A7%D9%81%D9%8A%D8%A9-%D8%AE%D8%A7%D8%B1%D8%AC/",
    "date": null,
@@ -233,7 +233,7 @@
    "title": "تحديث التعليم العالي تفتح باب التقديم لبرنامج «بوصلة الابتكار» لطلاب الجامعات",
    "url": "https://edu-news.org/ar/news/2026-12-18/%D8%A7%D9%84%D8%AA%D8%B9%D9%84%D9%8A%D9%85-%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%8A-%D8%AA%D9%81%D8%AA%D8%AD-%D8%A8%D8%A7%D8%A8-%D8%A7%D9%84%D8%AA%D9%82%D8%AF%D9%8A%D9%85-%D9%84%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC-%C2%AB%D8%A8%D9%88%D8%B5%D9%84%D8%A9-%D8%A7%D9%84%D8%A7%D8%A8%D8%AA%D9%83%D8%A7%D8%B1%C2%BB-%D9%84%D8%B7%D9%84/",
    "date": null,
-   "image": "https://cdn.sanity.io/images/f7bqs4ud/production/4c7b24568decf8575fd9df3180c9b56220615a41-1672x941.jpg?w=1200&amp;h=628&amp;fit=crop&amp;q=90&amp;fm=jpg",
+   "image": "https://cdn.sanity.io/images/f7bqs4ud/production/65dec7c8494c0ffa8ec9bfe3c3c965ec24f53b85-935x179.png?w=1200&amp;h=630&amp;fit=crop&amp;auto=format",
    "excerpt": "أعلنت وزارة التعليم العالي عن فتح باب التسجيل في برنامج «بوصلة الابتكار» لطلاب الفرقتين الأولى والثانية، بهدف تعزيز ثقافة ريادة الأعمال داخل الجامعات، وذلك حتى 20 ديسمبر الجاري.",
    "source": "أخبار التعليم",
    "sourceId": "edu-news"
@@ -390,6 +390,15 @@
    "excerpt": "",
    "source": "أخبار التعليم",
    "sourceId": "edu-news"
+  },
+  {
+   "title": "القومى للمرأه يهنئ الدكتوره نور الجندى لفوزها بجائزة الدكتور محمد ربيع للبحث العلمى",
+   "url": "https://taleemalyoum.com/?p=60646",
+   "date": null,
+   "image": null,
+   "excerpt": "",
+   "source": "التعليم اليوم",
+   "sourceId": "taleem-alyoum"
   }
  ]
 }
