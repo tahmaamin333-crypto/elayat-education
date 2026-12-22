@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T17:32:54.160Z",
+  "generatedAt": "2026-12-22T23:02:25.013Z",
   "version": 1,
   "title": "التوجيه المالي والإداري",
   "subtitle": "قسم داخل بوابة إدارة العياط التعليمية",
@@ -89,14 +89,7 @@
         }
       ],
       "notes": "موقع الوزارة بيرفض القراءة الآلية، فالرابط بيتفتح من المتصفح مباشرة. الصفحة هنا بتشرح الإجراء، ومش بتستضيف نصوص القرارات.",
-      "updates": [
-        {
-          "t": "تحديث وزير التربية والتعليم يصدر قراراً بإعادة تسكين ستة وثلاثين معلماً مساعداً",
-          "url": "https://edu-news.org/ar/news/2026-12-17/%D9%88%D8%B2%D9%8A%D8%B1-%D8%A7%D9%84%D8%AA%D8%B1%D8%A8%D9%8A%D8%A9-%D9%88%D8%A7%D9%84%D8%AA%D8%B9%D9%84%D9%8A%D9%85-%D9%8A%D8%B5%D8%AF%D8%B1-%D9%82%D8%B1%D8%A7%D8%B1%D8%A7-%D8%A8%D8%A5%D8%B9%D8%A7%D8%AF%D8%A9-%D8%AA%D8%B3%D9%83%D9%8A%D9%86-%D8%B3%D8%AA%D8%A9-%D9%88%D8%AB%D9%84%D8%A7%D8%AB%D9%8A%D9%86-%D9%85%D8%B9/",
-          "date": null,
-          "src": "أخبار التعليم"
-        }
-      ]
+      "updates": []
     },
     {
       "id": "fees",
@@ -195,12 +188,6 @@
         {
           "t": "تحديث التعليم توضح مواعيد توقف امتحانات الترم الأول وأيام الإجازات الرسمية",
           "url": "https://edu-news.org/ar/news/2026-12-20/%D8%A7%D9%84%D8%AA%D8%B9%D9%84%D9%8A%D9%85-%D8%AA%D9%88%D8%B6%D8%AD-%D9%85%D9%88%D8%A7%D8%B9%D9%8A%D8%AF-%D8%AA%D9%88%D9%82%D9%81-%D8%A7%D9%85%D8%AA%D8%AD%D8%A7%D9%86%D8%A7%D8%AA-%D8%A7%D9%84%D8%AA%D8%B1%D9%85-%D8%A7%D9%84%D8%A3%D9%88%D9%84-%D9%88%D8%A3%D9%8A%D8%A7%D9%85-%D8%A7%D9%84%D8%A5%D8%AC%D8%A7%D8%B2%D8%A7%D8%AA/",
-          "date": null,
-          "src": "أخبار التعليم"
-        },
-        {
-          "t": "تحديث توقعات بإدراج منصة مصر للتعليم و«أجري فينتشر» ضمن الطروحات المرتقبة بالبورصة",
-          "url": "https://edu-news.org/ar/news/2026-12-16/%D8%AA%D9%88%D9%82%D8%B9%D8%A7%D8%AA-%D8%A8%D8%A5%D8%AF%D8%B1%D8%A7%D8%AC-%D9%85%D9%86%D8%B5%D8%A9-%D9%85%D8%B5%D8%B1-%D9%84%D9%84%D8%AA%D8%B9%D9%84%D9%8A%D9%85-%D9%88%C2%AB%D8%A3%D8%AC%D8%B1%D9%8A-%D9%81%D9%8A%D9%86%D8%AA%D8%B4%D8%B1%C2%BB-%D8%B6%D9%85%D9%86-%D8%A7%D9%84%D8%B7%D8%B1%D9%88%D8%AD%D8%A7%D8%AA-%D8%A7/",
           "date": null,
           "src": "أخبار التعليم"
         }
@@ -330,6 +317,12 @@
           "url": "https://www.masrawy.com/news/education-universityeducation/details/2026/12/22/3097556/%D9%86%D8%A7%D8%A6%D8%A8-%D8%B1%D8%A6%D9%8A%D8%B3-%D8%AC%D8%A7%D9%85%D8%B9%D8%A9-%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9-%D9%84%D9%85%D8%B5%D8%B1%D8%A7%D9%88%D9%8A-%D9%85%D9%88%D8%A7%D8%B9%D9%8A%D8%AF-%D9%85%D8%AD%D8%B8%D9%88%D8%B1-%D9%81%D9%8A%D9%87%D8%A7-%D8%B9%D9%82%D8%AF-%D8%A7%D9%85%D8%AA%D8%AD%D8%A7%D9%86%D8%A7%D8%AA-%D8%A7%D9%84%D8%AA%D8%B1%D9%85-%D8%A7%D9%84%D8%A3%D9%88%D9%84#education-latestNews",
           "date": "2026-12-22T00:00:00.000Z",
           "src": "مصراوي - التعليم"
+        },
+        {
+          "t": "تحديث تجارة عين شمس تعقد مؤتمرها الدولي الثاني حول الشراكة مع قطاع الأعمال",
+          "url": "https://edu-news.org/ar/news/2026-12-22/%D8%AA%D8%AC%D8%A7%D8%B1%D8%A9-%D8%B9%D9%8A%D9%86-%D8%B4%D9%85%D8%B3-%D8%AA%D8%B9%D9%82%D8%AF-%D9%85%D8%A4%D8%AA%D9%85%D8%B1%D9%87%D8%A7-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A-%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A-%D8%AD%D9%88%D9%84-%D8%A7%D9%84%D8%B4%D8%B1%D8%A7%D9%83%D8%A9-%D9%85%D8%B9-%D9%82%D8%B7%D8%A7%D8%B9/",
+          "date": null,
+          "src": "أخبار التعليم"
         }
       ]
     },
@@ -509,35 +502,35 @@
       "status": "blocked",
       "code": 403,
       "note": "بيرفض القراءة الآلية (بيتفتح من المتصفح)",
-      "checkedAt": "2026-12-22T17:32:51.438Z"
+      "checkedAt": "2026-12-22T23:02:23.491Z"
     },
     {
       "url": "https://moe.gov.eg/ar/important-links/",
       "status": "blocked",
       "code": 403,
       "note": "بيرفض القراءة الآلية (بيتفتح من المتصفح)",
-      "checkedAt": "2026-12-22T17:32:52.007Z"
+      "checkedAt": "2026-12-22T23:02:23.737Z"
     },
     {
       "url": "https://www.gizaedu.net/",
       "status": "ok",
       "code": 200,
       "note": "مقروء",
-      "checkedAt": "2026-12-22T17:32:52.891Z"
+      "checkedAt": "2026-12-22T23:02:24.455Z"
     },
     {
       "url": "https://emis.gov.eg/",
       "status": "ok",
       "code": 200,
       "note": "مقروء",
-      "checkedAt": "2026-12-22T17:32:53.759Z"
+      "checkedAt": "2026-12-22T23:02:24.801Z"
     },
     {
       "url": "https://docs.google.com/forms/d/e/1FAIpQLSdtDb9L6FHlTaaOyPecjlzyE3qB8osutUb_hcB_rrHD5pdgJw/viewform",
       "status": "ok",
       "code": 200,
       "note": "مقروء",
-      "checkedAt": "2026-12-22T17:32:54.160Z"
+      "checkedAt": "2026-12-22T23:02:25.013Z"
     }
   ]
 }
