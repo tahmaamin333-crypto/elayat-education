@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T02:08:16.489Z",
+  "generatedAt": "2026-12-22T08:50:53.491Z",
   "version": 1,
   "title": "التوجيه المالي والإداري",
   "subtitle": "قسم داخل بوابة إدارة العياط التعليمية",
@@ -232,14 +232,7 @@
         }
       ],
       "notes": "المراجعة بتتم بمعرفة جهة مستقلة عن اللي عمل الشغل، وتشكيل اللجان وصلاحياتها بتصدر بقرار من الإدارة.",
-      "updates": [
-        {
-          "t": "ترشيح 28 باحثًا مصريًا للعمل بمعهد العلوم النووية في روسيا",
-          "url": "https://www.masrawy.com/news/education-universityeducation/details/2026/12/20/3096642/%D8%AA%D8%B1%D8%B4%D9%8A%D8%AD-28-%D8%A8%D8%A7%D8%AD%D8%AB-%D8%A7-%D9%85%D8%B5%D8%B1%D9%8A-%D8%A7-%D9%84%D9%84%D8%B9%D9%85%D9%84-%D8%A8%D9%85%D8%B9%D9%87%D8%AF-%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85-%D8%A7%D9%84%D9%86%D9%88%D9%88%D9%8A%D8%A9-%D9%81%D9%8A-%D8%B1%D9%88%D8%B3%D9%8A%D8%A7#education-latestNews",
-          "date": "2026-12-20T00:00:00.000Z",
-          "src": "مصراوي - التعليم"
-        }
-      ]
+      "updates": []
     },
     {
       "id": "fund",
@@ -318,7 +311,14 @@
         }
       ],
       "notes": "نسخة العقد هي اللي بتحمي المدرسة في الخلاف، فمتستلمش من غيرها.",
-      "updates": []
+      "updates": [
+        {
+          "t": "نائب رئيس جامعة القاهرة لمصراوي: مواعيد محظور فيها عقد امتحانات الترم الأول",
+          "url": "https://www.masrawy.com/news/education-universityeducation/details/2026/12/22/3097556/%D9%86%D8%A7%D8%A6%D8%A8-%D8%B1%D8%A6%D9%8A%D8%B3-%D8%AC%D8%A7%D9%85%D8%B9%D8%A9-%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9-%D9%84%D9%85%D8%B5%D8%B1%D8%A7%D9%88%D9%8A-%D9%85%D9%88%D8%A7%D8%B9%D9%8A%D8%AF-%D9%85%D8%AD%D8%B8%D9%88%D8%B1-%D9%81%D9%8A%D9%87%D8%A7-%D8%B9%D9%82%D8%AF-%D8%A7%D9%85%D8%AA%D8%AD%D8%A7%D9%86%D8%A7%D8%AA-%D8%A7%D9%84%D8%AA%D8%B1%D9%85-%D8%A7%D9%84%D8%A3%D9%88%D9%84#education-latestNews",
+          "date": "2026-12-22T00:00:00.000Z",
+          "src": "مصراوي - التعليم"
+        }
+      ]
     },
     {
       "id": "visits",
@@ -489,35 +489,35 @@
       "status": "blocked",
       "code": 403,
       "note": "بيرفض القراءة الآلية (بيتفتح من المتصفح)",
-      "checkedAt": "2026-12-22T02:08:13.994Z"
+      "checkedAt": "2026-12-22T08:50:50.764Z"
     },
     {
       "url": "https://moe.gov.eg/ar/important-links/",
       "status": "blocked",
       "code": 403,
       "note": "بيرفض القراءة الآلية (بيتفتح من المتصفح)",
-      "checkedAt": "2026-12-22T02:08:14.458Z"
+      "checkedAt": "2026-12-22T08:50:51.376Z"
     },
     {
       "url": "https://www.gizaedu.net/",
       "status": "ok",
       "code": 200,
       "note": "مقروء",
-      "checkedAt": "2026-12-22T02:08:15.404Z"
+      "checkedAt": "2026-12-22T08:50:52.308Z"
     },
     {
       "url": "https://emis.gov.eg/",
       "status": "ok",
       "code": 200,
       "note": "مقروء",
-      "checkedAt": "2026-12-22T02:08:16.037Z"
+      "checkedAt": "2026-12-22T08:50:53.186Z"
     },
     {
       "url": "https://docs.google.com/forms/d/e/1FAIpQLSdtDb9L6FHlTaaOyPecjlzyE3qB8osutUb_hcB_rrHD5pdgJw/viewform",
       "status": "ok",
       "code": 200,
       "note": "مقروء",
-      "checkedAt": "2026-12-22T02:08:16.489Z"
+      "checkedAt": "2026-12-22T08:50:53.491Z"
     }
   ]
 }
