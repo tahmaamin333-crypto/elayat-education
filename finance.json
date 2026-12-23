@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T23:02:25.013Z",
+  "generatedAt": "2026-12-23T05:57:07.744Z",
   "version": 1,
   "title": "التوجيه المالي والإداري",
   "subtitle": "قسم داخل بوابة إدارة العياط التعليمية",
@@ -445,14 +445,7 @@
         }
       ],
       "notes": "الموقع بيفتح رابط النموذج عند صاحبه الأصلي ومش بيستضيف نسخة، فاتأكد من النسخة السارية.",
-      "updates": [
-        {
-          "t": "تحديث الأزهر يفتح باب تسجيل استمارات الشهادتين الابتدائية والإعدادية حتى 24 ديسمبر",
-          "url": "https://edu-news.org/ar/news/2026-12-17/%D8%A7%D9%84%D8%A3%D8%B2%D9%87%D8%B1-%D9%8A%D9%81%D8%AA%D8%AD-%D8%A8%D8%A7%D8%A8-%D8%AA%D8%B3%D8%AC%D9%8A%D9%84-%D8%A7%D8%B3%D8%AA%D9%85%D8%A7%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D8%B4%D9%87%D8%A7%D8%AF%D8%AA%D9%8A%D9%86-%D8%A7%D9%84%D8%A7%D8%A8%D8%AA%D8%AF%D8%A7%D8%A6%D9%8A%D8%A9-%D9%88%D8%A7%D9%84%D8%A5%D8%B9%D8%AF%D8%A7%D8%AF/",
-          "date": null,
-          "src": "أخبار التعليم"
-        }
-      ]
+      "updates": []
     },
     {
       "id": "governance",
@@ -502,35 +495,35 @@
       "status": "blocked",
       "code": 403,
       "note": "بيرفض القراءة الآلية (بيتفتح من المتصفح)",
-      "checkedAt": "2026-12-22T23:02:23.491Z"
+      "checkedAt": "2026-12-23T05:57:02.507Z"
     },
     {
       "url": "https://moe.gov.eg/ar/important-links/",
       "status": "blocked",
       "code": 403,
       "note": "بيرفض القراءة الآلية (بيتفتح من المتصفح)",
-      "checkedAt": "2026-12-22T23:02:23.737Z"
+      "checkedAt": "2026-12-23T05:57:03.219Z"
     },
     {
       "url": "https://www.gizaedu.net/",
       "status": "ok",
       "code": 200,
       "note": "مقروء",
-      "checkedAt": "2026-12-22T23:02:24.455Z"
+      "checkedAt": "2026-12-23T05:57:04.085Z"
     },
     {
       "url": "https://emis.gov.eg/",
       "status": "ok",
       "code": 200,
       "note": "مقروء",
-      "checkedAt": "2026-12-22T23:02:24.801Z"
+      "checkedAt": "2026-12-23T05:57:07.364Z"
     },
     {
       "url": "https://docs.google.com/forms/d/e/1FAIpQLSdtDb9L6FHlTaaOyPecjlzyE3qB8osutUb_hcB_rrHD5pdgJw/viewform",
       "status": "ok",
       "code": 200,
       "note": "مقروء",
-      "checkedAt": "2026-12-22T23:02:25.013Z"
+      "checkedAt": "2026-12-23T05:57:07.744Z"
     }
   ]
 }
