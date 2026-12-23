@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-22T04:24:06Z",
+ "generatedAt": "2026-12-23T03:42:47Z",
  "source": "free-arabic-courses",
  "counts": {
   "total": 30
@@ -18,7 +18,7 @@
    "cert": null,
    "lang": "ar",
    "status": "unreachable",
-   "checkedAt": "2026-12-22T04:24:06Z"
+   "checkedAt": "2026-12-23T03:42:47Z"
   },
   {
    "id": "f-52f437a2",
@@ -33,7 +33,7 @@
    "cert": null,
    "lang": "ar",
    "status": "unreachable",
-   "checkedAt": "2026-12-22T04:24:06Z"
+   "checkedAt": "2026-12-23T03:42:47Z"
   },
   {
    "id": "f-431ec5dd",
@@ -48,7 +48,7 @@
    "cert": null,
    "lang": "ar",
    "status": "unreachable",
-   "checkedAt": "2026-12-22T04:24:06Z"
+   "checkedAt": "2026-12-23T03:42:47Z"
   },
   {
    "id": "f-a5cfcd2e",
@@ -63,7 +63,7 @@
    "cert": null,
    "lang": "ar",
    "status": "unreachable",
-   "checkedAt": "2026-12-22T04:24:06Z"
+   "checkedAt": "2026-12-23T03:42:47Z"
   },
   {
    "id": "f-63ade07b",
@@ -78,7 +78,7 @@
    "cert": null,
    "lang": "ar",
    "status": "unreachable",
-   "checkedAt": "2026-12-22T04:24:06Z"
+   "checkedAt": "2026-12-23T03:42:47Z"
   },
   {
    "id": "f-0f6f0e2f",
@@ -93,13 +93,13 @@
    "cert": null,
    "lang": "ar",
    "status": "unreachable",
-   "checkedAt": "2026-12-22T04:24:06Z"
+   "checkedAt": "2026-12-23T03:42:47Z"
   },
   {
-   "id": "f-325fb363",
-   "title": "ممارسات تطبيقات الذكاء الاصطناعي في التعليم",
+   "id": "f-f6cb0c83",
+   "title": "تقييم وتشخيص وتدريس الطلاب ذوي صعوبات التعلم",
    "provider": "رواق",
-   "url": "https://rwaq.org/course/course-v1-rwaq-1501-2026/",
+   "url": "https://rwaq.org/course/learning-difficulties/",
    "category": "تعليم",
    "audience": [
     "teachers",
@@ -108,7 +108,7 @@
    "cert": null,
    "lang": "ar",
    "status": "unreachable",
-   "checkedAt": "2026-12-22T04:24:06Z"
+   "checkedAt": "2026-12-23T03:42:47Z"
   },
   {
    "id": "f-464ab076",
@@ -121,8 +121,8 @@
    ],
    "cert": null,
    "lang": "ar",
-   "status": "unreachable",
-   "checkedAt": "2026-12-22T04:24:06Z"
+   "status": "ok",
+   "checkedAt": "2026-12-23T03:42:47Z"
   },
   {
    "id": "f-11f543ac",
@@ -136,7 +136,21 @@
    "cert": null,
    "lang": "ar",
    "status": "unreachable",
-   "checkedAt": "2026-12-22T04:24:06Z"
+   "checkedAt": "2026-12-23T03:42:47Z"
+  },
+  {
+   "id": "f-21c549e0",
+   "title": "أساسيات تسويق الخدمة",
+   "provider": "رواق",
+   "url": "https://rwaq.org/course/services-marketing/",
+   "category": "تسويق",
+   "audience": [
+    "students"
+   ],
+   "cert": null,
+   "lang": "ar",
+   "status": "unreachable",
+   "checkedAt": "2026-12-23T03:42:47Z"
   },
   {
    "id": "f-c4524cad",
@@ -150,7 +164,21 @@
    "cert": null,
    "lang": "ar",
    "status": "unreachable",
-   "checkedAt": "2026-12-22T04:24:06Z"
+   "checkedAt": "2026-12-23T03:42:47Z"
+  },
+  {
+   "id": "f-719d1943",
+   "title": "منهج منتسوري",
+   "provider": "رواق",
+   "url": "https://rwaq.org/course/montessori-course3/",
+   "category": "تعليم",
+   "audience": [
+    "students"
+   ],
+   "cert": null,
+   "lang": "ar",
+   "status": "unreachable",
+   "checkedAt": "2026-12-23T03:42:47Z"
   },
   {
    "id": "f-bb64c5ed",
@@ -164,7 +192,7 @@
    "cert": null,
    "lang": "ar",
    "status": "unreachable",
-   "checkedAt": "2026-12-22T04:24:06Z"
+   "checkedAt": "2026-12-23T03:42:47Z"
   },
   {
    "id": "f-e3965c7b",
@@ -178,7 +206,7 @@
    "cert": null,
    "lang": "ar",
    "status": "unreachable",
-   "checkedAt": "2026-12-22T04:24:06Z"
+   "checkedAt": "2026-12-23T03:42:47Z"
   },
   {
    "id": "f-63c2812e",
@@ -191,8 +219,22 @@
    ],
    "cert": null,
    "lang": "ar",
-   "status": "ok",
-   "checkedAt": "2026-12-22T04:24:06Z"
+   "status": "unreachable",
+   "checkedAt": "2026-12-23T03:42:47Z"
+  },
+  {
+   "id": "f-79b9076f",
+   "title": "علم البيان",
+   "provider": "رواق",
+   "url": "https://rwaq.org/course/albayan2/",
+   "category": "لغات",
+   "audience": [
+    "students"
+   ],
+   "cert": null,
+   "lang": "ar",
+   "status": "unreachable",
+   "checkedAt": "2026-12-23T03:42:47Z"
   },
   {
    "id": "f-c4ca6f77",
@@ -205,8 +247,8 @@
    ],
    "cert": null,
    "lang": "ar",
-   "status": "ok",
-   "checkedAt": "2026-12-22T04:24:06Z"
+   "status": "unreachable",
+   "checkedAt": "2026-12-23T03:42:47Z"
   },
   {
    "id": "f-e9284560",
@@ -219,22 +261,22 @@
    ],
    "cert": null,
    "lang": "ar",
-   "status": "ok",
-   "checkedAt": "2026-12-22T04:24:06Z"
+   "status": "unreachable",
+   "checkedAt": "2026-12-23T03:42:47Z"
   },
   {
-   "id": "f-7792562d",
-   "title": "مقياس الموهبة والإبداع",
+   "id": "f-df9b1c31",
+   "title": "التطوع والإستدامة - مفاهيم وأُطر",
    "provider": "رواق",
-   "url": "https://rwaq.org/course/talentscale4/",
+   "url": "https://rwaq.org/course/volunteer-sustainabilityconcept/",
    "category": "تطوير ذاتي",
    "audience": [
     "students"
    ],
    "cert": null,
    "lang": "ar",
-   "status": "ok",
-   "checkedAt": "2026-12-22T04:24:06Z"
+   "status": "unreachable",
+   "checkedAt": "2026-12-23T03:42:47Z"
   },
   {
    "id": "f-66f0b77a",
@@ -247,22 +289,22 @@
    ],
    "cert": null,
    "lang": "ar",
-   "status": "ok",
-   "checkedAt": "2026-12-22T04:24:06Z"
+   "status": "unreachable",
+   "checkedAt": "2026-12-23T03:42:47Z"
   },
   {
-   "id": "f-59c1491d",
-   "title": "التوعية بمرض السكري",
+   "id": "f-76076402",
+   "title": "كيف تتميز وظيفيا؟",
    "provider": "رواق",
-   "url": "https://rwaq.org/course/course-v1-moh-moh101-2026/",
+   "url": "https://rwaq.org/course/career-excellence2/",
    "category": "صحة وسلامة",
    "audience": [
     "students"
    ],
    "cert": null,
    "lang": "ar",
-   "status": "ok",
-   "checkedAt": "2026-12-22T04:24:06Z"
+   "status": "unreachable",
+   "checkedAt": "2026-12-23T03:42:47Z"
   },
   {
    "id": "f-ab7d8e24",
@@ -275,8 +317,8 @@
    ],
    "cert": null,
    "lang": "ar",
-   "status": "ok",
-   "checkedAt": "2026-12-22T04:24:06Z"
+   "status": "unreachable",
+   "checkedAt": "2026-12-23T03:42:47Z"
   },
   {
    "id": "f-523f603d",
@@ -289,36 +331,36 @@
    ],
    "cert": null,
    "lang": "ar",
-   "status": "ok",
-   "checkedAt": "2026-12-22T04:24:06Z"
+   "status": "unreachable",
+   "checkedAt": "2026-12-23T03:42:47Z"
   },
   {
-   "id": "f-b841823f",
-   "title": "إدارة الوقت والأولويّات",
+   "id": "f-adde5a0b",
+   "title": "برنامج استكشاف عالم ريادة الأعمال",
    "provider": "رواق",
-   "url": "https://rwaq.org/course/course-v1-rwaq-010-2022/",
+   "url": "https://rwaq.org/course/explore-entrepreneurship/",
    "category": "إدارة وريادة",
    "audience": [
     "students"
    ],
    "cert": null,
    "lang": "ar",
-   "status": "ok",
-   "checkedAt": "2026-12-22T04:24:06Z"
+   "status": "unreachable",
+   "checkedAt": "2026-12-23T03:42:47Z"
   },
   {
-   "id": "f-e8fd86ed",
-   "title": "التطوع والإستدامة - أدوات ومنهجيات",
+   "id": "f-0f1ada98",
+   "title": "التفكير التصميمي للابتكار",
    "provider": "رواق",
-   "url": "https://rwaq.org/course/volunteer-sustainabilitytools/",
+   "url": "https://rwaq.org/course/design-thinking1/",
    "category": "تطوير ذاتي",
    "audience": [
     "students"
    ],
    "cert": null,
    "lang": "ar",
-   "status": "ok",
-   "checkedAt": "2026-12-22T04:24:06Z"
+   "status": "unreachable",
+   "checkedAt": "2026-12-23T03:42:47Z"
   },
   {
    "id": "f-cfcfdb2a",
@@ -331,22 +373,22 @@
    ],
    "cert": null,
    "lang": "ar",
-   "status": "ok",
-   "checkedAt": "2026-12-22T04:24:06Z"
+   "status": "unreachable",
+   "checkedAt": "2026-12-23T03:42:47Z"
   },
   {
-   "id": "f-d79b4a16",
-   "title": "الرضاعة الطبيعية",
+   "id": "f-59c1491d",
+   "title": "التوعية بمرض السكري",
    "provider": "رواق",
-   "url": "https://rwaq.org/course/course-v1-moh-moh102-2026/",
+   "url": "https://rwaq.org/course/course-v1-moh-moh101-2026/",
    "category": "صحة وسلامة",
    "audience": [
     "students"
    ],
    "cert": null,
    "lang": "ar",
-   "status": "ok",
-   "checkedAt": "2026-12-22T04:24:06Z"
+   "status": "unreachable",
+   "checkedAt": "2026-12-23T03:42:47Z"
   },
   {
    "id": "f-f44e4bbf",
@@ -359,78 +401,36 @@
    ],
    "cert": null,
    "lang": "ar",
-   "status": "ok",
-   "checkedAt": "2026-12-22T04:24:06Z"
+   "status": "unreachable",
+   "checkedAt": "2026-12-23T03:42:47Z"
   },
   {
-   "id": "f-c04d37a5",
-   "title": "اختبار القدرات المحوسب",
+   "id": "f-83c3b558",
+   "title": "قدرات الجامعيين",
    "provider": "رواق",
-   "url": "https://rwaq.org/course/qiyas_strategies_takaful/",
+   "url": "https://rwaq.org/course/academic_test2/",
    "category": "أخرى",
    "audience": [
     "students"
    ],
    "cert": null,
    "lang": "ar",
-   "status": "ok",
-   "checkedAt": "2026-12-22T04:24:06Z"
+   "status": "unreachable",
+   "checkedAt": "2026-12-23T03:42:47Z"
   },
   {
-   "id": "f-e0147b69",
-   "title": "التّخطيط الاستراتيجي",
+   "id": "f-1d58c49f",
+   "title": "قيادة الابتكار المؤسسي",
    "provider": "رواق",
-   "url": "https://rwaq.org/course/strategic-planning-21/",
+   "url": "https://rwaq.org/course/innovation-leadership1/",
    "category": "إدارة وريادة",
    "audience": [
     "students"
    ],
    "cert": null,
    "lang": "ar",
-   "status": "ok",
-   "checkedAt": "2026-12-22T04:24:06Z"
-  },
-  {
-   "id": "f-4094aaca",
-   "title": "التطوع والتواصل",
-   "provider": "رواق",
-   "url": "https://rwaq.org/course/course-v1-hrsd-v101-2026/",
-   "category": "تطوير ذاتي",
-   "audience": [
-    "students"
-   ],
-   "cert": null,
-   "lang": "ar",
-   "status": "ok",
-   "checkedAt": "2026-12-22T04:24:06Z"
-  },
-  {
-   "id": "f-32745ebd",
-   "title": "ميزات Office365",
-   "provider": "رواق",
-   "url": "https://rwaq.org/course/course-v1-micrsoft-mic101-2026/",
-   "category": "تكنولوجيا",
-   "audience": [
-    "students"
-   ],
-   "cert": null,
-   "lang": "ar",
-   "status": "ok",
-   "checkedAt": "2026-12-22T04:24:06Z"
-  },
-  {
-   "id": "f-9a2df191",
-   "title": "شرح متن الآجـرومية",
-   "provider": "رواق",
-   "url": "https://rwaq.org/course/alajrumia2/",
-   "category": "علوم إسلامية",
-   "audience": [
-    "students"
-   ],
-   "cert": null,
-   "lang": "ar",
-   "status": "ok",
-   "checkedAt": "2026-12-22T04:24:06Z"
+   "status": "unreachable",
+   "checkedAt": "2026-12-23T03:42:47Z"
   }
  ]
 }
