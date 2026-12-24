@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-24T13:03:42.500Z",
+ "generatedAt": "2026-12-24T19:44:41.217Z",
  "sources": [
   {
    "id": "masrawy",
@@ -20,7 +20,7 @@
    "name": "التعليم اليوم",
    "url": "https://taleemalyoum.com/",
    "status": "ok",
-   "count": 25
+   "count": 1
   },
   {
    "id": "eltalim",
@@ -58,6 +58,33 @@
   }
  ],
  "items": [
+  {
+   "title": "ماذا ناقش مجلس أمناء جامعة القاهرة الأهلية في أول اجتماع؟",
+   "url": "https://www.masrawy.com/news/education-universityeducation/details/2026/12/24/3098889/%D9%85%D8%A7%D8%B0%D8%A7-%D9%86%D8%A7%D9%82%D8%B4-%D9%85%D8%AC%D9%84%D8%B3-%D8%A3%D9%85%D9%86%D8%A7%D8%A1-%D8%AC%D8%A7%D9%85%D8%B9%D8%A9-%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9-%D8%A7%D9%84%D8%A3%D9%87%D9%84%D9%8A%D8%A9-%D9%81%D9%8A-%D8%A3%D9%88%D9%84-%D8%A7%D8%AC%D8%AA%D9%85%D8%A7%D8%B9-#education-latestNews",
+   "date": "2026-12-24T00:00:00.000Z",
+   "image": "https://media.gemini.media/img/large/2026/12/24/2026_12_24_19_13_22_174.webp",
+   "excerpt": "مجلس أمناء جامعة القاهرة الأهلية يبحث تشكيل لجنة خماسية لإدارة إجراءات الترشح لمنصب رئيس الجامعة وموقف المنشآت والبرامج الدراسية والموازنة التقديرية للتفاصيل | مصراوي",
+   "source": "مصراوي - التعليم",
+   "sourceId": "masrawy"
+  },
+  {
+   "title": "\"التنظيم والإدارة\" يعلن عن مسابقة لتعيين معيدين بجامعة الأزهر",
+   "url": "https://www.masrawy.com/news/education-universityeducation/details/2026/12/24/3098796/-%D8%A7%D9%84%D8%AA%D9%86%D8%B8%D9%8A%D9%85-%D9%88%D8%A7%D9%84%D8%A5%D8%AF%D8%A7%D8%B1%D8%A9-%D9%8A%D8%B9%D9%84%D9%86-%D8%B9%D9%86-%D9%85%D8%B3%D8%A7%D8%A8%D9%82%D8%A9-%D9%84%D8%AA%D8%B9%D9%8A%D9%8A%D9%86-%D9%85%D8%B9%D9%8A%D8%AF%D9%8A%D9%86-%D8%A8%D8%AC%D8%A7%D9%85%D8%B9%D8%A9-%D8%A7%D9%84%D8%A3%D8%B2%D9%87%D8%B1#education-latestNews",
+   "date": "2026-12-24T00:00:00.000Z",
+   "image": "https://media.gemini.media/img/large/2026/11/23/2026_11_23_14_53_22_289.webp",
+   "excerpt": "الجهاز المركزي للتنظيم والإدارة جامعة الأزهر مسابقة لتعيين معيدين بجامعة الأزهر | مصراوي",
+   "source": "مصراوي - التعليم",
+   "sourceId": "masrawy"
+  },
+  {
+   "title": "تكليف الدكتور أحمد مجدي عدلي نائبًا لمدير مستشفيات المعهد القومي للأورام",
+   "url": "https://www.masrawy.com/news/education-universityeducation/details/2026/12/24/3098736/%D8%AA%D9%83%D9%84%D9%8A%D9%81-%D8%A7%D9%84%D8%AF%D9%83%D8%AA%D9%88%D8%B1-%D8%A3%D8%AD%D9%85%D8%AF-%D9%85%D8%AC%D8%AF%D9%8A-%D8%B9%D8%AF%D9%84%D9%8A-%D9%86%D8%A7%D8%A6%D8%A8-%D8%A7-%D9%84%D9%85%D8%AF%D9%8A%D8%B1-%D9%85%D8%B3%D8%AA%D8%B4%D9%81%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%B9%D9%87%D8%AF-%D8%A7%D9%84%D9%82%D9%88%D9%85%D9%8A-%D9%84%D9%84%D8%A3%D9%88%D8%B1%D8%A7%D9%85#education-latestNews",
+   "date": "2026-12-24T00:00:00.000Z",
+   "image": "https://media.gemini.media/img/large/2026/12/24/2026_12_24_14_59_32_863.webp",
+   "excerpt": "إدارة المعهد القومي للأورام تهنئ الدكتور أحمد مجدي بالقرار وتؤكد مواصلة تطوير منظومة الرعاية الصحية والبناء على إنجازات الراحل الدكتور عماد الدين عبد الله شاش | مصراوي",
+   "source": "مصراوي - التعليم",
+   "sourceId": "masrawy"
+  },
   {
    "title": "جامعة القاهرة الأهلية تبدأ إجراءات اختيار رئيسها وتناقش إنشاء مقر دائم",
    "url": "https://www.masrawy.com/news/education-universityeducation/details/2026/12/24/3098730/%D8%AC%D8%A7%D9%85%D8%B9%D8%A9-%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9-%D8%A7%D9%84%D8%A3%D9%87%D9%84%D9%8A%D8%A9-%D8%AA%D8%A8%D8%AF%D8%A3-%D8%A5%D8%AC%D8%B1%D8%A7%D8%A1%D8%A7%D8%AA-%D8%A7%D8%AE%D8%AA%D9%8A%D8%A7%D8%B1-%D8%B1%D8%A6%D9%8A%D8%B3%D9%87%D8%A7-%D9%88%D8%AA%D9%86%D8%A7%D9%82%D8%B4-%D8%A5%D9%86%D8%B4%D8%A7%D8%A1-%D9%85%D9%82%D8%B1-%D8%AF%D8%A7%D8%A6%D9%85#education-latestNews",
@@ -136,33 +163,6 @@
    "date": "2026-12-22T00:00:00.000Z",
    "image": "https://media.gemini.media/img/large/2026/12/1/2026_12_1_14_9_53_432.webp",
    "excerpt": "قال الدكتور سيد بكري نائب رئيس جامعة الأزهر لشئون التعليم والطلاب إنه تم وضع مجموعة من الضوابط والمحظورات داخل لجان نصف العام بجميع كليات القاهرة والأقاليم | مصراوي",
-   "source": "مصراوي - التعليم",
-   "sourceId": "masrawy"
-  },
-  {
-   "title": "حصاد أفرع الجامعات الأجنبية خلال 2026.. إضافة 3 أفرع جديدة و31 برنامجًا",
-   "url": "https://www.masrawy.com/news/education-universityeducation/details/2026/12/22/3097552/%D8%AD%D8%B5%D8%A7%D8%AF-%D8%A3%D9%81%D8%B1%D8%B9-%D8%A7%D9%84%D8%AC%D8%A7%D9%85%D8%B9%D8%A7%D8%AA-%D8%A7%D9%84%D8%A3%D8%AC%D9%86%D8%A8%D9%8A%D8%A9-%D8%AE%D9%84%D8%A7%D9%84-2026-%D8%A5%D8%B6%D8%A7%D9%81%D8%A9-3-%D8%A3%D9%81%D8%B1%D8%B9-%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9-%D9%8831-%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC-%D8%A7#education-latestNews",
-   "date": "2026-12-22T00:00:00.000Z",
-   "image": "https://media.gemini.media/img/large/2026/11/16/2026_11_16_14_34_49_519.webp",
-   "excerpt": "أعلنت وزارة التعليم العالي والبحث العلمي حصاد أفرع الجامعات الأجنبية في مصر خلال عام 2026 والذي شهد إضافة 3 أفرع جديدة و31 برنامج ا دراسي ا و10 مسارات تخصصية ليرتفع إجمالي عدد الأف | مصراوي",
-   "source": "مصراوي - التعليم",
-   "sourceId": "masrawy"
-  },
-  {
-   "title": "موعد انطلاق البرنامج التدريبي للمرشحين لمنصب نائب رئيس جامعة",
-   "url": "https://www.masrawy.com/news/education-universityeducation/details/2026/12/22/3097547/%D9%85%D9%88%D8%B9%D8%AF-%D8%A7%D9%86%D8%B7%D9%84%D8%A7%D9%82-%D8%A7%D9%84%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC-%D8%A7%D9%84%D8%AA%D8%AF%D8%B1%D9%8A%D8%A8%D9%8A-%D9%84%D9%84%D9%85%D8%B1%D8%B4%D8%AD%D9%8A%D9%86-%D9%84%D9%85%D9%86%D8%B5%D8%A8-%D9%86%D8%A7%D8%A6%D8%A8-%D8%B1%D8%A6%D9%8A%D8%B3-%D8%AC%D8%A7%D9%85%D8%B9%D8%A9#education-latestNews",
-   "date": "2026-12-22T00:00:00.000Z",
-   "image": "https://media.gemini.media/img/large/2026/12/3/2026_12_3_11_39_55_412.webp",
-   "excerpt": "أطلقت وزارة التعليم العالي برنامج ا تدريبي ا للمرشحين لشغل منصب نائب رئيس جامعة يستمر حتى 24 ديسمبر الجاري ويتضمن محاور القيادة الجامعية والتخطيط الاستراتيجي والتحول الرقمي ومكافحة | مصراوي",
-   "source": "مصراوي - التعليم",
-   "sourceId": "masrawy"
-  },
-  {
-   "title": "قنديل لمصراوي: رفع درجة الاستعداد بجامعة العاصمة وتجهيز العيادات الطبية",
-   "url": "https://www.masrawy.com/news/education-universityeducation/details/2026/12/22/3097557/%D9%82%D9%86%D8%AF%D9%8A%D9%84-%D9%84%D9%85%D8%B5%D8%B1%D8%A7%D9%88%D9%8A-%D8%B1%D9%81%D8%B9-%D8%AF%D8%B1%D8%AC%D8%A9-%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%B9%D8%AF%D8%A7%D8%AF-%D8%A8%D8%AC%D8%A7%D9%85%D8%B9%D8%A9-%D8%A7%D9%84%D8%B9%D8%A7%D8%B5%D9%85%D8%A9-%D9%88%D8%AA%D8%AC%D9%87%D9%8A%D8%B2-%D8%A7%D9%84%D8%B9%D9%8A%D8%A7%D8%AF%D8%A7%D8%AA-%D8%A7%D9%84%D8%B7%D8%A8%D9%8A%D8%A9#education-latestNews",
-   "date": "2026-12-22T00:00:00.000Z",
-   "image": "https://media.gemini.media/img/large/2026/7/30/2026_7_30_22_48_4_48.webp",
-   "excerpt": "رئيس جامعة العاصمة يكشف لمصراوي تفاصيل الاستعداد لامتحانات الفصل الدراسي الأول 2026 2027 مؤكد ا جاهزية اللجان والعيادات الطبية وتطبيق إجراءات السلامة والانضباط | مصراوي",
    "source": "مصراوي - التعليم",
    "sourceId": "masrawy"
   },
@@ -278,8 +278,8 @@
    "title": "تحديث جامعة بني سويف التكنولوجية تكرم الطلاب الفائزين في البطولات الرياضية",
    "url": "https://edu-news.org/ar/news/2026-12-21/%D8%AC%D8%A7%D9%85%D8%B9%D8%A9-%D8%A8%D9%86%D9%8A-%D8%B3%D9%88%D9%8A%D9%81-%D8%A7%D9%84%D8%AA%D9%83%D9%86%D9%88%D9%84%D9%88%D8%AC%D9%8A%D8%A9-%D8%AA%D9%83%D8%B1%D9%85-%D8%A7%D9%84%D8%B7%D9%84%D8%A7%D8%A8-%D8%A7%D9%84%D9%81%D8%A7%D8%A6%D8%B2%D9%8A%D9%86-%D9%81%D9%8A-%D8%A7%D9%84%D8%A8%D8%B7%D9%88%D9%84%D8%A7%D8%AA/",
    "date": null,
-   "image": null,
-   "excerpt": "",
+   "image": "https://cdn.sanity.io/images/f7bqs4ud/production/2664695b3793a4473a87207d73142717f2dc559e-1800x1013.jpg?w=1200&amp;h=628&amp;fit=crop&amp;q=90&amp;fm=jpg",
+   "excerpt": "كرّم رئيس جامعة بني سويف التكنولوجية الطلاب الحاصلين على مراكز متقدمة في بطولات الجمهورية ودوري الصداقة لشمال الصعيد.",
    "source": "أخبار التعليم",
    "sourceId": "edu-news"
   },
@@ -392,8 +392,8 @@
    "sourceId": "edu-news"
   },
   {
-   "title": "وزارة التربية والتعليم تعلن فتح باب التقديم الإلكتروني بالمدارس المصرية الألمانية بفرعي أكتوبر والكيان سيتى",
-   "url": "https://taleemalyoum.com/?p=60766",
+   "title": "مستشفى «500500» بجامعة القاهرة يحصد التقييم الذهبي للمستشفيات الخضراء واعتماد الهرم الأخضر",
+   "url": "https://taleemalyoum.com/%d9%85%d8%b3%d8%aa%d8%b4%d9%81%d9%89-500500-%d8%a8%d8%ac%d8%a7%d9%85%d8%b9%d8%a9-%d8%a7%d9%84%d9%82%d8%a7%d9%87%d8%b1%d8%a9-%d9%8a%d8%ad%d8%b5%d8%af-%d8%a7%d9%84%d8%aa%d9%82%d9%8a%d9%8a/",
    "date": null,
    "image": null,
    "excerpt": "",
