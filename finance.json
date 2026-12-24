@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T17:15:14.916Z",
+  "generatedAt": "2026-12-24T22:50:40.513Z",
   "version": 1,
   "title": "التوجيه المالي والإداري",
   "subtitle": "قسم داخل بوابة إدارة العياط التعليمية",
@@ -238,7 +238,14 @@
         }
       ],
       "notes": "المراجعة بتتم بمعرفة جهة مستقلة عن اللي عمل الشغل، وتشكيل اللجان وصلاحياتها بتصدر بقرار من الإدارة.",
-      "updates": []
+      "updates": [
+        {
+          "t": "تكليف الدكتور أحمد مجدي عدلي نائبًا لمدير مستشفيات المعهد القومي للأورام",
+          "url": "https://www.masrawy.com/news/education-universityeducation/details/2026/12/24/3098736/%D8%AA%D9%83%D9%84%D9%8A%D9%81-%D8%A7%D9%84%D8%AF%D9%83%D8%AA%D9%88%D8%B1-%D8%A3%D8%AD%D9%85%D8%AF-%D9%85%D8%AC%D8%AF%D9%8A-%D8%B9%D8%AF%D9%84%D9%8A-%D9%86%D8%A7%D8%A6%D8%A8-%D8%A7-%D9%84%D9%85%D8%AF%D9%8A%D8%B1-%D9%85%D8%B3%D8%AA%D8%B4%D9%81%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%B9%D9%87%D8%AF-%D8%A7%D9%84%D9%82%D9%88%D9%85%D9%8A-%D9%84%D9%84%D8%A3%D9%88%D8%B1%D8%A7%D9%85#education-latestNews",
+          "date": "2026-12-24T00:00:00.000Z",
+          "src": "مصراوي - التعليم"
+        }
+      ]
     },
     {
       "id": "fund",
@@ -508,35 +515,35 @@
       "status": "blocked",
       "code": 403,
       "note": "بيرفض القراءة الآلية (بيتفتح من المتصفح)",
-      "checkedAt": "2026-12-24T17:15:12.952Z"
+      "checkedAt": "2026-12-24T22:50:38.162Z"
     },
     {
       "url": "https://moe.gov.eg/ar/important-links/",
       "status": "blocked",
       "code": 403,
       "note": "بيرفض القراءة الآلية (بيتفتح من المتصفح)",
-      "checkedAt": "2026-12-24T17:15:13.441Z"
+      "checkedAt": "2026-12-24T22:50:38.735Z"
     },
     {
       "url": "https://www.gizaedu.net/",
       "status": "ok",
       "code": 200,
       "note": "مقروء",
-      "checkedAt": "2026-12-24T17:15:14.164Z"
+      "checkedAt": "2026-12-24T22:50:39.581Z"
     },
     {
       "url": "https://emis.gov.eg/",
       "status": "ok",
       "code": 200,
       "note": "مقروء",
-      "checkedAt": "2026-12-24T17:15:14.684Z"
+      "checkedAt": "2026-12-24T22:50:40.155Z"
     },
     {
       "url": "https://docs.google.com/forms/d/e/1FAIpQLSdtDb9L6FHlTaaOyPecjlzyE3qB8osutUb_hcB_rrHD5pdgJw/viewform",
       "status": "ok",
       "code": 200,
       "note": "مقروء",
-      "checkedAt": "2026-12-24T17:15:14.916Z"
+      "checkedAt": "2026-12-24T22:50:40.513Z"
     }
   ]
 }
