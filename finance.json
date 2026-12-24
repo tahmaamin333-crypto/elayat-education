@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T19:57:53.736Z",
+  "generatedAt": "2026-12-24T00:19:08.567Z",
   "version": 1,
   "title": "التوجيه المالي والإداري",
   "subtitle": "قسم داخل بوابة إدارة العياط التعليمية",
@@ -194,12 +194,6 @@
         {
           "t": "تحديث وزير المالية: حوافز تشجيعية للتوسع في مدارس التعليم الفني المطور",
           "url": "https://edu-news.org/ar/news/2026-12-23/%D9%88%D8%B2%D9%8A%D8%B1-%D8%A7%D9%84%D9%85%D8%A7%D9%84%D9%8A%D8%A9-%D8%AD%D9%88%D8%A7%D9%81%D8%B2-%D8%AA%D8%B4%D8%AC%D9%8A%D8%B9%D9%8A%D8%A9-%D9%84%D9%84%D8%AA%D9%88%D8%B3%D8%B9-%D9%81%D9%8A-%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D8%A7%D9%84%D8%AA%D8%B9%D9%84%D9%8A%D9%85-%D8%A7%D9%84%D9%81%D9%86%D9%8A-%D8%A7%D9%84%D9%85/",
-          "date": null,
-          "src": "أخبار التعليم"
-        },
-        {
-          "t": "تحديث التعليم توضح مواعيد توقف امتحانات الترم الأول وأيام الإجازات الرسمية",
-          "url": "https://edu-news.org/ar/news/2026-12-20/%D8%A7%D9%84%D8%AA%D8%B9%D9%84%D9%8A%D9%85-%D8%AA%D9%88%D8%B6%D8%AD-%D9%85%D9%88%D8%A7%D8%B9%D9%8A%D8%AF-%D8%AA%D9%88%D9%82%D9%81-%D8%A7%D9%85%D8%AA%D8%AD%D8%A7%D9%86%D8%A7%D8%AA-%D8%A7%D9%84%D8%AA%D8%B1%D9%85-%D8%A7%D9%84%D8%A3%D9%88%D9%84-%D9%88%D8%A3%D9%8A%D8%A7%D9%85-%D8%A7%D9%84%D8%A5%D8%AC%D8%A7%D8%B2%D8%A7%D8%AA/",
           "date": null,
           "src": "أخبار التعليم"
         }
@@ -507,35 +501,35 @@
       "status": "blocked",
       "code": 403,
       "note": "بيرفض القراءة الآلية (بيتفتح من المتصفح)",
-      "checkedAt": "2026-12-23T19:57:49.472Z"
+      "checkedAt": "2026-12-24T00:19:04.140Z"
     },
     {
       "url": "https://moe.gov.eg/ar/important-links/",
       "status": "blocked",
       "code": 403,
       "note": "بيرفض القراءة الآلية (بيتفتح من المتصفح)",
-      "checkedAt": "2026-12-23T19:57:50.184Z"
+      "checkedAt": "2026-12-24T00:19:04.772Z"
     },
     {
       "url": "https://www.gizaedu.net/",
       "status": "ok",
       "code": 200,
       "note": "مقروء",
-      "checkedAt": "2026-12-23T19:57:51.064Z"
+      "checkedAt": "2026-12-24T00:19:05.543Z"
     },
     {
       "url": "https://emis.gov.eg/",
       "status": "ok",
       "code": 200,
       "note": "مقروء",
-      "checkedAt": "2026-12-23T19:57:53.387Z"
+      "checkedAt": "2026-12-24T00:19:08.231Z"
     },
     {
       "url": "https://docs.google.com/forms/d/e/1FAIpQLSdtDb9L6FHlTaaOyPecjlzyE3qB8osutUb_hcB_rrHD5pdgJw/viewform",
       "status": "ok",
       "code": 200,
       "note": "مقروء",
-      "checkedAt": "2026-12-23T19:57:53.736Z"
+      "checkedAt": "2026-12-24T00:19:08.567Z"
     }
   ]
 }
