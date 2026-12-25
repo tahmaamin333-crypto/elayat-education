@@ -1,18 +1,18 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>المراجع والإجراءات - بوابة إدارة العياط التعليمية</title>
-<meta name="description" content="ملفات PDF للمراجع والإجراءات الإدارية والتعليمية داخل إدارة العياط التعليمية، بتحميل مباشر بدون تسجيل.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Naskh+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
 :root{
-  --purple:#5b2a9e; --purple-d:#3f1c72; --purple-l:#f1ecfa;
-  --orange:#f08a24; --ink:#1d1b26; --muted:#6b6880;
-  --bg:#f5f4f9; --card:#fff; --line:#e5e2ef; --ok:#137a4b;
-  --radius:16px;
+ --purple:#5b2a9e; --purple-d:#3f1c72; --purple-l:#f1ecfa;
+ --orange:#f08a24; --ink:#1d1b26; --muted:#6b6880;
+ --bg:#f5f4f9; --card:#fff; --line:#e5e2ef; --ok:#137a4b;
+ --radius:16px;
 }
 *{box-sizing:border-box}
 html,body{margin:0;padding:0}
@@ -28,6 +28,10 @@ a{color:var(--purple-d)}
 .hero h1{margin:0 0 6px;font-size:27px;line-height:1.4}
 .hero .sub{color:#e7dcff;font-size:15px;margin-bottom:12px}
 .hero p{margin:0;font-size:15.5px;color:#f2eeff;line-height:1.85}
+.hero .stats{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
+.hero .stat{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.22);border-radius:12px;padding:8px 14px;font-size:14.5px}
+.hero .stat b{font-size:19px;display:block;line-height:1.3}
+.note{background:#fff;border:1px solid var(--line);border-right:5px solid var(--ok);border-radius:12px;padding:12px 14px;font-size:15px;margin-bottom:14px;color:#2b2a36}
 .searchbar{margin:0 0 12px}
 .searchbar input{display:block;width:100%;padding:12px 14px;border:1px solid var(--line);border-radius:12px;font:inherit;background:#fff}
 .chips{display:flex;gap:7px;flex-wrap:wrap;margin-bottom:16px}
@@ -37,21 +41,17 @@ a{color:var(--purple-d)}
 .grid{display:grid;grid-template-columns:1fr;gap:14px}
 @media(min-width:760px){.grid{grid-template-columns:1fr 1fr}}
 .card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:16px;box-shadow:0 1px 3px rgba(29,27,38,.05)}
-.card h3{margin:0;font-size:19px;display:flex;align-items:flex-start;gap:9px}
+.card h3{margin:0;font-size:18px;display:flex;align-items:flex-start;gap:9px;line-height:1.5}
 .card .tag{color:var(--muted);font-size:13.5px;margin:6px 0 10px}
 .card .tag b{color:var(--purple-d);font-weight:600}
 .links{display:flex;flex-wrap:wrap;gap:8px}
-.links a{background:#fff;border:1px solid var(--line);border-radius:10px;padding:7px 13px;font-size:14px;text-decoration:none;display:inline-flex;align-items:center;gap:6px}
+.links a{background:#fff;border:1px solid var(--line);border-radius:10px;padding:7px 13px;font-size:14.5px;text-decoration:none;color:var(--purple-d)}
+.links a.dl{background:var(--purple);color:#fff;border-color:var(--purple)}
 .links a:hover{border-color:var(--purple)}
-.links a.dl{background:var(--purple);border-color:var(--purple);color:#fff}
-.links a.dl:hover{background:var(--purple-d)}
-.note{background:#fff8ee;border:1px solid #f3ddbe;border-radius:12px;padding:10px 13px;font-size:14px;color:#6a4a12;margin:0 0 16px}
-.disc{background:#fff;border:1px solid var(--line);border-right:4px solid var(--orange);border-radius:12px;padding:12px 14px;font-size:14.5px;color:#4a4658;margin:18px 0 0}
-.sec-title{margin:22px 0 10px;font-size:20px;color:var(--purple-d);display:flex;align-items:center;gap:8px}
-.sec-title small{font-size:13.5px;color:var(--muted);font-weight:400}
-footer{color:var(--muted);font-size:13.5px;text-align:center;padding:22px 10px 0}
+.card.empty{grid-column:1/-1;text-align:center;color:var(--muted)}
+.disc{margin-top:22px;font-size:14px;color:var(--muted);background:#fff;border:1px dashed var(--line);border-radius:12px;padding:12px 14px}
+footer{text-align:center;padding:26px 16px;color:var(--muted);font-size:14px}
 footer a{color:var(--purple-d)}
-.empty{color:var(--muted);text-align:center;padding:20px 0}
 </style>
 </head>
 <body>
@@ -64,67 +64,900 @@ footer a{color:var(--purple-d)}
   <section class="hero">
     <h1>المراجع والإجراءات</h1>
     <div class="sub">قسم داخل بوابة إدارة العياط التعليمية</div>
-    <p>ملفات PDF للمراجع والقرارات والإجراءات اللي بتخص المدارس والإدارة. كل ملف بيتحمّل مباشرة من هنا، وبيتفتح في المتصفح من غير تسجيل ولا خطوات. اضغط «حمّل» عشان الملف ينزل على جهازك، أو «افتح» عشان تشوفه الأول.</p>
+    <p>القرارات الوزارية والقوانين واللوائح والأدلة اللي بتخص المدارس والإدارة، محفوظة على درايف إدارة العياط التعليمية. كل ملف بيتفتح أو بيتحمّل مباشرة من هنا، من غير تسجيل دخول ولا خطوات.</p>
+    <div class="stats">
+      <div class="stat"><b>95</b>ملف</div>
+      <div class="stat"><b>60</b>قرار وقانون ولائحة</div>
+      <div class="stat"><b>11</b>شؤون عاملين</div>
+      <div class="stat"><b>24</b>مالية ومخازن</div>
+    </div>
   </section>
 
-  <div class="note">الملفات دي متاحة لأي حد عنده اللينك، من الموبايل أو الكمبيوتر، بدون تسجيل دخول.</div>
+  <div class="note">الملفات دي متاحة لأي حد عنده اللينك، من الموبايل أو الكمبيوتر، بدون تسجيل دخول. الملفات نفسها على درايف الإدارة، والموقع بيعرض اللينك بس.</div>
 
   <div class="searchbar">
-    <input id="q" type="search" placeholder="ابحث في المراجع: تكهين، موارد بشرية، رسوم، عهدة…" autocomplete="off" aria-label="بحث في المراجع">
+    <input id="q" type="search" placeholder="ابحث: قرار 285، التدخين، لائحة المخازن، ضريبة، إجازات…" autocomplete="off" aria-label="بحث في المراجع">
   </div>
   <div class="chips" id="chips"></div>
 
   <div class="grid" id="grid"></div>
 
-  <div class="disc">الملفات منشورة بصيغة PDF زي ما هي. لو لقيت ملف ناقص أو محتاج مرجع تاني، ابعت على واتساب الإدارة من البوابة الرئيسية.</div>
+  <div class="disc">لو لقيت ملف ناقص أو محتاج مرجع تاني، ابعت على واتساب الإدارة من البوابة الرئيسية.</div>
 
   <footer>
-    <div style="margin-bottom:8px"><a href="index.html">بوابة إدارة العياط التعليمية</a> · <a href="finance.html">التوجيه المالي والإداري</a> · <a href="awareness.html">التوعية</a></div>
+    <div style="margin-bottom:8px"><a href="index.html">بوابة إدارة العياط التعليمية</a> · <a href="shoon-3amleen.html">مكتبة شؤون العاملين</a> · <a href="finance.html">التوجيه المالي والإداري</a></div>
     <div>إدارة العياط التعليمية - مديرية التربية والتعليم بالجيزة</div>
   </footer>
 </div>
 
 <script>
 (function(){
-  // كل ملف: العنوان، القسم، وصف قصير، مسار الملف، الحجم التقريبي
   var FILES = [
-    {
-      t: "175 سؤال في الموارد البشرية",
-      cat: "hr",
-      catName: "شؤون العاملين والإداري",
-      ic: "🧑‍💼",
-      d: "أسئلة وأجوبة في أعمال الموارد البشرية وشؤون العاملين.",
-      f: "refs/7-175-questions-hr.pdf",
-      size: "4.4 ميجا"
-    },
-    {
-      t: "إجراءات التكهين",
-      cat: "hr",
-      catName: "شؤون العاملين والإداري",
-      ic: "📄",
-      d: "نموذج طلب تكهين عهدة واسترجاعها (مديرية التربية والتعليم بالجيزة - إدارة العياط).",
-      f: "refs/takheen-procedures.pdf",
-      size: "929 كيلو"
-    }
-  ];
-
-  var CATS = [
-    {id:"all", name:"كل الملفات"},
-    {id:"edu", name:"التربية والتعليم"},
-    {id:"hr",  name:"شؤون العاملين والإداري"},
-    {id:"fin", name:"المالية والمخازن والعهد"}
-  ];
-
+  {
+    "t": "لائحة الانضباط المدرسي — القرار 179 لسنة 2015",
+    "cat": "edu",
+    "catName": "التربية والتعليم والقرارات الوزارية",
+    "ic": "🏛️",
+    "s": "469 كيلو",
+    "u": "https://drive.google.com/file/d/175TcUGnmyC96Pt2Z5-zIoG_JPoO34ml9/view",
+    "dl": "https://drive.google.com/uc?export=download&id=175TcUGnmyC96Pt2Z5-zIoG_JPoO34ml9"
+  },
+  {
+    "t": "بيان مدد حفظ الدفاتر",
+    "cat": "edu",
+    "catName": "التربية والتعليم والقرارات الوزارية",
+    "ic": "🏛️",
+    "s": "131 كيلو",
+    "u": "https://drive.google.com/file/d/1HFqoGQuEHJDZSjYwvWqS7WKlhME_7Qsg/view",
+    "dl": "https://drive.google.com/uc?export=download&id=1HFqoGQuEHJDZSjYwvWqS7WKlhME_7Qsg"
+  },
+  {
+    "t": "تعليمات الإدارة العامة للتعليم الثانوي بأداء الامتحان",
+    "cat": "edu",
+    "catName": "التربية والتعليم والقرارات الوزارية",
+    "ic": "🏛️",
+    "s": "176 كيلو",
+    "u": "https://drive.google.com/file/d/17O23VxSpSBnRRdozowVmBqqhWXDCmv1N/view",
+    "dl": "https://drive.google.com/uc?export=download&id=17O23VxSpSBnRRdozowVmBqqhWXDCmv1N"
+  },
+  {
+    "t": "دليل التقييم القائم على الجدارات — التعليم الفني",
+    "cat": "edu",
+    "catName": "التربية والتعليم والقرارات الوزارية",
+    "ic": "🏛️",
+    "s": "835 كيلو",
+    "u": "https://drive.google.com/file/d/1lJ64k2mE4wY6WddyptQx_YALbZ2PnrA1/view",
+    "dl": "https://drive.google.com/uc?export=download&id=1lJ64k2mE4wY6WddyptQx_YALbZ2PnrA1"
+  },
+  {
+    "t": "دليل قوالب الزيارات الميدانية للمدارس الحكومية",
+    "cat": "edu",
+    "catName": "التربية والتعليم والقرارات الوزارية",
+    "ic": "🏛️",
+    "s": "1.5 ميجا",
+    "u": "https://drive.google.com/file/d/19S3VKl0zDraK1lmWansQdbo6A14IhEv1/view",
+    "dl": "https://drive.google.com/uc?export=download&id=19S3VKl0zDraK1lmWansQdbo6A14IhEv1"
+  },
+  {
+    "t": "نموذج التحاق طالب مصري عائد من الخارج",
+    "cat": "edu",
+    "catName": "التربية والتعليم والقرارات الوزارية",
+    "ic": "🏛️",
+    "s": "212 كيلو",
+    "u": "https://drive.google.com/file/d/10eFAiZxsL492VnOJSCYcyrnCc0TIK_5w/view",
+    "dl": "https://drive.google.com/uc?export=download&id=10eFAiZxsL492VnOJSCYcyrnCc0TIK_5w"
+  },
+  {
+    "t": "قانون 139 لسنة 2006 — نشاط موحد",
+    "cat": "edu",
+    "catName": "التربية والتعليم والقرارات الوزارية",
+    "ic": "🏛️",
+    "s": "78 كيلو",
+    "u": "https://drive.google.com/file/d/17npxA4enZ-BLMZNGXof2tA6vhWCgoc3P/view",
+    "dl": "https://drive.google.com/uc?export=download&id=17npxA4enZ-BLMZNGXof2tA6vhWCgoc3P"
+  },
+  {
+    "t": "قانون الوقاية من أضرار التدخين 154 لسنة 2007",
+    "cat": "edu",
+    "catName": "التربية والتعليم والقرارات الوزارية",
+    "ic": "🏛️",
+    "s": "80 كيلو",
+    "u": "https://drive.google.com/file/d/1IswODEAZ47A0XU_PO6eTKH1VVIBJgtY9/view",
+    "dl": "https://drive.google.com/uc?export=download&id=1IswODEAZ47A0XU_PO6eTKH1VVIBJgtY9"
+  },
+  {
+    "t": "قانون التعاقدات العامة رقم 182 لسنة 2018 ولائحته التنفيذية",
+    "cat": "edu",
+    "catName": "التربية والتعليم والقرارات الوزارية",
+    "ic": "🏛️",
+    "s": "892 كيلو",
+    "u": "https://drive.google.com/file/d/19_cfuCqyNHaZDWRkZdc-IIKX5j_vaidu/view",
+    "dl": "https://drive.google.com/uc?export=download&id=19_cfuCqyNHaZDWRkZdc-IIKX5j_vaidu"
+  },
+  {
+    "t": "قانون التعليم 139 لسنة 1981",
+    "cat": "edu",
+    "catName": "التربية والتعليم والقرارات الوزارية",
+    "ic": "🏛️",
+    "s": "976 كيلو",
+    "u": "https://drive.google.com/file/d/1zMhBytk5oawRnHQv-4c5TTIyMcG3QCwc/view",
+    "dl": "https://drive.google.com/uc?export=download&id=1zMhBytk5oawRnHQv-4c5TTIyMcG3QCwc"
+  },
+  {
+    "t": "قانون التعليم وتعديلاته",
+    "cat": "edu",
+    "catName": "التربية والتعليم والقرارات الوزارية",
+    "ic": "🏛️",
+    "s": "292 كيلو",
+    "u": "https://drive.google.com/file/d/1hxDzQEDHb9ryJ4ZVOSt37i6DGQovEo1X/view",
+    "dl": "https://drive.google.com/uc?export=download&id=1hxDzQEDHb9ryJ4ZVOSt37i6DGQovEo1X"
+  },
+  {
+    "t": "قانون 165 لسنة 2022 بتعديل قانون 143 لسنة 1994",
+    "cat": "edu",
+    "catName": "التربية والتعليم والقرارات الوزارية",
+    "ic": "🏛️",
+    "s": "189 كيلو",
+    "u": "https://drive.google.com/file/d/1Qv1rWVzTVBwxOyzS20wcNk9hJ7Cvsb6e/view",
+    "dl": "https://drive.google.com/uc?export=download&id=1Qv1rWVzTVBwxOyzS20wcNk9hJ7Cvsb6e"
+  },
+  {
+    "t": "قانون 18 لسنة 2019 بشأن وسائل الدفع غير النقدي",
+    "cat": "edu",
+    "catName": "التربية والتعليم والقرارات الوزارية",
+    "ic": "🏛️",
+    "s": "104 كيلو",
+    "u": "https://drive.google.com/file/d/1DzYkiNdRFLFl1jbqnd454ANKfrMswbrZ/view",
+    "dl": "https://drive.google.com/uc?export=download&id=1DzYkiNdRFLFl1jbqnd454ANKfrMswbrZ"
+  },
+  {
+    "t": "قانون 182 لسنة 2018 بشأن تنظيم التعاقدات",
+    "cat": "edu",
+    "catName": "التربية والتعليم والقرارات الوزارية",
+    "ic": "🏛️",
+    "s": "403 كيلو",
+    "u": "https://drive.google.com/file/d/1_XlNANFlLyLy6wnXkoZJ_JkUqV1n7wX3/view",
+    "dl": "https://drive.google.com/uc?export=download&id=1_XlNANFlLyLy6wnXkoZJ_JkUqV1n7wX3"
+  },
+  {
+    "t": "قانون 15 لسنة 2024 بتعديل قانون 212 لسنة 2020",
+    "cat": "edu",
+    "catName": "التربية والتعليم والقرارات الوزارية",
+    "ic": "🏛️",
+    "s": "691 كيلو",
+    "u": "https://drive.google.com/file/d/10BtzWbWABSZdaOtowLW30Xy7y_sdlp0R/view",
+    "dl": "https://drive.google.com/uc?export=download&id=10BtzWbWABSZdaOtowLW30Xy7y_sdlp0R"
+  },
+  {
+    "t": "قانون 175 لسنة 2018 بشأن مكافحة جرائم تقنية المعلومات",
+    "cat": "edu",
+    "catName": "التربية والتعليم والقرارات الوزارية",
+    "ic": "🏛️",
+    "s": "391 كيلو",
+    "u": "https://drive.google.com/file/d/18wAR4ryIKmVUXHoohh1g-sxB3C1k1dJy/view",
+    "dl": "https://drive.google.com/uc?export=download&id=18wAR4ryIKmVUXHoohh1g-sxB3C1k1dJy"
+  },
+  {
+    "t": "قانون ٥ ل٢٠٢٠ بنسبة ١٥ %",
+    "cat": "edu",
+    "catName": "التربية والتعليم والقرارات الوزارية",
+    "ic": "🏛️",
+    "s": "33 كيلو",
+    "u": "https://drive.google.com/file/d/18HHIF9Ztkr1DYe8nAz3SXd-CDew-_CNb/view",
+    "dl": "https://drive.google.com/uc?export=download&id=18HHIF9Ztkr1DYe8nAz3SXd-CDew-_CNb"
+  },
+  {
+    "t": "قرار 103 لسنة 2002 بشأن الأمن",
+    "cat": "edu",
+    "catName": "التربية والتعليم والقرارات الوزارية",
+    "ic": "🏛️",
+    "s": "293 كيلو",
+    "u": "https://drive.google.com/file/d/1KzJptOiWOCTCtJ7gn49wyKEyXcAONthE/view",
+    "dl": "https://drive.google.com/uc?export=download&id=1KzJptOiWOCTCtJ7gn49wyKEyXcAONthE"
+  },
+  {
+    "t": "قرار 120 لسنة 1989 — مدير وناظر ووكيل",
+    "cat": "edu",
+    "catName": "التربية والتعليم والقرارات الوزارية",
+    "ic": "🏛️",
+    "s": "584 كيلو",
+    "u": "https://drive.google.com/file/d/1V9c52jnREEd3VhkLJ-U-LB3Zkvg7DkPi/view",
+    "dl": "https://drive.google.com/uc?export=download&id=1V9c52jnREEd3VhkLJ-U-LB3Zkvg7DkPi"
+  },
+  {
+    "t": "قرار 150 لائحة الانضباط[1]",
+    "cat": "edu",
+    "catName": "التربية والتعليم والقرارات الوزارية",
+    "ic": "🏛️",
+    "s": "944 كيلو",
+    "u": "https://drive.google.com/file/d/1tvO42oMd2evKgnHQqgLkV_j3-AmonmPG/view",
+    "dl": "https://drive.google.com/uc?export=download&id=1tvO42oMd2evKgnHQqgLkV_j3-AmonmPG"
+  },
+  {
+    "t": "قرار 160 — الخدمات",
+    "cat": "edu",
+    "catName": "التربية والتعليم والقرارات الوزارية",
+    "ic": "🏛️",
+    "s": "433 كيلو",
+    "u": "https://drive.google.com/file/d/1V9YmHrbGGQymDI79a6RgwcdNL6TPb7QF/view",
+    "dl": "https://drive.google.com/uc?export=download&id=1V9YmHrbGGQymDI79a6RgwcdNL6TPb7QF"
+  },
+  {
+    "t": "قرار 228 لسنة 2015 — الحوادث",
+    "cat": "edu",
+    "catName": "التربية والتعليم والقرارات الوزارية",
+    "ic": "🏛️",
+    "s": "389 كيلو",
+    "u": "https://drive.google.com/file/d/1D2m9YnViZ-LWpBdbcoKeKFPwz8_Flfra/view",
+    "dl": "https://drive.google.com/uc?export=download&id=1D2m9YnViZ-LWpBdbcoKeKFPwz8_Flfra"
+  },
+  {
+    "t": "قرار 257 لسنة 2001 بتعديل 28 — نظام العمال",
+    "cat": "edu",
+    "catName": "التربية والتعليم والقرارات الوزارية",
+    "ic": "🏛️",
+    "s": "559 كيلو",
+    "u": "https://drive.google.com/file/d/1dQWz4yMs1WZZ_dRoLX2BbuWyULcKs37k/view",
+    "dl": "https://drive.google.com/uc?export=download&id=1dQWz4yMs1WZZ_dRoLX2BbuWyULcKs37k"
+  },
+  {
+    "t": "قرار 260 لسنة 2007 بتعديل 28 — نظام العمال",
+    "cat": "edu",
+    "catName": "التربية والتعليم والقرارات الوزارية",
+    "ic": "🏛️",
+    "s": "469 كيلو",
+    "u": "https://drive.google.com/file/d/1lnFf-pBrpQGvHMbizw8_GizRKFeu5nnH/view",
+    "dl": "https://drive.google.com/uc?export=download&id=1lnFf-pBrpQGvHMbizw8_GizRKFeu5nnH"
+  },
+  {
+    "t": "قرار 291 — اللائحة التنظيمية للتربية الخاصة",
+    "cat": "edu",
+    "catName": "التربية والتعليم والقرارات الوزارية",
+    "ic": "🏛️",
+    "s": "1018 كيلو",
+    "u": "https://drive.google.com/file/d/1_FbBAv8Q3X8aQ6nztzH0Y6Az6kU3UP6o/view",
+    "dl": "https://drive.google.com/uc?export=download&id=1_FbBAv8Q3X8aQ6nztzH0Y6Az6kU3UP6o"
+  },
+  {
+    "t": "قرار 357 - 2013 أبنيه فراغات و كثافه و غيره",
+    "cat": "edu",
+    "catName": "التربية والتعليم والقرارات الوزارية",
+    "ic": "🏛️",
+    "s": "146 كيلو",
+    "u": "https://drive.google.com/file/d/1P6Sxj0aKcX-vfGAYcfAcS8zTlOlCZHTb/view",
+    "dl": "https://drive.google.com/uc?export=download&id=1P6Sxj0aKcX-vfGAYcfAcS8zTlOlCZHTb"
+  },
+  {
+    "t": "قرار 377 لسنة 2017 بتعديل 313",
+    "cat": "edu",
+    "catName": "التربية والتعليم والقرارات الوزارية",
+    "ic": "🏛️",
+    "s": "729 كيلو",
+    "u": "https://drive.google.com/file/d/1YrWiQQ72rCe8tEjGxOhQpvdlT_WcLURQ/view",
+    "dl": "https://drive.google.com/uc?export=download&id=1YrWiQQ72rCe8tEjGxOhQpvdlT_WcLURQ"
+  },
+  {
+    "t": "قرار 420 لسنة 2006 — سن القبول بالمجتمعي",
+    "cat": "edu",
+    "catName": "التربية والتعليم والقرارات الوزارية",
+    "ic": "🏛️",
+    "s": "941 كيلو",
+    "u": "https://drive.google.com/file/d/1DW-WiHrVYmMzJbTzSC7hNplc93gzfrTf/view",
+    "dl": "https://drive.google.com/uc?export=download&id=1DW-WiHrVYmMzJbTzSC7hNplc93gzfrTf"
+  },
+  {
+    "t": "قرار 562 لسنة 2014 — نظام العمال",
+    "cat": "edu",
+    "catName": "التربية والتعليم والقرارات الوزارية",
+    "ic": "🏛️",
+    "s": "296 كيلو",
+    "u": "https://drive.google.com/file/d/1xv3mst6q0TPAluQbOzFn9LumtnXbkUy1/view",
+    "dl": "https://drive.google.com/uc?export=download&id=1xv3mst6q0TPAluQbOzFn9LumtnXbkUy1"
+  },
+  {
+    "t": "قرار 59 لسنة 2021 بشأن مدارس الشراكة المجتمعية",
+    "cat": "edu",
+    "catName": "التربية والتعليم والقرارات الوزارية",
+    "ic": "🏛️",
+    "s": "280 كيلو",
+    "u": "https://drive.google.com/file/d/1C8yNL_0nWbMBpXCI9ZWsM67mkIDGXBz6/view",
+    "dl": "https://drive.google.com/uc?export=download&id=1C8yNL_0nWbMBpXCI9ZWsM67mkIDGXBz6"
+  },
+  {
+    "t": "قرار 591 لسنة 1998 — منع العنف",
+    "cat": "edu",
+    "catName": "التربية والتعليم والقرارات الوزارية",
+    "ic": "🏛️",
+    "s": "773 كيلو",
+    "u": "https://drive.google.com/file/d/1F7vCkKwaw4SVDvEC9aqiL07EOygzKHS2/view",
+    "dl": "https://drive.google.com/uc?export=download&id=1F7vCkKwaw4SVDvEC9aqiL07EOygzKHS2"
+  },
+  {
+    "t": "قرار 592 لسنة 1998 — منع الدروس الخصوصية",
+    "cat": "edu",
+    "catName": "التربية والتعليم والقرارات الوزارية",
+    "ic": "🏛️",
+    "s": "909 كيلو",
+    "u": "https://drive.google.com/file/d/19AruWgM9-WNFmMtsfxk4_fU01c0AgZ1e/view",
+    "dl": "https://drive.google.com/uc?export=download&id=19AruWgM9-WNFmMtsfxk4_fU01c0AgZ1e"
+  },
+  {
+    "t": "قرار 67 لسنة 2020 — مواعيد العمل",
+    "cat": "edu",
+    "catName": "التربية والتعليم والقرارات الوزارية",
+    "ic": "🏛️",
+    "s": "655 كيلو",
+    "u": "https://drive.google.com/file/d/1y-0loA_0nlJ0GvjylAEz87u_vevXu4dH/view",
+    "dl": "https://drive.google.com/uc?export=download&id=1y-0loA_0nlJ0GvjylAEz87u_vevXu4dH"
+  },
+  {
+    "t": "قرار 252 لسنة 2017 بقبول الطلاب ذوي الإعاقة البسيطة",
+    "cat": "edu",
+    "catName": "التربية والتعليم والقرارات الوزارية",
+    "ic": "🏛️",
+    "s": "233 كيلو",
+    "u": "https://drive.google.com/file/d/122VbxKYv8UjqZOkE9tDQ3IycS318jTD_/view",
+    "dl": "https://drive.google.com/uc?export=download&id=122VbxKYv8UjqZOkE9tDQ3IycS318jTD_"
+  },
+  {
+    "t": "قرار بتحديد الامراض المزمنة ٢٥٩.pdf",
+    "cat": "edu",
+    "catName": "التربية والتعليم والقرارات الوزارية",
+    "ic": "🏛️",
+    "s": "521 كيلو",
+    "u": "https://drive.google.com/file/d/15fsZk-HFjAzB1mwEHvdBtq2m0ORMG1Yk/view",
+    "dl": "https://drive.google.com/uc?export=download&id=15fsZk-HFjAzB1mwEHvdBtq2m0ORMG1Yk"
+  },
+  {
+    "t": "قرار بجواز فتح فصول خدمات",
+    "cat": "edu",
+    "catName": "التربية والتعليم والقرارات الوزارية",
+    "ic": "🏛️",
+    "s": "219 كيلو",
+    "u": "https://drive.google.com/file/d/1ApYGruZAvS6FlFgeBHyHTms5DVVp2FbN/view",
+    "dl": "https://drive.google.com/uc?export=download&id=1ApYGruZAvS6FlFgeBHyHTms5DVVp2FbN"
+  },
+  {
+    "t": "قرار الجهاز المركزي 54 لسنة 2020 بشأن الحوكمة",
+    "cat": "edu",
+    "catName": "التربية والتعليم والقرارات الوزارية",
+    "ic": "🏛️",
+    "s": "413 كيلو",
+    "u": "https://drive.google.com/file/d/1MQixThOfhIRcr3s6Py1EBwV1Jfe82O3N/view",
+    "dl": "https://drive.google.com/uc?export=download&id=1MQixThOfhIRcr3s6Py1EBwV1Jfe82O3N"
+  },
+  {
+    "t": "قرار رئيس الجمهورية بتعديل القانون 93 لسنة 2012 وقانون 155 لسنة 2007",
+    "cat": "edu",
+    "catName": "التربية والتعليم والقرارات الوزارية",
+    "ic": "🏛️",
+    "s": "630 كيلو",
+    "u": "https://drive.google.com/file/d/1426liQF4wvFmV9F3WPt2yExKSegs39Gb/view",
+    "dl": "https://drive.google.com/uc?export=download&id=1426liQF4wvFmV9F3WPt2yExKSegs39Gb"
+  },
+  {
+    "t": "قرار رئيس الوزراء 428 لسنة 2013 باللائحة التنفيذية للباب السابع من قانون التعليم",
+    "cat": "edu",
+    "catName": "التربية والتعليم والقرارات الوزارية",
+    "ic": "🏛️",
+    "s": "644 كيلو",
+    "u": "https://drive.google.com/file/d/11lVg1l0_0Zw4e3ZHD_1UFccbHxsyMnda/view",
+    "dl": "https://drive.google.com/uc?export=download&id=11lVg1l0_0Zw4e3ZHD_1UFccbHxsyMnda"
+  },
+  {
+    "t": "قرار 149 لسنة 2024 — المجموعات",
+    "cat": "edu",
+    "catName": "التربية والتعليم والقرارات الوزارية",
+    "ic": "🏛️",
+    "s": "351 كيلو",
+    "u": "https://drive.google.com/file/d/1OEgsytCfmpcvUV8kzxjv-gddxo6RA_Tz/view",
+    "dl": "https://drive.google.com/uc?export=download&id=1OEgsytCfmpcvUV8kzxjv-gddxo6RA_Tz"
+  },
+  {
+    "t": "قرار رقم ١٦٧لسنة ٢٠٢٢ بشأن نظام تقيم الصف الرابع والخامس الابتدائي",
+    "cat": "edu",
+    "catName": "التربية والتعليم والقرارات الوزارية",
+    "ic": "🏛️",
+    "s": "675 كيلو",
+    "u": "https://drive.google.com/file/d/1LlsYPJwvxw8rokYGMc6Gy6u4upRTuzNH/view",
+    "dl": "https://drive.google.com/uc?export=download&id=1LlsYPJwvxw8rokYGMc6Gy6u4upRTuzNH"
+  },
+  {
+    "t": "قرار 170 لسنة 2022 بتعديل المادة الثانية من قرار 45 بشأن حالات الإعفاء",
+    "cat": "edu",
+    "catName": "التربية والتعليم والقرارات الوزارية",
+    "ic": "🏛️",
+    "s": "269 كيلو",
+    "u": "https://drive.google.com/file/d/1fixPmVrfmDU5B4xfRgGj_Tyr5htpNNuu/view",
+    "dl": "https://drive.google.com/uc?export=download&id=1fixPmVrfmDU5B4xfRgGj_Tyr5htpNNuu"
+  },
+  {
+    "t": "قرار محافظ الجيزة 1664 لسنة 2022 بتقسيم الإدارات",
+    "cat": "edu",
+    "catName": "التربية والتعليم والقرارات الوزارية",
+    "ic": "🏛️",
+    "s": "58 كيلو",
+    "u": "https://drive.google.com/file/d/1oF8V9IHw4XB4nR30FfNKmLRqxx1LMb7-/view",
+    "dl": "https://drive.google.com/uc?export=download&id=1oF8V9IHw4XB4nR30FfNKmLRqxx1LMb7-"
+  },
+  {
+    "t": "قرار وزاري 285 — تعديل التجريبيات",
+    "cat": "edu",
+    "catName": "التربية والتعليم والقرارات الوزارية",
+    "ic": "🏛️",
+    "s": "32 كيلو",
+    "u": "https://drive.google.com/file/d/1atU6_QoaHQfd6qs2E32jyK7spqdcladu/view",
+    "dl": "https://drive.google.com/uc?export=download&id=1atU6_QoaHQfd6qs2E32jyK7spqdcladu"
+  },
+  {
+    "t": "قرار وزاري 237 لسنة 2004",
+    "cat": "edu",
+    "catName": "التربية والتعليم والقرارات الوزارية",
+    "ic": "🏛️",
+    "s": "468 كيلو",
+    "u": "https://drive.google.com/file/d/1wlW50TT7Du7Hk6uLvb0LjD2yOhnv4Dzt/view",
+    "dl": "https://drive.google.com/uc?export=download&id=1wlW50TT7Du7Hk6uLvb0LjD2yOhnv4Dzt"
+  },
+  {
+    "t": "قرار وزارى رقم285 بناريخ 28-6-2014 بشأن المدارس الرسمية للغات والمدارس الرسم",
+    "cat": "edu",
+    "catName": "التربية والتعليم والقرارات الوزارية",
+    "ic": "🏛️",
+    "s": "848 كيلو",
+    "u": "https://drive.google.com/file/d/1-OF87mFShdx5aF85dFoEBvamOY63YKuw/view",
+    "dl": "https://drive.google.com/uc?export=download&id=1-OF87mFShdx5aF85dFoEBvamOY63YKuw"
+  },
+  {
+    "t": "قرار وزاري 131 لسنة 2019 — تظلمات صفوف النقل الثانوي",
+    "cat": "edu",
+    "catName": "التربية والتعليم والقرارات الوزارية",
+    "ic": "🏛️",
+    "s": "687 كيلو",
+    "u": "https://drive.google.com/file/d/1begQLZ9uQeD_RV8CX7_XLViFVyLamGBT/view",
+    "dl": "https://drive.google.com/uc?export=download&id=1begQLZ9uQeD_RV8CX7_XLViFVyLamGBT"
+  },
+  {
+    "t": "قرار وزاري 146 لسنة 2020 — الاستمارات",
+    "cat": "edu",
+    "catName": "التربية والتعليم والقرارات الوزارية",
+    "ic": "🏛️",
+    "s": "852 كيلو",
+    "u": "https://drive.google.com/file/d/19rH-QNCDLR8Bp41nFoVR_ThdQYSVO1_x/view",
+    "dl": "https://drive.google.com/uc?export=download&id=19rH-QNCDLR8Bp41nFoVR_ThdQYSVO1_x"
+  },
+  {
+    "t": "قرار وزاري 160 لسنة 2020 بشأن فصول الخدمات",
+    "cat": "edu",
+    "catName": "التربية والتعليم والقرارات الوزارية",
+    "ic": "🏛️",
+    "s": "708 كيلو",
+    "u": "https://drive.google.com/file/d/1THhir-micT-zfFZM2QdeYzhvwIYr7S7b/view",
+    "dl": "https://drive.google.com/uc?export=download&id=1THhir-micT-zfFZM2QdeYzhvwIYr7S7b"
+  },
+  {
+    "t": "قرار وزاري رقم 193 لسنة 1990 بشأن تنظيم امتحانات النقل",
+    "cat": "edu",
+    "catName": "التربية والتعليم والقرارات الوزارية",
+    "ic": "🏛️",
+    "s": "916 كيلو",
+    "u": "https://drive.google.com/file/d/13Be3ODAOWcdUmlwRelwRtL9JMbqw7lgA/view",
+    "dl": "https://drive.google.com/uc?export=download&id=13Be3ODAOWcdUmlwRelwRtL9JMbqw7lgA"
+  },
+  {
+    "t": "قرار وزاري 140 لسنة 2022",
+    "cat": "edu",
+    "catName": "التربية والتعليم والقرارات الوزارية",
+    "ic": "🏛️",
+    "s": "114 كيلو",
+    "u": "https://drive.google.com/file/d/1GWHpDyBePnXatDRdH9mESVSMii22Fus3/view",
+    "dl": "https://drive.google.com/uc?export=download&id=1GWHpDyBePnXatDRdH9mESVSMii22Fus3"
+  },
+  {
+    "t": "قرار وزاري 145 لسنة 2016 بتعديل المادة 36 من القرار 285",
+    "cat": "edu",
+    "catName": "التربية والتعليم والقرارات الوزارية",
+    "ic": "🏛️",
+    "s": "115 كيلو",
+    "u": "https://drive.google.com/file/d/1WE-v0XECdIfSSaPOhrVszWf2GGvBNkoX/view",
+    "dl": "https://drive.google.com/uc?export=download&id=1WE-v0XECdIfSSaPOhrVszWf2GGvBNkoX"
+  },
+  {
+    "t": "قرار وزاري 28 لسنة 2023",
+    "cat": "edu",
+    "catName": "التربية والتعليم والقرارات الوزارية",
+    "ic": "🏛️",
+    "s": "755 كيلو",
+    "u": "https://drive.google.com/file/d/1Ri0PS0hPiprf8va00QjQVQOjyGGGtGA1/view",
+    "dl": "https://drive.google.com/uc?export=download&id=1Ri0PS0hPiprf8va00QjQVQOjyGGGtGA1"
+  },
+  {
+    "t": "قرار وزاري 28 لسنة 2023 بشأن تنظيم مجموعات الدعم",
+    "cat": "edu",
+    "catName": "التربية والتعليم والقرارات الوزارية",
+    "ic": "🏛️",
+    "s": "897 كيلو",
+    "u": "https://drive.google.com/file/d/1VOMw9lwnO9li2JEtPqj7mF_ZYnSQd535/view",
+    "dl": "https://drive.google.com/uc?export=download&id=1VOMw9lwnO9li2JEtPqj7mF_ZYnSQd535"
+  },
+  {
+    "t": "قرار وزاري 6 و7 بتعديل القرار 420 لسنة 2014 بشأن المدارس الخاصة",
+    "cat": "edu",
+    "catName": "التربية والتعليم والقرارات الوزارية",
+    "ic": "🏛️",
+    "s": "770 كيلو",
+    "u": "https://drive.google.com/file/d/1qyGWwla7KVO_SVFg0tt3XVXv_08wozvB/view",
+    "dl": "https://drive.google.com/uc?export=download&id=1qyGWwla7KVO_SVFg0tt3XVXv_08wozvB"
+  },
+  {
+    "t": "قرار 168 لسنة 2022 — نظام الدراسة من السادس الابتدائي للثانوي",
+    "cat": "edu",
+    "catName": "التربية والتعليم والقرارات الوزارية",
+    "ic": "🏛️",
+    "s": "401 كيلو",
+    "u": "https://drive.google.com/file/d/1-R5s8hBrMMoEdY2JIYmOe77XkY4X4bWh/view",
+    "dl": "https://drive.google.com/uc?export=download&id=1-R5s8hBrMMoEdY2JIYmOe77XkY4X4bWh"
+  },
+  {
+    "t": "قرار 170 لسنة 2022 بتعديل قرار 45 — الإعفاء",
+    "cat": "edu",
+    "catName": "التربية والتعليم والقرارات الوزارية",
+    "ic": "🏛️",
+    "s": "202 كيلو",
+    "u": "https://drive.google.com/file/d/1ttolPP9Ix5rju3Bv05Gr6CqkCw3mMv-9/view",
+    "dl": "https://drive.google.com/uc?export=download&id=1ttolPP9Ix5rju3Bv05Gr6CqkCw3mMv-9"
+  },
+  {
+    "t": "قرار 44 لسنة 2021 بشأن عدم تشغيل النساء ليلًا",
+    "cat": "edu",
+    "catName": "التربية والتعليم والقرارات الوزارية",
+    "ic": "🏛️",
+    "s": "265 كيلو",
+    "u": "https://drive.google.com/file/d/1CG710au-otUIQIRTaw6SFMzqeC6Eech4/view",
+    "dl": "https://drive.google.com/uc?export=download&id=1CG710au-otUIQIRTaw6SFMzqeC6Eech4"
+  },
+  {
+    "t": "قرارات 14 و92 و96 و99 بشأن أبنية مدارس مؤجرة واستغلالها",
+    "cat": "edu",
+    "catName": "التربية والتعليم والقرارات الوزارية",
+    "ic": "🏛️",
+    "s": "343 كيلو",
+    "u": "https://drive.google.com/file/d/1FbyoPQbrqi8mFGSL79WIq8zv_RNxsyur/view",
+    "dl": "https://drive.google.com/uc?export=download&id=1FbyoPQbrqi8mFGSL79WIq8zv_RNxsyur"
+  },
+  {
+    "t": "ملاحق قرار الانضباط 187 لسنة 2023 — النماذج",
+    "cat": "edu",
+    "catName": "التربية والتعليم والقرارات الوزارية",
+    "ic": "🏛️",
+    "s": "585 كيلو",
+    "u": "https://drive.google.com/file/d/1JbiX0PgZUTf2mGTpORtJDskSzoJF8SlA/view",
+    "dl": "https://drive.google.com/uc?export=download&id=1JbiX0PgZUTf2mGTpORtJDskSzoJF8SlA"
+  },
+  {
+    "t": "تعليمات بشأن الفاتورة الإلكترونية",
+    "cat": "fin",
+    "catName": "المالية والمخازن والعهد",
+    "ic": "🧾",
+    "s": "644 كيلو",
+    "u": "https://drive.google.com/file/d/18H1Pzy5QmEc1Olbyxmk-3poBfGClSVEJ/view",
+    "dl": "https://drive.google.com/uc?export=download&id=18H1Pzy5QmEc1Olbyxmk-3poBfGClSVEJ"
+  },
+  {
+    "t": "تعليمات جديدة بشأن الفاتورة الإلكترونية",
+    "cat": "fin",
+    "catName": "المالية والمخازن والعهد",
+    "ic": "🧾",
+    "s": "295 كيلو",
+    "u": "https://drive.google.com/file/d/1ImMdoJV3pY6_WojYgSVJvfmiKgK46us3/view",
+    "dl": "https://drive.google.com/uc?export=download&id=1ImMdoJV3pY6_WojYgSVJvfmiKgK46us3"
+  },
+  {
+    "t": "حافظة توريد الانصبة التعديلات الجديده 2026",
+    "cat": "fin",
+    "catName": "المالية والمخازن والعهد",
+    "ic": "🧾",
+    "s": "322 كيلو",
+    "u": "https://drive.google.com/file/d/1XdoH5RE4XsQupyHISkGdt9W7NcbpXVe-/view",
+    "dl": "https://drive.google.com/uc?export=download&id=1XdoH5RE4XsQupyHISkGdt9W7NcbpXVe-"
+  },
+  {
+    "t": "دليل الشئون المالية والإدارية (مختصر)",
+    "cat": "fin",
+    "catName": "المالية والمخازن والعهد",
+    "ic": "🧾",
+    "s": "834 كيلو",
+    "u": "https://drive.google.com/file/d/1P5AL9fVEj4S9J-PZydTgInxF2QAP_hhA/view",
+    "dl": "https://drive.google.com/uc?export=download&id=1P5AL9fVEj4S9J-PZydTgInxF2QAP_hhA"
+  },
+  {
+    "t": "دليل المدرسة للأعمال المالية والإدارية — الطبعة 79",
+    "cat": "fin",
+    "catName": "المالية والمخازن والعهد",
+    "ic": "🧾",
+    "s": "15.2 ميجا",
+    "u": "https://drive.google.com/file/d/1Dt0Hk-rAxjM37l15UrVMEl7s7I_XUHeI/view",
+    "dl": "https://drive.google.com/uc?export=download&id=1Dt0Hk-rAxjM37l15UrVMEl7s7I_XUHeI"
+  },
+  {
+    "t": "قانون 175 لسنة 2023 بتعديل قانون الضريبة على الدخل",
+    "cat": "fin",
+    "catName": "المالية والمخازن والعهد",
+    "ic": "🧾",
+    "s": "143 كيلو",
+    "u": "https://drive.google.com/file/d/1ZMlO4vWg1FdsehIe-u2WqBzWUWlWasD5/view",
+    "dl": "https://drive.google.com/uc?export=download&id=1ZMlO4vWg1FdsehIe-u2WqBzWUWlWasD5"
+  },
+  {
+    "t": "قانون 91 لسنة 2023 بربط الموازنة العامة 2023-2024",
+    "cat": "fin",
+    "catName": "المالية والمخازن والعهد",
+    "ic": "🧾",
+    "s": "335 كيلو",
+    "u": "https://drive.google.com/file/d/10z1yxAhxM3zIi-T4s6KCSmvPc4vOBhjK/view",
+    "dl": "https://drive.google.com/uc?export=download&id=10z1yxAhxM3zIi-T4s6KCSmvPc4vOBhjK"
+  },
+  {
+    "t": "قانون المالية العامة الموحد",
+    "cat": "fin",
+    "catName": "المالية والمخازن والعهد",
+    "ic": "🧾",
+    "s": "229 كيلو",
+    "u": "https://drive.google.com/file/d/1lx-X-fiG8_vxN3brexnzxfZ7g-HABBVx/view",
+    "dl": "https://drive.google.com/uc?export=download&id=1lx-X-fiG8_vxN3brexnzxfZ7g-HABBVx"
+  },
+  {
+    "t": "قانون تعديل المزايا المالية للمعلمين والأزهر",
+    "cat": "fin",
+    "catName": "المالية والمخازن والعهد",
+    "ic": "🧾",
+    "s": "883 كيلو",
+    "u": "https://drive.google.com/file/d/1CDwwDqUbEA_0g4Ss0lcrNRp6jQ7_-kkQ/view",
+    "dl": "https://drive.google.com/uc?export=download&id=1CDwwDqUbEA_0g4Ss0lcrNRp6jQ7_-kkQ"
+  },
+  {
+    "t": "قانون 30 لسنة 2023 بتعديل شرائح ضريبة كسب العمل",
+    "cat": "fin",
+    "catName": "المالية والمخازن والعهد",
+    "ic": "🧾",
+    "s": "387 كيلو",
+    "u": "https://drive.google.com/file/d/1yOJX-A67RVJk3tiUlRBSv_oSuG9yeLYD/view",
+    "dl": "https://drive.google.com/uc?export=download&id=1yOJX-A67RVJk3tiUlRBSv_oSuG9yeLYD"
+  },
+  {
+    "t": "قانون رقم 6 لسنة 2022 بإصدار قانون المالية العامة الموحد .",
+    "cat": "fin",
+    "catName": "المالية والمخازن والعهد",
+    "ic": "🧾",
+    "s": "186 كيلو",
+    "u": "https://drive.google.com/file/d/1VQNQ3kLVX_i_gq502JWgPKE1t4JSfgJ5/view",
+    "dl": "https://drive.google.com/uc?export=download&id=1VQNQ3kLVX_i_gq502JWgPKE1t4JSfgJ5"
+  },
+  {
+    "t": "قوانين 7 و8 و9 و10 لسنة 2024 بتعجيل العلاوة وتخفيض الضرائب",
+    "cat": "fin",
+    "catName": "المالية والمخازن والعهد",
+    "ic": "🧾",
+    "s": "267 كيلو",
+    "u": "https://drive.google.com/file/d/1RtoZoftcgJDsOa3WfOaoNoRA8M_gBt_4/view",
+    "dl": "https://drive.google.com/uc?export=download&id=1RtoZoftcgJDsOa3WfOaoNoRA8M_gBt_4"
+  },
+  {
+    "t": "قانون ضريبة الدمغة",
+    "cat": "fin",
+    "catName": "المالية والمخازن والعهد",
+    "ic": "🧾",
+    "s": "685 كيلو",
+    "u": "https://drive.google.com/file/d/11w-9BHz7fqXIJj3tkF65fb22_r1MWF-w/view",
+    "dl": "https://drive.google.com/uc?export=download&id=11w-9BHz7fqXIJj3tkF65fb22_r1MWF-w"
+  },
+  {
+    "t": "قرار وزير المالية 285 لسنة 2023 بإعفاء المريض بمرض مزمن من الضرائب والرسوم",
+    "cat": "fin",
+    "catName": "المالية والمخازن والعهد",
+    "ic": "🧾",
+    "s": "661 كيلو",
+    "u": "https://drive.google.com/file/d/15k73qdLFD7HLmwRSSccG0JgwzbnCZsUG/view",
+    "dl": "https://drive.google.com/uc?export=download&id=15k73qdLFD7HLmwRSSccG0JgwzbnCZsUG"
+  },
+  {
+    "t": "قرار حظر استخراج أوامر دفع إلا بفاتورة إلكترونية",
+    "cat": "fin",
+    "catName": "المالية والمخازن والعهد",
+    "ic": "🧾",
+    "s": "231 كيلو",
+    "u": "https://drive.google.com/file/d/1wnYRkFRJUBnBAnHRYVAJwHCs12OPRwVA/view",
+    "dl": "https://drive.google.com/uc?export=download&id=1wnYRkFRJUBnBAnHRYVAJwHCs12OPRwVA"
+  },
+  {
+    "t": "قرار رقم 1458 لسنة 1996 بتعديل بعض احكام لائحة المخازن",
+    "cat": "fin",
+    "catName": "المالية والمخازن والعهد",
+    "ic": "🧾",
+    "s": "122 كيلو",
+    "u": "https://drive.google.com/file/d/15kMXqdFapFbYLwN7KLDBDIBIPwsnZoz8/view",
+    "dl": "https://drive.google.com/uc?export=download&id=15kMXqdFapFbYLwN7KLDBDIBIPwsnZoz8"
+  },
+  {
+    "t": "قرار وزاري 127 لسنة 2021 بشأن رسوم طابع صندوق دعم المشروعات",
+    "cat": "fin",
+    "catName": "المالية والمخازن والعهد",
+    "ic": "🧾",
+    "s": "74 كيلو",
+    "u": "https://drive.google.com/file/d/1vC2Q3tRQ2GOWv38okE_Zt5DVGvMcFpzU/view",
+    "dl": "https://drive.google.com/uc?export=download&id=1vC2Q3tRQ2GOWv38okE_Zt5DVGvMcFpzU"
+  },
+  {
+    "t": "قرار وزير المالية 318-2023 اجراءات حوكمة الدائنة",
+    "cat": "fin",
+    "catName": "المالية والمخازن والعهد",
+    "ic": "🧾",
+    "s": "812 كيلو",
+    "u": "https://drive.google.com/file/d/1F-80KrQc1KyvFM8Yn7Jau9n5tOILT75S/view",
+    "dl": "https://drive.google.com/uc?export=download&id=1F-80KrQc1KyvFM8Yn7Jau9n5tOILT75S"
+  },
+  {
+    "t": "قرار وزير المالية 433 لسنة 2022 بتعديل اللائحة التنفيذية",
+    "cat": "fin",
+    "catName": "المالية والمخازن والعهد",
+    "ic": "🧾",
+    "s": "145 كيلو",
+    "u": "https://drive.google.com/file/d/1F_3R077gycNJ2GMBDQ61teJthmRHPtTy/view",
+    "dl": "https://drive.google.com/uc?export=download&id=1F_3R077gycNJ2GMBDQ61teJthmRHPtTy"
+  },
+  {
+    "t": "قرار وزير المالية 77 لسنة 2020 بشأن إنهاء قرارات اللجان والمكاتب الفنية",
+    "cat": "fin",
+    "catName": "المالية والمخازن والعهد",
+    "ic": "🧾",
+    "s": "183 كيلو",
+    "u": "https://drive.google.com/file/d/1N6Jcr5q7Bn3wNvqxRyBJfQHpZy66Xx3e/view",
+    "dl": "https://drive.google.com/uc?export=download&id=1N6Jcr5q7Bn3wNvqxRyBJfQHpZy66Xx3e"
+  },
+  {
+    "t": "قرار 417 لسنة 2006 بشأن أوجه الصرف مقابل الخدمات بالمدارس",
+    "cat": "fin",
+    "catName": "المالية والمخازن والعهد",
+    "ic": "🧾",
+    "s": "872 كيلو",
+    "u": "https://drive.google.com/file/d/1ZevrjU-mtYB1QlB2fMv323ZQNi21W-V-/view",
+    "dl": "https://drive.google.com/uc?export=download&id=1ZevrjU-mtYB1QlB2fMv323ZQNi21W-V-"
+  },
+  {
+    "t": "كتاب 215 — رسوم مصروفات المدارس الرسمية 2022-2023",
+    "cat": "fin",
+    "catName": "المالية والمخازن والعهد",
+    "ic": "🧾",
+    "s": "118 كيلو",
+    "u": "https://drive.google.com/file/d/1lwzRdRtmnG9OdaPqtEkDug6peIDvhtws/view",
+    "dl": "https://drive.google.com/uc?export=download&id=1lwzRdRtmnG9OdaPqtEkDug6peIDvhtws"
+  },
+  {
+    "t": "كتاب 32 لسنة 2023 بأوجه صرف مقابل امتحانات النقل",
+    "cat": "fin",
+    "catName": "المالية والمخازن والعهد",
+    "ic": "🧾",
+    "s": "553 كيلو",
+    "u": "https://drive.google.com/file/d/1pHcc9AvpZhF6cpi1kqfNcxq2wuWPaYgy/view",
+    "dl": "https://drive.google.com/uc?export=download&id=1pHcc9AvpZhF6cpi1kqfNcxq2wuWPaYgy"
+  },
+  {
+    "t": "نموذج 9 — مخازن وحكومة",
+    "cat": "fin",
+    "catName": "المالية والمخازن والعهد",
+    "ic": "🧾",
+    "s": "175 كيلو",
+    "u": "https://drive.google.com/file/d/1KIvSiSInZ1SU2gmJMmFrVlyvrnhOk8yZ/view",
+    "dl": "https://drive.google.com/uc?export=download&id=1KIvSiSInZ1SU2gmJMmFrVlyvrnhOk8yZ"
+  },
+  {
+    "t": "تفسير المادة 51 من قانون الخدمة المدنية 81 لسنة 2016 — مستحقات الإجازة",
+    "cat": "hr",
+    "catName": "شؤون العاملين والإداري",
+    "ic": "🧑‍💼",
+    "s": "253 كيلو",
+    "u": "https://drive.google.com/file/d/1PKFVza4AHbgtAPKqvh-ozsrMLthdQk6z/view",
+    "dl": "https://drive.google.com/uc?export=download&id=1PKFVza4AHbgtAPKqvh-ozsrMLthdQk6z"
+  },
+  {
+    "t": "قانون 4 لسنة 2021 بتعديل قانون صندوق الشهداء",
+    "cat": "hr",
+    "catName": "شؤون العاملين والإداري",
+    "ic": "🧑‍💼",
+    "s": "649 كيلو",
+    "u": "https://drive.google.com/file/d/1RMZgjAJiI8083s-VmEVVt_m3FVavFwfC/view",
+    "dl": "https://drive.google.com/uc?export=download&id=1RMZgjAJiI8083s-VmEVVt_m3FVavFwfC"
+  },
+  {
+    "t": "قانون الخدمة المدنية الجديد",
+    "cat": "hr",
+    "catName": "شؤون العاملين والإداري",
+    "ic": "🧑‍💼",
+    "s": "237 كيلو",
+    "u": "https://drive.google.com/file/d/1asrpXLfFcBi_aV-84Ha1zMCkDctoG-dC/view",
+    "dl": "https://drive.google.com/uc?export=download&id=1asrpXLfFcBi_aV-84Ha1zMCkDctoG-dC"
+  },
+  {
+    "t": "قانون 166 لسنة 2022 بعلاوة غلاء معيشة استثنائية",
+    "cat": "hr",
+    "catName": "شؤون العاملين والإداري",
+    "ic": "🧑‍💼",
+    "s": "301 كيلو",
+    "u": "https://drive.google.com/file/d/1iY2YQHkMBbjrTdUNpS2Xqi1tRqmI6d6B/view",
+    "dl": "https://drive.google.com/uc?export=download&id=1iY2YQHkMBbjrTdUNpS2Xqi1tRqmI6d6B"
+  },
+  {
+    "t": "قانون صندوق الشهداء 16 لسنة 2018",
+    "cat": "hr",
+    "catName": "شؤون العاملين والإداري",
+    "ic": "🧑‍💼",
+    "s": "169 كيلو",
+    "u": "https://drive.google.com/file/d/13y-0EV81hKeweI-IVhqzgTrKCmi2NmZh/view",
+    "dl": "https://drive.google.com/uc?export=download&id=13y-0EV81hKeweI-IVhqzgTrKCmi2NmZh"
+  },
+  {
+    "t": "قانون نقابة المهن التعليمية",
+    "cat": "hr",
+    "catName": "شؤون العاملين والإداري",
+    "ic": "🧑‍💼",
+    "s": "83 كيلو",
+    "u": "https://drive.google.com/file/d/1eG1y0yhaRGRiDUP55JG5sz9JiiIbKv94/view",
+    "dl": "https://drive.google.com/uc?export=download&id=1eG1y0yhaRGRiDUP55JG5sz9JiiIbKv94"
+  },
+  {
+    "t": "قرار وزاري 165 لسنة 2016 — جدول وظائف أعضاء هيئة التعليم",
+    "cat": "hr",
+    "catName": "شؤون العاملين والإداري",
+    "ic": "🧑‍💼",
+    "s": "123 كيلو",
+    "u": "https://drive.google.com/file/d/1U7Q2HyEvnCjXf2CbPjIBaWjhwMT-2LdD/view",
+    "dl": "https://drive.google.com/uc?export=download&id=1U7Q2HyEvnCjXf2CbPjIBaWjhwMT-2LdD"
+  },
+  {
+    "t": "قرار وزاري 202 لسنة 2013 بشأن توزيعات وندب العاملين",
+    "cat": "hr",
+    "catName": "شؤون العاملين والإداري",
+    "ic": "🧑‍💼",
+    "s": "275 كيلو",
+    "u": "https://drive.google.com/file/d/1lsyj2CTh8TNgf4Ot6gO6hE6tMCRbt6wz/view",
+    "dl": "https://drive.google.com/uc?export=download&id=1lsyj2CTh8TNgf4Ot6gO6hE6tMCRbt6wz"
+  },
+  {
+    "t": "قرار 202 لسنة 2014 بشأن ندب ونقل أعضاء هيئة التعليم",
+    "cat": "hr",
+    "catName": "شؤون العاملين والإداري",
+    "ic": "🧑‍💼",
+    "s": "267 كيلو",
+    "u": "https://drive.google.com/file/d/1NzWioeFXcU53wE39ovmPQ3KSjzZG3NWo/view",
+    "dl": "https://drive.google.com/uc?export=download&id=1NzWioeFXcU53wE39ovmPQ3KSjzZG3NWo"
+  },
+  {
+    "t": "كتاب 30 — حافز الصف الرابع 2022",
+    "cat": "hr",
+    "catName": "شؤون العاملين والإداري",
+    "ic": "🧑‍💼",
+    "s": "185 كيلو",
+    "u": "https://drive.google.com/file/d/1SkrCvHiYl24s9bYcFjEMuAKhIlXlCQEN/view",
+    "dl": "https://drive.google.com/uc?export=download&id=1SkrCvHiYl24s9bYcFjEMuAKhIlXlCQEN"
+  },
+  {
+    "t": "نظام إدارة المباني والممتلكات — إدارة العياط",
+    "cat": "hr",
+    "catName": "شؤون العاملين والإداري",
+    "ic": "🧑‍💼",
+    "s": "95 كيلو",
+    "u": "https://drive.google.com/file/d/1x7NaIs81PPa7jNpdnPeDZ6gnYwgIE0GY/view",
+    "dl": "https://drive.google.com/uc?export=download&id=1x7NaIs81PPa7jNpdnPeDZ6gnYwgIE0GY"
+  }
+];
+  var CATS = [{"id": "all", "name": "كل الملفات"}, {"id": "edu", "name": "التربية والتعليم والقرارات"}, {"id": "hr", "name": "شؤون العاملين والإداري"}, {"id": "fin", "name": "المالية والمخازن والعهد"}];
   var Q = "", CAT = "all";
   function esc(s){return String(s==null?"":s).replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c];});}
   var el = function(id){return document.getElementById(id);};
-
   function counts(){
-    var c = {all: FILES.length, edu:0, hr:0, fin:0};
+    var c = {all: FILES.length};
     FILES.forEach(function(x){ c[x.cat] = (c[x.cat]||0)+1; });
     return c;
   }
-
   function chips(){
     var c = counts();
     el("chips").innerHTML = CATS.map(function(k){
@@ -133,37 +966,33 @@ footer a{color:var(--purple-d)}
       return '<button class="chip'+(CAT===k.id?" on":"")+'" type="button" data-cat="'+k.id+'">'+esc(k.name)+' ('+n+')</button>';
     }).join("");
   }
-
   function render(){
     var q = Q.trim();
     var list = FILES.filter(function(x){
       if(CAT !== "all" && x.cat !== CAT) return false;
       if(!q) return true;
-      return (x.t+" "+x.catName+" "+x.d).indexOf(q) > -1;
+      return (x.t+" "+x.catName+" "+(x.s||"")).indexOf(q) > -1;
     });
     if(!list.length){
-      el("grid").innerHTML = '<div class="card empty">مفيش ملف مطابق. جرّب كلمة تانية زي: تكهين، موارد بشرية.</div>';
+      el("grid").innerHTML = '<div class="card empty">مفيش ملف مطابق. جرّب كلمة تانية زي: قرار، لائحة، ضريبة.</div>';
       return;
     }
     el("grid").innerHTML = list.map(function(x){
       return '<article class="card">'
         + '<h3><span aria-hidden="true">'+esc(x.ic||"📄")+'</span> '+esc(x.t)+'</h3>'
-        + '<div class="tag"><b>'+esc(x.catName)+'</b>'+(x.size?' · PDF · '+esc(x.size):' · PDF')+'</div>'
-        + '<p style="margin:0 0 12px;font-size:15px">'+esc(x.d)+'</p>'
+        + '<div class="tag"><b>'+esc(x.catName)+'</b>'+(x.s?' · PDF · '+esc(x.s):' · PDF')+'</div>'
         + '<div class="links">'
-        +   '<a class="dl" href="'+esc(x.f)+'" download>⬇️ حمّل الملف</a>'
-        +   '<a href="'+esc(x.f)+'" target="_blank" rel="noopener">👁️ افتح في المتصفح</a>'
+        +   '<a class="dl" href="'+esc(x.dl)+'" target="_blank" rel="noopener">⬇️ حمّل الملف</a>'
+        +   '<a href="'+esc(x.u)+'" target="_blank" rel="noopener">👁️ افتح على درايف</a>'
         + '</div>'
         + '</article>';
     }).join("");
   }
-
   el("chips").onclick = function(e){
     var b = e.target.closest(".chip"); if(!b) return;
     CAT = b.dataset.cat; chips(); render();
   };
   el("q").oninput = function(e){ Q = e.target.value; render(); };
-
   chips(); render();
 })();
 </script>
