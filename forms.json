@@ -1,8 +1,9 @@
 {
- "generatedAt": "2026-12-25T18:21:16.896Z",
+ "generatedAt": "2026-12-25T23:05:15.955Z",
  "note": "نماذج PDF جاهزة للطباعة. «رسمي» = موقع حكومي/تعليمي (gov.eg أو edu.eg)، «غير رسمي» = موقع آخر. الموقع بيفتح رابط المصدر ومش بيستضيف نسخة.",
  "total": 55,
  "dead": 0,
+ "keptFromPrevious": 0,
  "cats": [
   {
    "id": "leave",
@@ -101,7 +102,8 @@
    "trust": "official",
    "host": "giza.gov.eg",
    "source": "مديرية التربية والتعليم بالجيزة - نماذج الخدمات",
-   "sourceUrl": "http://giza.gov.eg/Models/Education.aspx"
+   "sourceUrl": "http://giza.gov.eg/Models/Education.aspx",
+   "firstSeen": "2026-12-25T18:21:16.896Z"
   },
   {
    "title": "طلب الترخيص بفتح مدرسة خاصة بمصروفات.pdf",
@@ -111,7 +113,8 @@
    "trust": "official",
    "host": "giza.gov.eg",
    "source": "مديرية التربية والتعليم بالجيزة - نماذج الخدمات",
-   "sourceUrl": "http://giza.gov.eg/Models/Education.aspx"
+   "sourceUrl": "http://giza.gov.eg/Models/Education.aspx",
+   "firstSeen": "2026-12-25T18:21:16.896Z"
   },
   {
    "title": "استمارة التقدم لاختبار الالتحاق بفصول ومدرسة المتفوقين بالمرحلة الثانوية العامة عام.pdf",
@@ -121,7 +124,8 @@
    "trust": "official",
    "host": "giza.gov.eg",
    "source": "مديرية التربية والتعليم بالجيزة - نماذج الخدمات",
-   "sourceUrl": "http://giza.gov.eg/Models/Education.aspx"
+   "sourceUrl": "http://giza.gov.eg/Models/Education.aspx",
+   "firstSeen": "2026-12-25T18:21:16.896Z"
   },
   {
    "title": "طلب التقدم لامتحانات المنازل.pdf",
@@ -131,7 +135,8 @@
    "trust": "official",
    "host": "giza.gov.eg",
    "source": "مديرية التربية والتعليم بالجيزة - نماذج الخدمات",
-   "sourceUrl": "http://giza.gov.eg/Models/Education.aspx"
+   "sourceUrl": "http://giza.gov.eg/Models/Education.aspx",
+   "firstSeen": "2026-12-25T18:21:16.896Z"
   },
   {
    "title": "طلب التقدم للإمتحانات المنازل",
@@ -141,7 +146,8 @@
    "trust": "official",
    "host": "benisuef.gov.eg",
    "source": "مديرية التربية والتعليم ببني سويف - نماذج الخدمات",
-   "sourceUrl": "http://www.benisuef.gov.eg/DocLib9/Forms/AllItems.aspx"
+   "sourceUrl": "http://www.benisuef.gov.eg/DocLib9/Forms/AllItems.aspx",
+   "firstSeen": "2026-12-25T18:21:16.896Z"
   },
   {
    "title": "طلب عقد لجنة خاصة لامتحان طالب مريض.pdf",
@@ -151,7 +157,8 @@
    "trust": "official",
    "host": "giza.gov.eg",
    "source": "مديرية التربية والتعليم بالجيزة - نماذج الخدمات",
-   "sourceUrl": "http://giza.gov.eg/Models/Education.aspx"
+   "sourceUrl": "http://giza.gov.eg/Models/Education.aspx",
+   "firstSeen": "2026-12-25T18:21:16.896Z"
   },
   {
    "title": "طلب لجنة خاصة.pdf",
@@ -161,7 +168,8 @@
    "trust": "official",
    "host": "monofeya.gov.eg",
    "source": "مديرية التربية والتعليم بالمنوفية - نماذج الخدمات",
-   "sourceUrl": "http://www.monofeya.gov.eg/HaykalTanzemy/moderity/education/khadamat/Lists/List/AllItems.aspx"
+   "sourceUrl": "http://www.monofeya.gov.eg/HaykalTanzemy/moderity/education/khadamat/Lists/List/AllItems.aspx",
+   "firstSeen": "2026-12-25T18:21:16.896Z"
   },
   {
    "title": "طلب إعادة قيد طالب بالمدرسة فصل بسبب الغياب.pdf",
@@ -171,7 +179,8 @@
    "trust": "official",
    "host": "giza.gov.eg",
    "source": "مديرية التربية والتعليم بالجيزة - نماذج الخدمات",
-   "sourceUrl": "http://giza.gov.eg/Models/Education.aspx"
+   "sourceUrl": "http://giza.gov.eg/Models/Education.aspx",
+   "firstSeen": "2026-12-25T18:21:16.896Z"
   },
   {
    "title": "طلب استخراج بيان قيد أو غياب",
@@ -181,7 +190,8 @@
    "trust": "official",
    "host": "benisuef.gov.eg",
    "source": "مديرية التربية والتعليم ببني سويف - نماذج الخدمات",
-   "sourceUrl": "http://www.benisuef.gov.eg/DocLib9/Forms/AllItems.aspx"
+   "sourceUrl": "http://www.benisuef.gov.eg/DocLib9/Forms/AllItems.aspx",
+   "firstSeen": "2026-12-25T18:21:16.896Z"
   },
   {
    "title": "طلب اعادة قيد طالب بالمدرسة فصل بسبب الغياب",
@@ -191,7 +201,8 @@
    "trust": "official",
    "host": "northsinai.gov.eg",
    "source": "مديرية التربية والتعليم بشمال سيناء",
-   "sourceUrl": "http://www.northsinai.gov.eg/moderyat/Lists/List2/AllItems.aspx"
+   "sourceUrl": "http://www.northsinai.gov.eg/moderyat/Lists/List2/AllItems.aspx",
+   "firstSeen": "2026-12-25T18:21:16.896Z"
   },
   {
    "title": "طلب الاعتذار عن أداء الامتحان.pdf",
@@ -201,7 +212,8 @@
    "trust": "official",
    "host": "giza.gov.eg",
    "source": "مديرية التربية والتعليم بالجيزة - نماذج الخدمات",
-   "sourceUrl": "http://giza.gov.eg/Models/Education.aspx"
+   "sourceUrl": "http://giza.gov.eg/Models/Education.aspx",
+   "firstSeen": "2026-12-25T18:21:16.896Z"
   },
   {
    "title": "طلب الاعتذار عن اداء الامتحان",
@@ -211,7 +223,8 @@
    "trust": "official",
    "host": "benisuef.gov.eg",
    "source": "مديرية التربية والتعليم ببني سويف - نماذج الخدمات",
-   "sourceUrl": "http://www.benisuef.gov.eg/DocLib9/Forms/AllItems.aspx"
+   "sourceUrl": "http://www.benisuef.gov.eg/DocLib9/Forms/AllItems.aspx",
+   "firstSeen": "2026-12-25T18:21:16.896Z"
   },
   {
    "title": "طلب الاعتذار عن اداء الامتحانات.pdf",
@@ -221,7 +234,8 @@
    "trust": "official",
    "host": "northsinai.gov.eg",
    "source": "مديرية التربية والتعليم بشمال سيناء",
-   "sourceUrl": "http://www.northsinai.gov.eg/moderyat/Lists/List2/AllItems.aspx"
+   "sourceUrl": "http://www.northsinai.gov.eg/moderyat/Lists/List2/AllItems.aspx",
+   "firstSeen": "2026-12-25T18:21:16.896Z"
   },
   {
    "title": "طلب الحصول على بيان قيد - غياب.pdf",
@@ -231,7 +245,8 @@
    "trust": "official",
    "host": "giza.gov.eg",
    "source": "مديرية التربية والتعليم بالجيزة - نماذج الخدمات",
-   "sourceUrl": "http://giza.gov.eg/Models/Education.aspx"
+   "sourceUrl": "http://giza.gov.eg/Models/Education.aspx",
+   "firstSeen": "2026-12-25T18:21:16.896Z"
   },
   {
    "title": "طلب صرف تأمين الحوادث لطلبة وطالبات المدارس",
@@ -241,7 +256,8 @@
    "trust": "official",
    "host": "benisuef.gov.eg",
    "source": "مديرية التربية والتعليم ببني سويف - نماذج الخدمات",
-   "sourceUrl": "http://www.benisuef.gov.eg/DocLib9/Forms/AllItems.aspx"
+   "sourceUrl": "http://www.benisuef.gov.eg/DocLib9/Forms/AllItems.aspx",
+   "firstSeen": "2026-12-25T18:21:16.896Z"
   },
   {
    "title": "طلب صرف تأمين الحوادث لطلبة وطالبات المدارس.pdf",
@@ -251,7 +267,8 @@
    "trust": "official",
    "host": "giza.gov.eg",
    "source": "مديرية التربية والتعليم بالجيزة - نماذج الخدمات",
-   "sourceUrl": "http://giza.gov.eg/Models/Education.aspx"
+   "sourceUrl": "http://giza.gov.eg/Models/Education.aspx",
+   "firstSeen": "2026-12-25T18:21:16.896Z"
   },
   {
    "title": "ارشادات فى شان الاستفادة من نظام التامين الاختيارى على الطلبة ضد الحوادث.pdf",
@@ -261,7 +278,8 @@
    "trust": "official",
    "host": "northsinai.gov.eg",
    "source": "مديرية التربية والتعليم بشمال سيناء",
-   "sourceUrl": "http://www.northsinai.gov.eg/moderyat/Lists/List2/AllItems.aspx"
+   "sourceUrl": "http://www.northsinai.gov.eg/moderyat/Lists/List2/AllItems.aspx",
+   "firstSeen": "2026-12-25T18:21:16.896Z"
   },
   {
    "title": "تصحيح اسم طالب بحكم محكمة.pdf",
@@ -271,7 +289,8 @@
    "trust": "official",
    "host": "monofeya.gov.eg",
    "source": "مديرية التربية والتعليم بالمنوفية - نماذج الخدمات",
-   "sourceUrl": "http://www.monofeya.gov.eg/HaykalTanzemy/moderity/education/khadamat/Lists/List/AllItems.aspx"
+   "sourceUrl": "http://www.monofeya.gov.eg/HaykalTanzemy/moderity/education/khadamat/Lists/List/AllItems.aspx",
+   "firstSeen": "2026-12-25T18:21:16.896Z"
   },
   {
    "title": "طلب استخراج بيان نجاح أو رسوب",
@@ -281,7 +300,8 @@
    "trust": "official",
    "host": "benisuef.gov.eg",
    "source": "مديرية التربية والتعليم ببني سويف - نماذج الخدمات",
-   "sourceUrl": "http://www.benisuef.gov.eg/DocLib9/Forms/AllItems.aspx"
+   "sourceUrl": "http://www.benisuef.gov.eg/DocLib9/Forms/AllItems.aspx",
+   "firstSeen": "2026-12-25T18:21:16.896Z"
   },
   {
    "title": "طلب استخراج شهادة محو الأمية.pdf",
@@ -291,7 +311,8 @@
    "trust": "official",
    "host": "giza.gov.eg",
    "source": "مديرية التربية والتعليم بالجيزة - نماذج الخدمات",
-   "sourceUrl": "http://giza.gov.eg/Models/Education.aspx"
+   "sourceUrl": "http://giza.gov.eg/Models/Education.aspx",
+   "firstSeen": "2026-12-25T18:21:16.896Z"
   },
   {
    "title": "طلب اعادة قيد طالب.pdf",
@@ -301,7 +322,8 @@
    "trust": "official",
    "host": "monofeya.gov.eg",
    "source": "مديرية التربية والتعليم بالمنوفية - نماذج الخدمات",
-   "sourceUrl": "http://www.monofeya.gov.eg/HaykalTanzemy/moderity/education/khadamat/Lists/List/AllItems.aspx"
+   "sourceUrl": "http://www.monofeya.gov.eg/HaykalTanzemy/moderity/education/khadamat/Lists/List/AllItems.aspx",
+   "firstSeen": "2026-12-25T18:21:16.896Z"
   },
   {
    "title": "طلب الالتحاق بالتعليم الثانوى العام للطلبة المرضى المقبولين بالتعليم الفنى",
@@ -311,7 +333,8 @@
    "trust": "official",
    "host": "benisuef.gov.eg",
    "source": "مديرية التربية والتعليم ببني سويف - نماذج الخدمات",
-   "sourceUrl": "http://www.benisuef.gov.eg/DocLib9/Forms/AllItems.aspx"
+   "sourceUrl": "http://www.benisuef.gov.eg/DocLib9/Forms/AllItems.aspx",
+   "firstSeen": "2026-12-25T18:21:16.896Z"
   },
   {
    "title": "طلب الالتحاق بالتعليم الثانوي العام للطلبة المرضى المقبولين بالتعليم الفني.pdf",
@@ -321,7 +344,8 @@
    "trust": "official",
    "host": "giza.gov.eg",
    "source": "مديرية التربية والتعليم بالجيزة - نماذج الخدمات",
-   "sourceUrl": "http://giza.gov.eg/Models/Education.aspx"
+   "sourceUrl": "http://giza.gov.eg/Models/Education.aspx",
+   "firstSeen": "2026-12-25T18:21:16.896Z"
   },
   {
    "title": "طلب الالتحاق بمدرسة تربية خاصة",
@@ -331,7 +355,8 @@
    "trust": "official",
    "host": "benisuef.gov.eg",
    "source": "مديرية التربية والتعليم ببني سويف - نماذج الخدمات",
-   "sourceUrl": "http://www.benisuef.gov.eg/DocLib9/Forms/AllItems.aspx"
+   "sourceUrl": "http://www.benisuef.gov.eg/DocLib9/Forms/AllItems.aspx",
+   "firstSeen": "2026-12-25T18:21:16.896Z"
   },
   {
    "title": "طلب الالتحاق بمرحلة (رياض الأطفال التعليم الأساسى )",
@@ -341,7 +366,8 @@
    "trust": "official",
    "host": "benisuef.gov.eg",
    "source": "مديرية التربية والتعليم ببني سويف - نماذج الخدمات",
-   "sourceUrl": "http://www.benisuef.gov.eg/DocLib9/Forms/AllItems.aspx"
+   "sourceUrl": "http://www.benisuef.gov.eg/DocLib9/Forms/AllItems.aspx",
+   "firstSeen": "2026-12-25T18:21:16.896Z"
   },
   {
    "title": "طلب الالتحاق بمرحلة التعليم الثانوى ( العام  الفنى(",
@@ -351,7 +377,8 @@
    "trust": "official",
    "host": "benisuef.gov.eg",
    "source": "مديرية التربية والتعليم ببني سويف - نماذج الخدمات",
-   "sourceUrl": "http://www.benisuef.gov.eg/DocLib9/Forms/AllItems.aspx"
+   "sourceUrl": "http://www.benisuef.gov.eg/DocLib9/Forms/AllItems.aspx",
+   "firstSeen": "2026-12-25T18:21:16.896Z"
   },
   {
    "title": "طلب الالتحاق بمرحلة التعليم الثانوي - فني.pdf",
@@ -361,7 +388,8 @@
    "trust": "official",
    "host": "giza.gov.eg",
    "source": "مديرية التربية والتعليم بالجيزة - نماذج الخدمات",
-   "sourceUrl": "http://giza.gov.eg/Models/Education.aspx"
+   "sourceUrl": "http://giza.gov.eg/Models/Education.aspx",
+   "firstSeen": "2026-12-25T18:21:16.896Z"
   },
   {
    "title": "طلب التحاق بمدرسة تربية خاصة.pdf",
@@ -371,7 +399,8 @@
    "trust": "official",
    "host": "giza.gov.eg",
    "source": "مديرية التربية والتعليم بالجيزة - نماذج الخدمات",
-   "sourceUrl": "http://giza.gov.eg/Models/Education.aspx"
+   "sourceUrl": "http://giza.gov.eg/Models/Education.aspx",
+   "firstSeen": "2026-12-25T18:21:16.896Z"
   },
   {
    "title": "طلب التحاق بمرحلة التعليم الثانوى العام - الفنى.pdf",
@@ -381,7 +410,8 @@
    "trust": "official",
    "host": "northsinai.gov.eg",
    "source": "مديرية التربية والتعليم بشمال سيناء",
-   "sourceUrl": "http://www.northsinai.gov.eg/moderyat/Lists/List2/AllItems.aspx"
+   "sourceUrl": "http://www.northsinai.gov.eg/moderyat/Lists/List2/AllItems.aspx",
+   "firstSeen": "2026-12-25T18:21:16.896Z"
   },
   {
    "title": "طلب التحاق بمرحلة رياض الأطفال - التعليم الأساسي.pdf",
@@ -391,7 +421,8 @@
    "trust": "official",
    "host": "giza.gov.eg",
    "source": "مديرية التربية والتعليم بالجيزة - نماذج الخدمات",
-   "sourceUrl": "http://giza.gov.eg/Models/Education.aspx"
+   "sourceUrl": "http://giza.gov.eg/Models/Education.aspx",
+   "firstSeen": "2026-12-25T18:21:16.896Z"
   },
   {
    "title": "طلب التحاق طالب مصرى عائد من الخارج بأحد المدارس الرسمية",
@@ -401,7 +432,8 @@
    "trust": "official",
    "host": "benisuef.gov.eg",
    "source": "مديرية التربية والتعليم ببني سويف - نماذج الخدمات",
-   "sourceUrl": "http://www.benisuef.gov.eg/DocLib9/Forms/AllItems.aspx"
+   "sourceUrl": "http://www.benisuef.gov.eg/DocLib9/Forms/AllItems.aspx",
+   "firstSeen": "2026-12-25T18:21:16.896Z"
   },
   {
    "title": "طلب التحاق طالب مصري عائد من الخارج لإحدى المدارس الرسمية.pdf",
@@ -411,7 +443,8 @@
    "trust": "official",
    "host": "giza.gov.eg",
    "source": "مديرية التربية والتعليم بالجيزة - نماذج الخدمات",
-   "sourceUrl": "http://giza.gov.eg/Models/Education.aspx"
+   "sourceUrl": "http://giza.gov.eg/Models/Education.aspx",
+   "firstSeen": "2026-12-25T18:21:16.896Z"
   },
   {
    "title": "طلب التقدم لإختبار الإلتحاق بفصول ومدرسة المتفوقين بالثانوية العامة",
@@ -421,7 +454,8 @@
    "trust": "official",
    "host": "benisuef.gov.eg",
    "source": "مديرية التربية والتعليم ببني سويف - نماذج الخدمات",
-   "sourceUrl": "http://www.benisuef.gov.eg/DocLib9/Forms/AllItems.aspx"
+   "sourceUrl": "http://www.benisuef.gov.eg/DocLib9/Forms/AllItems.aspx",
+   "firstSeen": "2026-12-25T18:21:16.896Z"
   },
   {
    "title": "طلب الحاق طالب وافد من الخارج بالمدارس الرسمية.pdf",
@@ -431,7 +465,8 @@
    "trust": "official",
    "host": "monofeya.gov.eg",
    "source": "مديرية التربية والتعليم بالمنوفية - نماذج الخدمات",
-   "sourceUrl": "http://www.monofeya.gov.eg/HaykalTanzemy/moderity/education/khadamat/Lists/List/AllItems.aspx"
+   "sourceUrl": "http://www.monofeya.gov.eg/HaykalTanzemy/moderity/education/khadamat/Lists/List/AllItems.aspx",
+   "firstSeen": "2026-12-25T18:21:16.896Z"
   },
   {
    "title": "طلب الحاق طالب وافد.pdf",
@@ -441,7 +476,8 @@
    "trust": "official",
    "host": "monofeya.gov.eg",
    "source": "مديرية التربية والتعليم بالمنوفية - نماذج الخدمات",
-   "sourceUrl": "http://www.monofeya.gov.eg/HaykalTanzemy/moderity/education/khadamat/Lists/List/AllItems.aspx"
+   "sourceUrl": "http://www.monofeya.gov.eg/HaykalTanzemy/moderity/education/khadamat/Lists/List/AllItems.aspx",
+   "firstSeen": "2026-12-25T18:21:16.896Z"
   },
   {
    "title": "طلب الحصول على إعانة اجتماعية للطلبة من فائض التأمين ضد الحوادث.pdf",
@@ -451,7 +487,8 @@
    "trust": "official",
    "host": "giza.gov.eg",
    "source": "مديرية التربية والتعليم بالجيزة - نماذج الخدمات",
-   "sourceUrl": "http://giza.gov.eg/Models/Education.aspx"
+   "sourceUrl": "http://giza.gov.eg/Models/Education.aspx",
+   "firstSeen": "2026-12-25T18:21:16.896Z"
   },
   {
    "title": "طلب الحصول على بيان نجاح - رسوب.pdf",
@@ -461,7 +498,8 @@
    "trust": "official",
    "host": "giza.gov.eg",
    "source": "مديرية التربية والتعليم بالجيزة - نماذج الخدمات",
-   "sourceUrl": "http://giza.gov.eg/Models/Education.aspx"
+   "sourceUrl": "http://giza.gov.eg/Models/Education.aspx",
+   "firstSeen": "2026-12-25T18:21:16.896Z"
   },
   {
    "title": "طلب الحصول على بيان نجاح.pdf",
@@ -471,7 +509,8 @@
    "trust": "official",
    "host": "monofeya.gov.eg",
    "source": "مديرية التربية والتعليم بالمنوفية - نماذج الخدمات",
-   "sourceUrl": "http://www.monofeya.gov.eg/HaykalTanzemy/moderity/education/khadamat/Lists/List/AllItems.aspx"
+   "sourceUrl": "http://www.monofeya.gov.eg/HaykalTanzemy/moderity/education/khadamat/Lists/List/AllItems.aspx",
+   "firstSeen": "2026-12-25T18:21:16.896Z"
   },
   {
    "title": "طلب المساهمة في نفقات العلاج وتركيب الأجهزة التعويضية.pdf",
@@ -481,7 +520,8 @@
    "trust": "official",
    "host": "giza.gov.eg",
    "source": "مديرية التربية والتعليم بالجيزة - نماذج الخدمات",
-   "sourceUrl": "http://giza.gov.eg/Models/Education.aspx"
+   "sourceUrl": "http://giza.gov.eg/Models/Education.aspx",
+   "firstSeen": "2026-12-25T18:21:16.896Z"
   },
   {
    "title": "طلب تحويل طالب بين المدارس الرسمية.pdf",
@@ -491,7 +531,8 @@
    "trust": "official",
    "host": "giza.gov.eg",
    "source": "مديرية التربية والتعليم بالجيزة - نماذج الخدمات",
-   "sourceUrl": "http://giza.gov.eg/Models/Education.aspx"
+   "sourceUrl": "http://giza.gov.eg/Models/Education.aspx",
+   "firstSeen": "2026-12-25T18:21:16.896Z"
   },
   {
    "title": "طلب تحويل طالب من الاعدادى إلى المهني برغبة ولى الأمر.pdf",
@@ -501,7 +542,8 @@
    "trust": "official",
    "host": "monofeya.gov.eg",
    "source": "مديرية التربية والتعليم بالمنوفية - نماذج الخدمات",
-   "sourceUrl": "http://www.monofeya.gov.eg/HaykalTanzemy/moderity/education/khadamat/Lists/List/AllItems.aspx"
+   "sourceUrl": "http://www.monofeya.gov.eg/HaykalTanzemy/moderity/education/khadamat/Lists/List/AllItems.aspx",
+   "firstSeen": "2026-12-25T18:21:16.896Z"
   },
   {
    "title": "طلب تحويل طالب من التعليم الأزهرى الى التعليم العام",
@@ -511,7 +553,8 @@
    "trust": "official",
    "host": "benisuef.gov.eg",
    "source": "مديرية التربية والتعليم ببني سويف - نماذج الخدمات",
-   "sourceUrl": "http://www.benisuef.gov.eg/DocLib9/Forms/AllItems.aspx"
+   "sourceUrl": "http://www.benisuef.gov.eg/DocLib9/Forms/AllItems.aspx",
+   "firstSeen": "2026-12-25T18:21:16.896Z"
   },
   {
    "title": "طلب تحويل طالب من التعليم الأزهرى للتعليم العام.pdf",
@@ -521,7 +564,8 @@
    "trust": "official",
    "host": "monofeya.gov.eg",
    "source": "مديرية التربية والتعليم بالمنوفية - نماذج الخدمات",
-   "sourceUrl": "http://www.monofeya.gov.eg/HaykalTanzemy/moderity/education/khadamat/Lists/List/AllItems.aspx"
+   "sourceUrl": "http://www.monofeya.gov.eg/HaykalTanzemy/moderity/education/khadamat/Lists/List/AllItems.aspx",
+   "firstSeen": "2026-12-25T18:21:16.896Z"
   },
   {
    "title": "طلب تحويل طالب من التعليم الأزهري إلى التعليم العام.pdf",
@@ -531,7 +575,8 @@
    "trust": "official",
    "host": "giza.gov.eg",
    "source": "مديرية التربية والتعليم بالجيزة - نماذج الخدمات",
-   "sourceUrl": "http://giza.gov.eg/Models/Education.aspx"
+   "sourceUrl": "http://giza.gov.eg/Models/Education.aspx",
+   "firstSeen": "2026-12-25T18:21:16.896Z"
   },
   {
    "title": "طلب تحويل طالب من المدارس الخاصة إلى المدارس الرسمية.pdf",
@@ -541,7 +586,8 @@
    "trust": "official",
    "host": "giza.gov.eg",
    "source": "مديرية التربية والتعليم بالجيزة - نماذج الخدمات",
-   "sourceUrl": "http://giza.gov.eg/Models/Education.aspx"
+   "sourceUrl": "http://giza.gov.eg/Models/Education.aspx",
+   "firstSeen": "2026-12-25T18:21:16.896Z"
   },
   {
    "title": "طلب تحويل طالب من المدارس الخاصة الى المدارس الرسمية",
@@ -551,7 +597,8 @@
    "trust": "official",
    "host": "benisuef.gov.eg",
    "source": "مديرية التربية والتعليم ببني سويف - نماذج الخدمات",
-   "sourceUrl": "http://www.benisuef.gov.eg/DocLib9/Forms/AllItems.aspx"
+   "sourceUrl": "http://www.benisuef.gov.eg/DocLib9/Forms/AllItems.aspx",
+   "firstSeen": "2026-12-25T18:21:16.896Z"
   },
   {
    "title": "طلب تحويل من التعليم الأزهرى إلى التعليم العام.pdf",
@@ -561,7 +608,8 @@
    "trust": "official",
    "host": "monofeya.gov.eg",
    "source": "مديرية التربية والتعليم بالمنوفية - نماذج الخدمات",
-   "sourceUrl": "http://www.monofeya.gov.eg/HaykalTanzemy/moderity/education/khadamat/Lists/List/AllItems.aspx"
+   "sourceUrl": "http://www.monofeya.gov.eg/HaykalTanzemy/moderity/education/khadamat/Lists/List/AllItems.aspx",
+   "firstSeen": "2026-12-25T18:21:16.896Z"
   },
   {
    "title": "طلب تحويل من التعليم الاعدادى العام إلى التعليم المهني.pdf",
@@ -571,7 +619,8 @@
    "trust": "official",
    "host": "monofeya.gov.eg",
    "source": "مديرية التربية والتعليم بالمنوفية - نماذج الخدمات",
-   "sourceUrl": "http://www.monofeya.gov.eg/HaykalTanzemy/moderity/education/khadamat/Lists/List/AllItems.aspx"
+   "sourceUrl": "http://www.monofeya.gov.eg/HaykalTanzemy/moderity/education/khadamat/Lists/List/AllItems.aspx",
+   "firstSeen": "2026-12-25T18:21:16.896Z"
   },
   {
    "title": "طلب تغيير مسار طالب من الثانوى العام إلى الثانوي الفني",
@@ -581,7 +630,8 @@
    "trust": "official",
    "host": "monofeya.gov.eg",
    "source": "مديرية التربية والتعليم بالمنوفية - نماذج الخدمات",
-   "sourceUrl": "http://www.monofeya.gov.eg/HaykalTanzemy/moderity/education/khadamat/Lists/List/AllItems.aspx"
+   "sourceUrl": "http://www.monofeya.gov.eg/HaykalTanzemy/moderity/education/khadamat/Lists/List/AllItems.aspx",
+   "firstSeen": "2026-12-25T18:21:16.896Z"
   },
   {
    "title": "طلب وقف قيد طالب فى السنة الدراسية المقيد فيها",
@@ -591,7 +641,8 @@
    "trust": "official",
    "host": "benisuef.gov.eg",
    "source": "مديرية التربية والتعليم ببني سويف - نماذج الخدمات",
-   "sourceUrl": "http://www.benisuef.gov.eg/DocLib9/Forms/AllItems.aspx"
+   "sourceUrl": "http://www.benisuef.gov.eg/DocLib9/Forms/AllItems.aspx",
+   "firstSeen": "2026-12-25T18:21:16.896Z"
   },
   {
    "title": "إقرار اجتماعي",
@@ -601,7 +652,8 @@
    "trust": "unofficial",
    "host": "assiut4tdc.freevar.com",
    "source": "نماذج ورقية - أسيوط",
-   "sourceUrl": "https://assiut4tdc.freevar.com/Pages/Paper_forms.htm"
+   "sourceUrl": "https://assiut4tdc.freevar.com/Pages/Paper_forms.htm",
+   "firstSeen": "2026-12-25T18:21:16.896Z"
   },
   {
    "title": "استمارة متابعة",
@@ -611,7 +663,8 @@
    "trust": "unofficial",
    "host": "assiut4tdc.freevar.com",
    "source": "نماذج ورقية - أسيوط",
-   "sourceUrl": "https://assiut4tdc.freevar.com/Pages/Paper_forms.htm"
+   "sourceUrl": "https://assiut4tdc.freevar.com/Pages/Paper_forms.htm",
+   "firstSeen": "2026-12-25T18:21:16.896Z"
   },
   {
    "title": "نموذج طلب إجازة",
@@ -621,7 +674,8 @@
    "trust": "unofficial",
    "host": "assiut4tdc.freevar.com",
    "source": "نماذج ورقية - أسيوط",
-   "sourceUrl": "https://assiut4tdc.freevar.com/Pages/Paper_forms.htm"
+   "sourceUrl": "https://assiut4tdc.freevar.com/Pages/Paper_forms.htm",
+   "firstSeen": "2026-12-25T18:21:16.896Z"
   },
   {
    "title": "نموذج بدل نقدي",
@@ -631,7 +685,8 @@
    "trust": "unofficial",
    "host": "assiut4tdc.freevar.com",
    "source": "نماذج ورقية - أسيوط",
-   "sourceUrl": "https://assiut4tdc.freevar.com/Pages/Paper_forms.htm"
+   "sourceUrl": "https://assiut4tdc.freevar.com/Pages/Paper_forms.htm",
+   "firstSeen": "2026-12-25T18:21:16.896Z"
   },
   {
    "title": "نموذج التحويل من الأزهر",
@@ -641,7 +696,8 @@
    "trust": "unofficial",
    "host": "assiut4tdc.freevar.com",
    "source": "نماذج ورقية - أسيوط",
-   "sourceUrl": "https://assiut4tdc.freevar.com/Pages/Paper_forms.htm"
+   "sourceUrl": "https://assiut4tdc.freevar.com/Pages/Paper_forms.htm",
+   "firstSeen": "2026-12-25T18:21:16.896Z"
   }
  ]
 }
