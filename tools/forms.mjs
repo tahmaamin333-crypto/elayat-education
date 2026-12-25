@@ -2,7 +2,7 @@
 // بتلف على صفحات مصادر معروفة (رسمية وأقل رسمية)، بتجيب روابط PDF، بتتأكد إن الرابط شغال،
 // بتنضّف التكرار، بتصنّف بالأقسام، وبتكتب forms.json اللي الموقع بيقراه.
 // قواعد: مبنخترعش نموذج، ومبنستضيفش نسخة — بنحط لينك المصدر زي ما هو، وبنوضّح مستوى الثقة.
-import { writeFile } from 'node:fs/promises';
+import { writeFile, readFile } from 'node:fs/promises';
 
 const UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36';
 const MAX_ITEMS = 300;
@@ -159,26 +159,48 @@ for (let i = 0; i < items.length; i += batch) {
 }
 const dead = items.length - verified.length;
 
+// دمج مع النسخة السابقة: النماذج اللي اتأكدت قبل كده مينفعش تختفي بسبب فحص فشل مؤقتًا.
+// بنعيد فحصها كل يوم؛ بنشيلها بس لو المصدر رجّع 404/410/403، وأي فشل شبكة أو 5xx بنحتفظ بيه.
+const keyOf = (u) => String(u || '').split('#')[0].replace(/\/$/, '');
+let prev = { items: [] };
+try { prev = JSON.parse(await readFile('forms.json', 'utf8')); } catch {}
+const prevFirst = new Map();
+for (const it of (prev.items || [])) if (it && it.url) prevFirst.set(keyOf(it.url), it.firstSeen || prev.generatedAt || null);
+const have = new Set(verified.map(i => keyOf(i.url)));
+const nowIso = new Date().toISOString();
+const stale = (prev.items || []).filter(i => i && i.url && !have.has(keyOf(i.url)));
+const kept = [];
+for (let i = 0; i < stale.length; i += batch) {
+  const slice = stale.slice(i, i + batch);
+  const res = await Promise.all(slice.map(it => checkPdf(it.url)));
+  slice.forEach((it, j) => {
+    const gone = res[j].code === 404 || res[j].code === 410 || res[j].code === 403;
+    if (res[j].ok || !gone) kept.push({ ...it, keptFromPrevious: true });
+  });
+}
+const all = verified.concat(kept).map(it => ({ ...it, firstSeen: it.firstSeen || prevFirst.get(keyOf(it.url)) || nowIso }));
+
 const order = { official: 0, unofficial: 1 };
-verified.sort((a, b) => (order[a.trust] - order[b.trust]) || a.cat.localeCompare(b.cat) || a.title.localeCompare(b.title));
+all.sort((a, b) => (order[a.trust] - order[b.trust]) || a.cat.localeCompare(b.cat) || a.title.localeCompare(b.title));
 
 const byCat = {};
-for (const it of verified) byCat[it.cat] = (byCat[it.cat] || 0) + 1;
+for (const it of all) byCat[it.cat] = (byCat[it.cat] || 0) + 1;
 
 const out = {
   generatedAt: new Date().toISOString(),
   note: 'نماذج PDF جاهزة للطباعة. «رسمي» = موقع حكومي/تعليمي (gov.eg أو edu.eg)، «غير رسمي» = موقع آخر. الموقع بيفتح رابط المصدر ومش بيستضيف نسخة.',
-  total: Math.min(verified.length, MAX_ITEMS),
+  total: Math.min(all.length, MAX_ITEMS),
   dead,
+  keptFromPrevious: kept.length,
   cats: CATS.map(c => ({ id: c.id, name: c.name, count: byCat[c.id] || 0 }))
     .concat([{ id: 'other', name: 'نماذج أخرى', count: byCat.other || 0 }])
     .filter(c => c.count > 0),
   sources: sources.map(s => ({ url: s.url, note: s.note, status: s.status, found: s.found })),
-  items: verified.slice(0, MAX_ITEMS)
+  items: all.slice(0, MAX_ITEMS)
 };
 
 await writeFile('forms.json', JSON.stringify(out, null, 1), 'utf8');
-console.log(`forms.json → ${out.items.length} نموذج (رسمي ${verified.filter(i => i.trust === 'official').length})، روابط ميتة ${dead}`);
+console.log(`forms.json → ${out.items.length} نموذج (رسمي ${all.filter(i => i.trust === 'official').length})، روابط ميتة ${dead}، محفوظ من قبل ${kept.length}`);
 
 // مزامنة مع شيت جوجل لو الإعداد موجود
 const SYNC = process.env.FORMS_SYNC_URL;
