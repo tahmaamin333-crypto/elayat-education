@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T13:41:29.300Z",
+  "generatedAt": "2026-12-25T19:49:02.778Z",
   "version": 1,
   "title": "التوجيه المالي والإداري",
   "subtitle": "قسم داخل بوابة إدارة العياط التعليمية",
@@ -339,12 +339,6 @@
       "notes": "نسخة العقد هي اللي بتحمي المدرسة في الخلاف، فمتستلمش من غيرها.",
       "updates": [
         {
-          "t": "\"تجارة عين شمس\" تعقد مؤتمرها الدولي الثاني لربط التعليم الجامعي بسوق العمل",
-          "url": "https://www.masrawy.com/news/education-universityeducation/details/2026/12/23/3098017/-%D8%AA%D8%AC%D8%A7%D8%B1%D8%A9-%D8%B9%D9%8A%D9%86-%D8%B4%D9%85%D8%B3-%D8%AA%D8%B9%D9%82%D8%AF-%D9%85%D8%A4%D8%AA%D9%85%D8%B1%D9%87%D8%A7-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A-%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A-%D9%84%D8%B1%D8%A8%D8%B7-%D8%A7%D9%84%D8%AA%D8%B9%D9%84%D9%8A%D9%85-%D8%A7%D9%84%D8%AC%D8%A7%D9%85%D8%B9%D9%8A-%D8%A8%D8%B3%D9%88%D9%82-%D8%A7%D9%84%D8%B9%D9%85%D9%84#education-latestNews",
-          "date": "2026-12-23T00:00:00.000Z",
-          "src": "مصراوي - التعليم"
-        },
-        {
           "t": "تحديث تجارة عين شمس تعقد مؤتمرها الدولي الثاني حول الشراكة مع قطاع الأعمال",
           "url": "https://edu-news.org/ar/news/2026-12-22/%D8%AA%D8%AC%D8%A7%D8%B1%D8%A9-%D8%B9%D9%8A%D9%86-%D8%B4%D9%85%D8%B3-%D8%AA%D8%B9%D9%82%D8%AF-%D9%85%D8%A4%D8%AA%D9%85%D8%B1%D9%87%D8%A7-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A-%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A-%D8%AD%D9%88%D9%84-%D8%A7%D9%84%D8%B4%D8%B1%D8%A7%D9%83%D8%A9-%D9%85%D8%B9-%D9%82%D8%B7%D8%A7%D8%B9/",
           "date": null,
@@ -521,35 +515,35 @@
       "status": "blocked",
       "code": 403,
       "note": "بيرفض القراءة الآلية (بيتفتح من المتصفح)",
-      "checkedAt": "2026-12-25T13:41:23.216Z"
+      "checkedAt": "2026-12-25T19:49:00.974Z"
     },
     {
       "url": "https://moe.gov.eg/ar/important-links/",
       "status": "blocked",
       "code": 403,
       "note": "بيرفض القراءة الآلية (بيتفتح من المتصفح)",
-      "checkedAt": "2026-12-25T13:41:25.675Z"
+      "checkedAt": "2026-12-25T19:49:01.393Z"
     },
     {
       "url": "https://www.gizaedu.net/",
       "status": "ok",
       "code": 200,
       "note": "مقروء",
-      "checkedAt": "2026-12-25T13:41:26.355Z"
+      "checkedAt": "2026-12-25T19:49:02.079Z"
     },
     {
       "url": "https://emis.gov.eg/",
       "status": "ok",
       "code": 200,
       "note": "مقروء",
-      "checkedAt": "2026-12-25T13:41:29.086Z"
+      "checkedAt": "2026-12-25T19:49:02.508Z"
     },
     {
       "url": "https://docs.google.com/forms/d/e/1FAIpQLSdtDb9L6FHlTaaOyPecjlzyE3qB8osutUb_hcB_rrHD5pdgJw/viewform",
       "status": "ok",
       "code": 200,
       "note": "مقروء",
-      "checkedAt": "2026-12-25T13:41:29.300Z"
+      "checkedAt": "2026-12-25T19:49:02.778Z"
     }
   ]
 }
