@@ -5,7 +5,7 @@
 import { writeFile, readFile } from 'node:fs/promises';
 
 const UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36';
-const MAX_ITEMS = 300;
+const MAX_ITEMS = 900;
 const MAX_PER_SOURCE = 60;
 
 // مصادر رسمية: gov.eg / edu.eg
@@ -32,7 +32,9 @@ const CATS = [
   { id: 'stores', name: 'مخازن وعهدة ومشتريات', kw: ['مخزن', 'مخازن', 'عهده', 'مشتريات', 'صرف', 'ارصده', 'جرد', 'بدل نقدي'] },
   { id: 'students', name: 'طلاب وقيد وتحويلات', kw: ['طالب', 'طلاب', 'قيد', 'شهاده', 'بيان', 'تحويل', 'التحاق', 'منازل', 'تربيه خاصه', 'رياض الاطفال', 'محو الاميه', 'تامين', 'اعانه', 'علاج'] },
   { id: 'admin', name: 'إدارية ومراسلات', kw: ['طلب', 'مراسل', 'خطاب', 'مذكره', 'قرار', 'تعميم', 'اقرار', 'محضر', 'صيانه', 'تطوير', 'مدرسه'] },
-  { id: 'finance', name: 'مالية وحوافز', kw: ['حافز', 'مكافاه', 'راتب', 'مرتب', 'مالي', 'ميزانيه'] }
+  { id: 'finance', name: 'مالية وحوافز', kw: ['حافز', 'مكافاه', 'راتب', 'مرتب', 'مالي', 'ميزانيه'] },
+ { id: 'decisions', name: 'قرارات وقوانين', kw: [] },
+ { id: 'guides', name: 'أدلة وكتب رسمية', kw: [] }
 ];
 
 // أسماء ملفات لاتينية شائعة على صفحات النماذج
@@ -180,6 +182,36 @@ for (let i = 0; i < stale.length; i += batch) {
 }
 const all = verified.concat(kept).map(it => ({ ...it, firstSeen: it.firstSeen || prevFirst.get(keyOf(it.url)) || nowIso }));
 
+// ---- مستندات ونماذج من درايف أمين (forms-drive.json) ----
+// الملف ده مستقل، وبيتقرأ كل تشغيل وبيتضاف قبل الكتابة، عشان ما يتمسحش لما الأداة تعيد بناء القائمة من المصادر.
+try {
+ const dr = JSON.parse(await readFile('forms-drive.json', 'utf8'));
+ const haveAll = new Set(all.map(i => keyOf(i.url)));
+ let added = 0;
+ for (const it of (dr.items || [])) {
+ if (!it || !it.id || !it.title) continue;
+ const url = `https://drive.google.com/file/d/${it.id}/view`;
+ if (haveAll.has(keyOf(url))) continue;
+ haveAll.add(keyOf(url));
+ const cat = it.cat || 'decisions';
+ const c = CATS.find(x => x.id === cat);
+ all.push({
+ title: String(it.title).slice(0, 150),
+ url,
+ cat,
+ catName: c ? c.name : 'قرارات وقوانين',
+ trust: 'official',
+ host: 'drive.google.com',
+ source: dr.source || 'درايف أمين',
+ sourceUrl: url,
+ date: it.date || '',
+ firstSeen: it.date || nowIso
+ });
+ added++;
+ }
+ console.log(`+ ${added} مستند من درايف أمين`);
+} catch (e) { if (e.code !== 'ENOENT') console.log('forms-drive:', e.message); }
+
 const order = { official: 0, unofficial: 1 };
 all.sort((a, b) => (order[a.trust] - order[b.trust]) || a.cat.localeCompare(b.cat) || a.title.localeCompare(b.title));
 
@@ -213,3 +245,4 @@ if (SYNC) {
     console.log('sheet sync:', r.status, (await r.text()).slice(0, 160));
   } catch (e) { console.log('sheet sync failed:', e.message); }
 }
+
