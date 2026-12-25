@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T19:31:21.818Z",
+ "generatedAt": "2026-12-25T23:07:26.273Z",
  "sources": [
   {
    "id": "masrawy",
@@ -19,9 +19,8 @@
    "id": "taleem-alyoum",
    "name": "التعليم اليوم",
    "url": "https://taleemalyoum.com/",
-   "status": "unreachable",
-   "count": 0,
-   "note": "HTTP 500"
+   "status": "ok",
+   "count": 1
   },
   {
    "id": "eltalim",
@@ -168,6 +167,15 @@
    "sourceId": "masrawy"
   },
   {
+   "title": "تحديث وزير التعليم العالي يشهد ختام مؤتمر رابطة العلماء المصريين الأمريكيين بجامعة النيل الأهلية",
+   "url": "https://edu-news.org/ar/news/2026-12-25/%D9%88%D8%B2%D9%8A%D8%B1-%D8%A7%D9%84%D8%AA%D8%B9%D9%84%D9%8A%D9%85-%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%8A-%D9%8A%D8%B4%D9%87%D8%AF-%D8%AE%D8%AA%D8%A7%D9%85-%D9%85%D8%A4%D8%AA%D9%85%D8%B1-%D8%B1%D8%A7%D8%A8%D8%B7%D8%A9-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D8%A7%D8%A1-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A%D9%8A%D9%86-%D8%A7/",
+   "date": null,
+   "image": "https://edu-news.org/assets/img/share/share-default-ar.jpg",
+   "excerpt": "عقد وزير التعليم العالي اجتماعًا مع علماء مصريين بالخارج على هامش ختام المؤتمر الـ53 لرابطة العلماء المصريين الأمريكيين بجامعة النيل.",
+   "source": "أخبار التعليم",
+   "sourceId": "edu-news"
+  },
+  {
    "title": "تحديث أكاديمية الشرطة تنظم الملتقى الثامن للتعايش بمشاركة طلاب خمس جامعات مصرية",
    "url": "https://edu-news.org/ar/news/2026-12-25/%D8%A3%D9%83%D8%A7%D8%AF%D9%8A%D9%85%D9%8A%D8%A9-%D8%A7%D9%84%D8%B4%D8%B1%D8%B7%D8%A9-%D8%AA%D9%86%D8%B8%D9%85-%D8%A7%D9%84%D9%85%D9%84%D8%AA%D9%82%D9%89-%D8%A7%D9%84%D8%AB%D8%A7%D9%85%D9%86-%D9%84%D9%84%D8%AA%D8%B9%D8%A7%D9%8A%D8%B4-%D8%A8%D9%85%D8%B4%D8%A7%D8%B1%D9%83%D8%A9-%D8%B7%D9%84%D8%A7%D8%A8-%D8%AE%D9%85%D8%B3/",
    "date": null,
@@ -180,8 +188,8 @@
    "title": "تحديث قطاع المعاهد الأزهرية يعلن جدول امتحانات الصف الثاني الإعدادي للفصل الدراسي الأول",
    "url": "https://edu-news.org/ar/news/2026-12-25/%D9%82%D8%B7%D8%A7%D8%B9-%D8%A7%D9%84%D9%85%D8%B9%D8%A7%D9%87%D8%AF-%D8%A7%D9%84%D8%A3%D8%B2%D9%87%D8%B1%D9%8A%D8%A9-%D9%8A%D8%B9%D9%84%D9%86-%D8%AC%D8%AF%D9%88%D9%84-%D8%A7%D9%85%D8%AA%D8%AD%D8%A7%D9%86%D8%A7%D8%AA-%D8%A7%D9%84%D8%B5%D9%81-%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A-%D8%A7%D9%84%D8%A5%D8%B9%D8%AF%D8%A7%D8%AF/",
    "date": null,
-   "image": "https://edu-news.org/assets/img/share/share-default-ar.jpg",
-   "excerpt": "حدد قطاع المعاهد الأزهرية مواعيد اختبارات الفصل الدراسي الأول للصف الثاني الإعدادي، والتي تبدأ في 31 ديسمبر 2026 وتستمر حتى 6 يناير 2027.",
+   "image": null,
+   "excerpt": "",
    "source": "أخبار التعليم",
    "sourceId": "edu-news"
   },
@@ -198,7 +206,7 @@
    "title": "تحديث تفاصيل مصروفات وقواعد التقديم الإلكتروني للمدارس المصرية الألمانية حتى منتصف يناير",
    "url": "https://edu-news.org/ar/news/2026-12-24/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84-%D9%85%D8%B5%D8%B1%D9%88%D9%81%D8%A7%D8%AA-%D9%88%D9%82%D9%88%D8%A7%D8%B9%D8%AF-%D8%A7%D9%84%D8%AA%D9%82%D8%AF%D9%8A%D9%85-%D8%A7%D9%84%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A-%D9%84%D9%84%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A%D8%A9-%D8%A7%D9%84%D8%A3/",
    "date": null,
-   "image": "https://edu-news.org/assets/img/share/share-default-ar.jpg",
+   "image": "https://cdn.sanity.io/images/f7bqs4ud/production/35943d09fbe31ca6b18d4308b94d9220ceb479d1-1800x1440.jpg?w=1200&amp;h=628&amp;fit=crop&amp;q=90&amp;fm=jpg",
    "excerpt": "أعلنت وزارة التربية والتعليم والتعليم الفني تفاصيل المصروفات الدراسية وقواعد التقديم الإلكتروني لفرعي المدارس المصرية الألمانية بأكتوبر والكيان سيتي.",
    "source": "أخبار التعليم",
    "sourceId": "edu-news"
@@ -288,8 +296,8 @@
    "title": "تحديث جامعة القاهرة تنظم احتفالية كبرى لدمج وتمكين ذوي الإعاقة بالتعاون مع حياة كريمة",
    "url": "https://edu-news.org/ar/news/2026-12-22/%D8%AC%D8%A7%D9%85%D8%B9%D8%A9-%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9-%D8%AA%D9%86%D8%B8%D9%85-%D8%A7%D8%AD%D8%AA%D9%81%D8%A7%D9%84%D9%8A%D8%A9-%D9%83%D8%A8%D8%B1%D9%89-%D9%84%D8%AF%D9%85%D8%AC-%D9%88%D8%AA%D9%85%D9%83%D9%8A%D9%86-%D8%B0%D9%88%D9%8A-%D8%A7%D9%84%D8%A5%D8%B9%D8%A7%D9%82%D8%A9-%D8%A8%D8%A7%D9%84/",
    "date": null,
-   "image": "https://edu-news.org/assets/img/share/share-default-ar.jpg",
-   "excerpt": "نظمت جامعة القاهرة احتفالية باليوم العالمي للأشخاص ذوي الإعاقة بالتعاون مع مؤسسة حياة كريمة، وشهدت الفعالية تدشين الدليل المؤسسي الشامل لدعم الطلاب.",
+   "image": null,
+   "excerpt": "",
    "source": "أخبار التعليم",
    "sourceId": "edu-news"
   },
@@ -384,13 +392,13 @@
    "sourceId": "edu-news"
   },
   {
-   "title": "تحديث سقف جديد لمصروفات المدارس الخاصة والدولية ورد رسوم التقديم للغير مقبولين",
-   "url": "https://edu-news.org/ar/news/2026-12-20/%D8%B3%D9%82%D9%81-%D8%AC%D8%AF%D9%8A%D8%AF-%D9%84%D9%85%D8%B5%D8%B1%D9%88%D9%81%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D8%A7%D9%84%D8%AE%D8%A7%D8%B5%D8%A9-%D9%88%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A%D8%A9-%D9%88%D8%B1%D8%AF-%D8%B1%D8%B3%D9%88%D9%85-%D8%A7%D9%84%D8%AA%D9%82%D8%AF%D9%8A%D9%85-%D9%84/",
+   "title": "مستشفى «500500» بجامعة القاهرة يحصد التقييم الذهبي للمستشفيات الخضراء واعتماد الهرم الأخضر",
+   "url": "https://taleemalyoum.com/%d9%85%d8%b3%d8%aa%d8%b4%d9%81%d9%89-500500-%d8%a8%d8%ac%d8%a7%d9%85%d8%b9%d8%a9-%d8%a7%d9%84%d9%82%d8%a7%d9%87%d8%b1%d8%a9-%d9%8a%d8%ad%d8%b5%d8%af-%d8%a7%d9%84%d8%aa%d9%82%d9%8a%d9%8a/",
    "date": null,
    "image": null,
    "excerpt": "",
-   "source": "أخبار التعليم",
-   "sourceId": "edu-news"
+   "source": "التعليم اليوم",
+   "sourceId": "taleem-alyoum"
   }
  ]
 }
