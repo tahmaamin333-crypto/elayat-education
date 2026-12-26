@@ -1,7 +1,7 @@
 name: فحص روابط الطلاب
 on:
   schedule:
-    - cron: '0 4 * * *'
+    - cron: '47 4 * * *'
   workflow_dispatch:
 permissions:
   contents: write
