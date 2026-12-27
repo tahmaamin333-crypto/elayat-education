@@ -1,0 +1,63 @@
+name: مزامنة أدوات teachers-hub
+
+# بعد الدمج: كل وظيفة ليها أداة واحدة بس، وبتشتغل في teachers-hub.
+# الريبو ده بياخد النتيجة الجاهزة بدل ما يشغّل نسخة تانية من نفس السكربت.
+# الريبوهين عامّين، فالتنزيل من raw.githubusercontent.com مش محتاج أي توكن،
+# والكتابة هنا بتوكن الريبو نفسه (contents: write).
+
+on:
+  schedule:
+    - cron: '47 */2 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: repo-write
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: تنزيل الملفات من teachers-hub
+        run: |
+          BASE="https://raw.githubusercontent.com/tahmaamin333-crypto/teachers-hub/main"
+          for f in news.json notes.json proposals.json search-cursor.json free-courses.json; do
+            if curl -fsSL --retry 3 --retry-delay 2 "$BASE/$f?t=$(date +%s)" -o "$f.new"; then
+              if python3 -c "import json,sys; json.load(open('$f.new', encoding='utf-8'))"; then
+                mv "$f.new" "$f"
+                echo "تم تنزيل $f"
+              else
+                rm -f "$f.new"
+                echo "تخطي $f: الملف مش JSON سليم"
+              fi
+            else
+              rm -f "$f.new"
+              echo "تعذر تنزيل $f — هيفضل زي ما هو"
+            fi
+          done
+
+      - name: حفظ التغييرات لو فيه جديد
+        run: |
+          if [ -z "$(git status --porcelain -- news.json notes.json proposals.json search-cursor.json free-courses.json)" ]; then
+            echo "مفيش تغيير — كل حاجة محدّثة"
+            exit 0
+          fi
+          git config user.name "sync-bot"
+          git config user.email "actions@users.noreply.github.com"
+          for f in news.json notes.json proposals.json search-cursor.json free-courses.json; do
+            if [ -f "$f" ]; then git add "$f"; fi
+          done
+          git commit -m "مزامنة أدوات teachers-hub"
+          for i in 1 2 3; do
+            if git pull --rebase --autostash origin main && git push; then
+              exit 0
+            fi
+            sleep 5
+          done
+          echo "فشل الرفع بعد 3 محاولات"
+          exit 1
