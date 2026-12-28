@@ -15,12 +15,14 @@
     var fin=gh.querySelector('a.tile[href="#/role/finance"]');
     var lk=gh.querySelector('a.tile[href="#/links"]');
     var pr=gh.querySelector('a.tile[href="#/pr"]');
+    var hr=gh.querySelector('a.tile[href="#/role/hr"]');
     if(!fin||!pr) return;
     st();
     var box=document.createElement("div"); box.id="dpin";
     var h=document.createElement("div"); h.className="dpin-h"; h.textContent="⭐ أهم الأقسام";
     var g=document.createElement("div"); g.className="dpin-g";
-    var order=[fin,lk,pr].filter(Boolean);
+    if(hr){ hr.setAttribute("href","#/library"); var hb=hr.querySelector("b"), hs=hr.querySelector("small"); if(hb) hb.textContent="شؤون العاملين"; if(hs) hs.textContent="النماذج والتعاميم وطلبات العاملين"; }
+    var order=[lk,fin,hr,pr].filter(Boolean);
     if(lk){ var b=lk.querySelector("b"), sm=lk.querySelector("small");
       if(b) b.textContent="الفيديوهات المتاحة للطلاب";
       if(sm) sm.textContent="فيديوهات وقنوات لكل مرحلة وصف ومادة";
