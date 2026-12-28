@@ -1157,5 +1157,5 @@ function route(){
 document.getElementById("wa").href=S.whatsapp; document.getElementById("ph").textContent=S.phone;
 document.getElementById("own").textContent=S.owner; document.getElementById("nm").textContent=S.name;
 document.title=S.name; window.onhashchange=route; route(); loadTicker();
-if(localStorage.getItem("visitor")){const b=document.getElementById("who");if(b){b.innerHTML="<a href='#' id='lo'>تسجيل خروج</a>";document.getElementById("lo").onclick=e=>{e.preventDefault();localStorage.removeItem("visitor");route();b.innerHTML="";};}else{const b2=document.getElementById("who");if(b2){b2.innerHTML="<a href='#' id='rg'>تسجيل (اختياري)</a>";document.getElementById("rg").onclick=function(e){e.preventDefault();reg();};}}
+if(localStorage.getItem("visitor")){const b=document.getElementById("who");if(b){b.innerHTML="<a href='#' id='lo'>تسجيل خروج</a>";document.getElementById("lo").onclick=e=>{e.preventDefault();localStorage.removeItem("visitor");route();b.innerHTML="";};}var rb=document.getElementById("regBtn");if(rb){rb.style.display="none";}else{const b2=document.getElementById("who");if(b2){b2.innerHTML="<a href='#' id='rg'>تسجيل (اختياري)</a>";document.getElementById("rg").onclick=function(e){e.preventDefault();reg();};}}
 })();
