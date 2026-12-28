@@ -40,8 +40,8 @@
       ? '<div class="pt-list">' + list.map(card).join("") + '</div>'
       : '<div class="pt-empty">لسه مفيش بوستات من العلاقات العامة.</div>';
     box.innerHTML = head + body;
-    var anchor = document.getElementById("dpin") || gh.querySelector(".qstrip");
-    if(anchor && anchor.parentNode === gh) gh.insertBefore(box, anchor); else gh.insertBefore(box, gh.firstChild);
+    var app = document.getElementById("app");
+    if(app){ app.insertBefore(box, app.firstChild); } else { gh.insertBefore(box, gh.firstChild); }
   }
   function load(){
     var S = window.SITE || {};
