@@ -1,9 +1,10 @@
 name: النماذج الجاهزة
 on:
   schedule:
-    # 06:40 UTC = 8:40 صباحًا بتوقيت القاهرة في الشتاء (في الصيف 9:40)
-    # بدّلنا من 12:23 UTC لأن جيت هاب بيتأخر كتير في الكرون (اتأخر 6 ساعات يوم 25 ديسمبر، وما اشتغلش خالص يوم 27)
-    - cron: '40 6 * * *'
+    # كل ساعة على الدقيقة ١٧ بدل كرون واحد 06:40 UTC.
+    # السبب: جت هب بيسقط/يأخر كرون اليوم الواحد (ضاع 12:23 يوم 27، وضاع 06:40 يوم 28).
+    # البوابة تحت بتنفّذ مرة واحدة بس في اليوم بعد 06:40 UTC، وأول ساعة توصل بتنفّذ لو اليوم لسه ماتنفذش.
+    - cron: '17 * * * *'
   workflow_dispatch:
 permissions:
   contents: write
@@ -12,14 +13,43 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+
+      - name: بوابة اليوم (مرة واحدة بعد 06:40 UTC)
+        id: gate
+        run: |
+          python3 - <<'PY'
+          import json, os
+          from datetime import datetime, timezone
+          now = datetime.now(timezone.utc)
+          today = now.date().isoformat()
+          try:
+              gen = str(json.load(open('forms.json', encoding='utf-8')).get('generatedAt', ''))[:10]
+          except Exception:
+              gen = ''
+          after = (now.hour > 6) or (now.hour == 6 and now.minute >= 40)
+          manual = os.environ.get('GITHUB_EVENT_NAME') == 'workflow_dispatch'
+          run = manual or (after and gen != today)
+          line = 'UTC now: %s | forms.json generatedAt: %s | run: %s' % (now.strftime('%Y-%m-%d %H:%M'), gen or '-', run)
+          print(line)
+          with open(os.environ['GITHUB_OUTPUT'], 'a') as f:
+              f.write('run=%s\n' % ('true' if run else 'false'))
+          with open(os.environ['GITHUB_STEP_SUMMARY'], 'a') as f:
+              f.write('\n### بوابة اليوم\n```\n%s\n```\n' % line)
+          PY
+
       - uses: actions/setup-node@v4
+        if: steps.gate.outputs.run == 'true'
         with:
           node-version: '20'
+
       - name: جمع النماذج
+        if: steps.gate.outputs.run == 'true'
         run: node tools/forms.mjs
         env:
           FORMS_SYNC_URL: ${{ secrets.FORMS_SYNC_URL }}
+
       - name: حفظ النماذج
+        if: steps.gate.outputs.run == 'true'
         run: |
           git config user.name "forms-bot"
           git config user.email "actions@users.noreply.github.com"
@@ -31,5 +61,3 @@ jobs:
             git pull --rebase --autostash origin main || true
             git push || (sleep 5 && git pull --rebase --autostash origin main && git push)
           fi
-
-
