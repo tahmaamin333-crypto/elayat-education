@@ -1151,6 +1151,7 @@ function route(){
   if(h[0]==="gov") return govPage();
   if(h[0]==="links") return linksPage(h[1]);
   if(h[0]==="director") return directorPage();
+  gate();
 }
 document.getElementById("wa").href=S.whatsapp; document.getElementById("ph").textContent=S.phone;
 document.getElementById("own").textContent=S.owner; document.getElementById("nm").textContent=S.name;
