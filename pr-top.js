@@ -36,9 +36,8 @@
     var box = document.createElement("section"); box.id = "prtop";
     var head = '<div class="pt-h">📣 من العلاقات العامة</div>';
     var list = (items && items.length) ? items.slice(0,3) : [];
-    var body = list.length
-      ? '<div class="pt-list">' + list.map(card).join("") + '</div>'
-      : '<div class="pt-empty">لسه مفيش بوستات من العلاقات العامة.</div>';
+    if(!list.length){ return; }
+    var body = '<div class="pt-list">' + list.map(card).join("") + '</div>';
     box.innerHTML = head + body;
     var app = document.getElementById("app");
     if(app){ app.insertBefore(box, app.firstChild); } else { gh.insertBefore(box, gh.firstChild); }
