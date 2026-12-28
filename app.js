@@ -420,7 +420,7 @@ function publicSchool(s, role){
   </div><div class="note">نتائج الطلاب وغيابهم تُعرض فقط في مواقع الوزارة الرسمية، ولا يعرضها هذا الموقع.</div></div>`;
 }
 function school(id, role){
-  const s = schools.find(x=>x.id==id); if(!s) return gate();
+  const s = schools.find(x=>x.id==id); if(!s) return;
   if(role!=="school"){
     if(role==="info"||role==="student"||role==="parent") return publicSchool(s, role==="info"?"student":role);
     return publicSchool(s,"student");
@@ -1125,7 +1125,6 @@ async function loadTicker(){
   tk.style.animationDuration=Math.max(25,top.length*9)+"s";
 }
 function route(){
-  document.body.classList.remove("regpage");
   /* البوابة اختيارية */
   const h = location.hash.replace(/^#\/?/,"").split("/");
   window.scrollTo(0,0);
@@ -1152,10 +1151,8 @@ function route(){
   if(h[0]==="gov") return govPage();
   if(h[0]==="links") return linksPage(h[1]);
   if(h[0]==="director") return directorPage();
-  gate();
 }
 document.getElementById("wa").href=S.whatsapp; document.getElementById("ph").textContent=S.phone;
 document.getElementById("own").textContent=S.owner; document.getElementById("nm").textContent=S.name;
 document.title=S.name; window.onhashchange=route; route(); loadTicker();
-if(localStorage.getItem("visitor")){const b=document.getElementById("who");if(b){b.innerHTML="<a href='#' id='lo'>تسجيل خروج</a>";document.getElementById("lo").onclick=e=>{e.preventDefault();localStorage.removeItem("visitor");route();b.innerHTML="";};}var rb=document.getElementById("regBtn");if(rb){rb.style.display="none";}else{const b2=document.getElementById("who");if(b2){b2.innerHTML="<a href='#' id='rg'>تسجيل (اختياري)</a>";document.getElementById("rg").onclick=function(e){e.preventDefault();reg();};}}
 })();
