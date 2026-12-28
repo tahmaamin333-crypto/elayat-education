@@ -1125,8 +1125,8 @@ async function loadTicker(){
   tk.style.animationDuration=Math.max(25,top.length*9)+"s";
 }
 function route(){
-  document.body.classList.toggle("regpage",!localStorage.getItem("visitor"));
-  if(!localStorage.getItem("visitor")) return reg();
+  document.body.classList.remove("regpage");
+  /* البوابة اختيارية */
   const h = location.hash.replace(/^#\/?/,"").split("/");
   window.scrollTo(0,0);
   if(h[0]==="role"&&roles[h[1]]) return roles[h[1]].school?picker(h[1]):staff(h[1]);
