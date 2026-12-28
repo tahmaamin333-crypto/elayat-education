@@ -3,9 +3,10 @@ name: الدورات المتاحة
 # الأولوية للجيزة. بتشتغل تلقائيًا كل يوم، وينفع تشغلها يدويًا من تبويب Actions (Run workflow)،
 # وكل تشغيل بيفحص كل لينك من جديد وبينشر المتاح بس.
 on:
-  # كل يوم 6:30 صباحًا UTC = 8:30 بتوقيت القاهرة
+  # كل ساعة على الدقيقة ٣٠ بدل كرون واحد 06:30 UTC (جت هب سقط تشغيل 28)
+  # البوابة بتنفّذ مرة واحدة بس في اليوم بعد 06:30 UTC
   schedule:
-    - cron: "30 6 * * *"
+    - cron: "30 * * * *"
   workflow_dispatch:
 permissions:
   contents: write
@@ -17,17 +18,57 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+
+      - name: بوابة اليوم (مرة واحدة بعد 06:30 UTC)
+        id: gate
+        run: |
+          python3 - <<'PY'
+          import json, os
+          from datetime import datetime, timezone
+          now = datetime.now(timezone.utc)
+          today = now.date().isoformat()
+          try:
+              seen = json.load(open('.courses-gate.json', encoding='utf-8')).get('date', '')
+          except Exception:
+              seen = ''
+          after = (now.hour > 6) or (now.hour == 6 and now.minute >= 30)
+          explicit = os.environ.get('GITHUB_EVENT_NAME') != 'schedule'
+          run = explicit or (after and seen != today)
+          line = 'UTC now: %s | last: %s | run: %s' % (now.strftime('%Y-%m-%d %H:%M'), seen or '-', run)
+          print(line)
+          with open(os.environ['GITHUB_OUTPUT'], 'a') as f:
+              f.write('run=%s\n' % ('true' if run else 'false'))
+          with open(os.environ['GITHUB_STEP_SUMMARY'], 'a') as f:
+              f.write('\n### بوابة اليوم\n```\n%s\n```\n' % line)
+          PY
+
       - uses: actions/setup-python@v5
+        if: steps.gate.outputs.run == 'true'
         with:
           python-version: "3.11"
       - name: تدوير الأداة وفحص اللينكات
+        if: steps.gate.outputs.run == 'true'
         run: python3 tools/fill_available_courses.py
-      - name: حفظ النتيجة لو اتغيرت
+      - name: تسجيل تشغيل النهاردة
+        if: steps.gate.outputs.run == 'true'
         run: |
-          if [ -n "$(git status --porcelain courses-available.json)" ]; then
+          python3 - <<'PY'
+          import json, os
+          from datetime import datetime, timezone
+          now = datetime.now(timezone.utc)
+          if not ((now.hour > 6) or (now.hour == 6 and now.minute >= 30)):
+              raise SystemExit(0)
+          with open('.courses-gate.json', 'w', encoding='utf-8') as f:
+              json.dump({'date': now.date().isoformat(), 'at': now.strftime('%Y-%m-%dT%H:%M:%SZ')}, f)
+              f.write('\n')
+          PY
+      - name: حفظ النتيجة لو اتغيرت
+        if: steps.gate.outputs.run == 'true'
+        run: |
+          if [ -n "$(git status --porcelain courses-available.json .courses-gate.json)" ]; then
             git config user.name "courses-bot"
             git config user.email "actions@users.noreply.github.com"
-            git add courses-available.json
+            git add courses-available.json .courses-gate.json
             git commit -m "chore: تحديث الدورات المتاحة"
             # لو حد دفع commit تاني أثناء التشغيل، نعمل rebase قبل الدفع
             git pull --rebase --autostash origin main
@@ -35,3 +76,4 @@ jobs:
           else
             echo "no change"
           fi
+
