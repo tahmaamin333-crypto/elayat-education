@@ -1,7 +1,7 @@
 (function(){
   var CSS="#dpin{margin:14px 0 6px}"+
    "#dpin .dpin-h{font-size:15px;font-weight:700;color:#3f1c72;margin:0 0 8px;display:flex;align-items:center;gap:6px}"+
-   "#dpin .dpin-g{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}"+
+   "#dpin .dpin-g{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}"+
    "@media(max-width:760px){#dpin .dpin-g{grid-template-columns:1fr}}"+
    "#dpin a.tile{display:block;text-decoration:none;border-radius:16px;padding:16px 14px;border:2px solid #7c4dff;background:linear-gradient(160deg,#f6f1ff 0%,#ffffff 70%);box-shadow:0 6px 18px rgba(91,42,158,.16);position:relative;overflow:hidden}"+
    "#dpin a.tile .ic{font-size:30px;line-height:1;margin-bottom:6px}"+
@@ -15,14 +15,12 @@
     var fin=gh.querySelector('a.tile[href="#/role/finance"]');
     var lk=gh.querySelector('a.tile[href="#/links"]');
     var pr=gh.querySelector('a.tile[href="#/pr"]');
-    var hr=gh.querySelector('a.tile[href="#/role/hr"]');
     if(!fin||!pr) return;
     st();
     var box=document.createElement("div"); box.id="dpin";
     var h=document.createElement("div"); h.className="dpin-h"; h.textContent="⭐ أهم الأقسام";
     var g=document.createElement("div"); g.className="dpin-g";
-    if(hr){ hr.setAttribute("href","#/library"); var hb=hr.querySelector("b"), hs=hr.querySelector("small"); if(hb) hb.textContent="شؤون العاملين"; if(hs) hs.textContent="النماذج والتعاميم وطلبات العاملين"; }
-    var order=[fin,hr,lk,pr].filter(Boolean);
+    var order=[fin,lk,pr].filter(Boolean);
     if(lk){ var b=lk.querySelector("b"), sm=lk.querySelector("small");
       if(b) b.textContent="الفيديوهات المتاحة للطلاب";
       if(sm) sm.textContent="فيديوهات وقنوات لكل مرحلة وصف ومادة";
