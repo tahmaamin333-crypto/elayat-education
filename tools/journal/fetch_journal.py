@@ -402,14 +402,17 @@ def main() -> int:
 
     OUT.mkdir(parents=True, exist_ok=True)
     marker = OUT / ".last_run"
+    ran_flag = Path(os.environ.get("RUNNER_TEMP", "/tmp")) / "journal-ran"
 
     if event == "schedule":
         # الساعة ٥ القاهرة = 3 UTC شتاءً و2 UTC صيفًا؛ بنسمح لحد 7 عشان تأخير جيت هاب
         if not (5 <= now.hour <= 7):
             log(f"بره نافذة الصبح (الساعة {now.hour}) — مفيش شغل في التشغيلة دي")
+            ran_flag.unlink(missing_ok=True)
             return 0
         if marker.exists() and marker.read_text().strip() == today.strftime("%Y-%m-%d"):
             log("شغلنا النهاردة خلاص — مفيش تكرار")
+            ran_flag.unlink(missing_ok=True)
             return 0
 
     log(f"بداية التشغيل — {today:%Y-%m-%d} (تشغيل: {event or 'يدوي'})")
@@ -448,6 +451,7 @@ def main() -> int:
     (OUT / "index.json").write_text(json.dumps(index, ensure_ascii=False, indent=1),
                                     encoding="utf-8")
     marker.write_text(today.strftime("%Y-%m-%d"), encoding="utf-8")
+    ran_flag.write_text(today.strftime("%Y-%m-%d"), encoding="utf-8")
     prune(day_dir)
     log(f"خلصنا: {len(ok)} من {len(results)} جرايد متاحة")
     return 0
