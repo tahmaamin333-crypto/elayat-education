@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-30T14:29:30.434Z",
+ "generatedAt": "2026-12-30T19:29:57.308Z",
  "note": "مذكرات وملخصات ومراجعات للطلبة. كل مذكرة بتفتح على صفحتها عند المصدر الأصلي، والموقع مش بيستضيف نسخة منها.",
  "total": 459,
  "byStage": {
@@ -15,17 +15,17 @@
    }
   },
   "إعدادي": {
-   "total": 150,
+   "total": 151,
    "grades": {
-    "1": 49,
+    "1": 50,
     "2": 41,
     "3": 60
    }
   },
   "ثانوي": {
-   "total": 69,
+   "total": 68,
    "grades": {
-    "1": 29,
+    "1": 28,
     "2": 21,
     "3": 17,
     "?": 2
@@ -718,34 +718,6 @@
    "sourceUrl": "https://mozkrat.com/grade/primary-2",
    "trust": "unofficial",
    "pageUrl": "https://mozkrat.com/file/%D9%85%D8%B0%D9%83%D8%B1%D8%A9-%D8%A8%D8%A8%D8%B3%D8%A7%D8%B7%D8%A9-%D9%85%D8%B1%D8%A7%D8%AC%D8%B9%D8%A9-%D9%86%D9%87%D8%A7%D8%A6%D9%8A%D8%A9-%D9%81%D9%89-%D8%A7%D9%84%D8%AA%D8%B1%D8%A8%D9%8A%D8%A9-%D8%A7%D9%84%D8%AF%D9%8A%D9%86%D9%8A%D8%A9-%D9%84%D9%84%D8%B5%D9%81-%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A-%D8%A7%D9%84%D8%A7%D8%A8%D8%AA%D8%AF%D8%A7%D8%A6%D9%89-%D8%A7%D9%84%D8%AA%D8%B1%D9%85-%D8%A7%D9%84%D8%A7%D9%88%D9%84-2027-pdf-%D8%A7%D8%B9%D8%AF%D8%A7%D8%AF-%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%A7%D8%B0-%D8%A8%D9%8A%D9%88%D9%85%D9%8A-%D8%B3%D9%85%D9%8A%D8%B1",
-   "direct": true
-  },
-  {
-   "title": "مراجعة التقييمات النهائية في اللغة العربية بالاجابات للصف الثاني الابتدائى الترم الاول 2027 pdf اعداد الاستاذ/رضا نصار",
-   "url": "https://mozkrat.com/dl.php?id=1104",
-   "kind": "pdf",
-   "stage": "ابتدائي",
-   "grade": 2,
-   "term": 1,
-   "host": "mozkrat.com",
-   "source": "مذكرات - صفحة صف",
-   "sourceUrl": "https://mozkrat.com/grade/primary-2",
-   "trust": "unofficial",
-   "pageUrl": "https://mozkrat.com/file/%D9%85%D8%B1%D8%A7%D8%AC%D8%B9%D8%A9-%D8%A7%D9%84%D8%AA%D9%82%D9%8A%D9%8A%D9%85%D8%A7%D8%AA-%D8%A7%D9%84%D9%86%D9%87%D8%A7%D8%A6%D9%8A%D8%A9-%D9%81%D9%8A-%D8%A7%D9%84%D9%84%D8%BA%D8%A9-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9-%D8%A8%D8%A7%D9%84%D8%A7%D8%AC%D8%A7%D8%A8%D8%A7%D8%AA-%D9%84%D9%84%D8%B5%D9%81-%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A-%D8%A7%D9%84%D8%A7%D8%A8%D8%AA%D8%AF%D8%A7%D8%A6%D9%89-%D8%A7%D9%84%D8%AA%D8%B1%D9%85-%D8%A7%D9%84%D8%A7%D9%88%D9%84-2027-pdf-%D8%A7%D8%B9%D8%AF%D8%A7%D8%AF-%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%A7%D8%B0-%D8%B1%D8%B6%D8%A7-%D9%86%D8%B5%D8%A7%D8%B1",
-   "direct": true
-  },
-  {
-   "title": "مراجعة بت باى بت Bit by Bit النهائية في اللغة الانجليزية بالاجابات للصف الثاني الابتدائى الترم الاول 2027 pdf",
-   "url": "https://mozkrat.com/dl.php?id=1179",
-   "kind": "pdf",
-   "stage": "ابتدائي",
-   "grade": 2,
-   "term": 1,
-   "host": "mozkrat.com",
-   "source": "مذكرات - صفحة صف",
-   "sourceUrl": "https://mozkrat.com/grade/primary-2",
-   "trust": "unofficial",
-   "pageUrl": "https://mozkrat.com/file/%D9%85%D8%B1%D8%A7%D8%AC%D8%B9%D8%A9-%D8%A8%D8%AA-%D8%A8%D8%A7%D9%89-%D8%A8%D8%AA-bit-by-bit-%D8%A7%D9%84%D9%86%D9%87%D8%A7%D8%A6%D9%8A%D8%A9-%D9%81%D9%8A-%D8%A7%D9%84%D9%84%D8%BA%D8%A9-%D8%A7%D9%84%D8%A7%D9%86%D8%AC%D9%84%D9%8A%D8%B2%D9%8A%D8%A9-%D8%A8%D8%A7%D9%84%D8%A7%D8%AC%D8%A7%D8%A8%D8%A7%D8%AA-%D9%84%D9%84%D8%B5%D9%81-%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A-%D8%A7%D9%84%D8%A7%D8%A8%D8%AA%D8%AF%D8%A7%D8%A6%D9%89-%D8%A7%D9%84%D8%AA%D8%B1%D9%85-%D8%A7%D9%84%D8%A7%D9%88%D9%84-2027-pdf",
    "direct": true
   },
   {
@@ -3285,6 +3257,20 @@
    "trust": "unofficial"
   },
   {
+   "title": "عرض وتحميل المذكرة",
+   "url": "https://mozkrat.com/dl.php?id=920",
+   "kind": "pdf",
+   "stage": "إعدادي",
+   "grade": 1,
+   "term": 0,
+   "host": "mozkrat.com",
+   "source": "مذكرات - صفحة صف",
+   "sourceUrl": "https://mozkrat.com/grade/prep-1",
+   "trust": "unofficial",
+   "pageUrl": "https://mozkrat.com/file/%D8%A7%D8%AE%D8%AA%D8%A8%D8%A7%D8%B1-%D9%84%D8%BA%D8%A9-%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D9%88%D8%AD%D8%AF%D8%A9-%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A%D8%A9-%D8%A8%D8%A7%D9%84%D8%A7%D8%AC%D8%A7%D8%A8%D8%A7%D8%AA-%D9%84%D9%84%D8%B5%D9%81-%D8%A7%D9%84%D8%AE%D8%A7%D9%85%D8%B3-%D8%A7%D9%84%D8%A7%D8%A8%D8%AA%D8%AF%D8%A7%D8%A6%D9%89-%D8%A7%D9%84%D8%AA%D8%B1%D9%85-%D8%A7%D9%84%D8%A7%D9%88%D9%84-2027-pdf-%D8%A7%D8%B9%D8%AF%D8%A7%D8%AF-%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%A7%D8%B0-%D8%A7%D8%B3%D9%84%D8%A7%D9%85-%D8%AC%D9%85%D8%B9%D8%A9",
+   "direct": true
+  },
+  {
    "title": "مراجعة إنجليزي أولى إعدادي ترم أول 2027 بالإجابات: كلمات الوحدة الأولى عن الأجهزة والتكنولوجيا",
    "url": "https://mozkrat.com/dl.php?id=932",
    "kind": "pdf",
@@ -3723,7 +3709,7 @@
    "direct": true
   },
   {
-   "title": "مراجعة ليلة الامتحان في اللغة العربية بالاجابات للصف الاول الاعدادي الترم الاول 2027 pdf اعداد الاستاذ/احمد خميس",
+   "title": "مراجعة ليلة الامتحان في اللغة العربية بالاجابات للصف الاول الاعدادى الترم الاول 2027 pdf اعداد الاستاذ/اكرم مؤمن",
    "url": "https://mozkrat.com/dl.php?id=1267",
    "kind": "pdf",
    "stage": "إعدادي",
@@ -4937,6 +4923,20 @@
    "direct": true
   },
   {
+   "title": "مراجعة الشاطر النهائية في التربية الدينية بالاجابات للصف الثالث الاعدادي الترم الاول 2027 pdf",
+   "url": "https://mozkrat.com/dl.php?id=1220",
+   "kind": "pdf",
+   "stage": "إعدادي",
+   "grade": 3,
+   "term": 1,
+   "host": "mozkrat.com",
+   "source": "مذكرات - صفحة صف",
+   "sourceUrl": "https://mozkrat.com/grade/prep-3",
+   "trust": "unofficial",
+   "pageUrl": "https://mozkrat.com/file/%D9%85%D8%B1%D8%A7%D8%AC%D8%B9%D8%A9-%D8%A7%D9%84%D8%B4%D8%A7%D8%B7%D8%B1-%D8%A7%D9%84%D9%86%D9%87%D8%A7%D8%A6%D9%8A%D8%A9-%D9%81%D9%8A-%D8%A7%D9%84%D8%AA%D8%B1%D8%A8%D9%8A%D8%A9-%D8%A7%D9%84%D8%AF%D9%8A%D9%86%D9%8A%D8%A9-%D8%A8%D8%A7%D9%84%D8%A7%D8%AC%D8%A7%D8%A8%D8%A7%D8%AA-%D9%84%D9%84%D8%B5%D9%81-%D8%A7%D9%84%D8%AB%D8%A7%D9%84%D8%AB-%D8%A7%D9%84%D8%A7%D8%B9%D8%AF%D8%A7%D8%AF%D9%8A-%D8%A7%D9%84%D8%AA%D8%B1%D9%85-%D8%A7%D9%84%D8%A7%D9%88%D9%84-2027-pdf",
+   "direct": true
+  },
+  {
    "title": "مراجعة بت باى بت Bit by Bit النهائية في اللغة الانجليزية بالاجابات للصف الثالث الاعدادي الترم الاول 2027 pdf",
    "url": "https://mozkrat.com/dl.php?id=1157",
    "kind": "pdf",
@@ -5236,20 +5236,6 @@
    "sourceUrl": "https://mozkrat.com/grade/secondary-1",
    "trust": "unofficial",
    "pageUrl": "https://mozkrat.com/file/%D9%85%D8%B1%D8%A7%D8%AC%D8%B9%D8%A9-%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%A7%D8%B0-%D9%85%D8%AD%D9%85%D8%AF-%D8%B5%D9%84%D8%A7%D8%AD-%D8%A7%D9%84%D9%86%D9%87%D8%A7%D8%A6%D9%8A%D8%A9-%D9%81%D9%8A-%D8%A7%D9%84%D9%84%D8%BA%D8%A9-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9-%D8%A8%D8%A7%D9%84%D8%A7%D8%AC%D8%A7%D8%A8%D8%A7%D8%AA-%D9%84%D9%84%D8%B5%D9%81-%D8%A7%D9%84%D8%A7%D9%88%D9%84-%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%88%D9%8A-%D8%A7%D9%84%D8%AA%D8%B1%D9%85-%D8%A7%D9%84%D8%A7%D9%88%D9%84-2027-pdf-%D8%A7%D9%84%D8%AC%D8%B2%D8%A1-%D8%A7%D9%84%D8%A7%D9%88%D9%84",
-   "direct": true
-  },
-  {
-   "title": "عرض وتحميل المذكرة",
-   "url": "https://mozkrat.com/dl.php?id=920",
-   "kind": "pdf",
-   "stage": "ثانوي",
-   "grade": 1,
-   "term": 0,
-   "host": "mozkrat.com",
-   "source": "مذكرات - صفحة صف",
-   "sourceUrl": "https://mozkrat.com/grade/secondary-1",
-   "trust": "unofficial",
-   "pageUrl": "https://mozkrat.com/file/%D8%A7%D8%AE%D8%AA%D8%A8%D8%A7%D8%B1-%D9%84%D8%BA%D8%A9-%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D9%88%D8%AD%D8%AF%D8%A9-%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A%D8%A9-%D8%A8%D8%A7%D9%84%D8%A7%D8%AC%D8%A7%D8%A8%D8%A7%D8%AA-%D9%84%D9%84%D8%B5%D9%81-%D8%A7%D9%84%D8%AE%D8%A7%D9%85%D8%B3-%D8%A7%D9%84%D8%A7%D8%A8%D8%AA%D8%AF%D8%A7%D8%A6%D9%89-%D8%A7%D9%84%D8%AA%D8%B1%D9%85-%D8%A7%D9%84%D8%A7%D9%88%D9%84-2027-pdf-%D8%A7%D8%B9%D8%AF%D8%A7%D8%AF-%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%A7%D8%B0-%D8%A7%D8%B3%D9%84%D8%A7%D9%85-%D8%AC%D9%85%D8%B9%D8%A9",
    "direct": true
   },
   {
@@ -5789,6 +5775,34 @@
    "trust": "unofficial"
   },
   {
+   "title": "مراجعة التقييمات النهائية في اللغة العربية بالاجابات للصف الثاني الابتدائى الترم الاول 2027 pdf اعداد الاستاذ/رضا نصار",
+   "url": "https://mozkrat.com/dl.php?id=1104",
+   "kind": "pdf",
+   "stage": "ابتدائي",
+   "grade": 2,
+   "term": 1,
+   "host": "mozkrat.com",
+   "source": "مذكرات - صفحة صف",
+   "sourceUrl": "https://mozkrat.com/grade/primary-2",
+   "trust": "unofficial",
+   "pageUrl": "https://mozkrat.com/file/%D9%85%D8%B1%D8%A7%D8%AC%D8%B9%D8%A9-%D8%A7%D9%84%D8%AA%D9%82%D9%8A%D9%8A%D9%85%D8%A7%D8%AA-%D8%A7%D9%84%D9%86%D9%87%D8%A7%D8%A6%D9%8A%D8%A9-%D9%81%D9%8A-%D8%A7%D9%84%D9%84%D8%BA%D8%A9-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9-%D8%A8%D8%A7%D9%84%D8%A7%D8%AC%D8%A7%D8%A8%D8%A7%D8%AA-%D9%84%D9%84%D8%B5%D9%81-%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A-%D8%A7%D9%84%D8%A7%D8%A8%D8%AA%D8%AF%D8%A7%D8%A6%D9%89-%D8%A7%D9%84%D8%AA%D8%B1%D9%85-%D8%A7%D9%84%D8%A7%D9%88%D9%84-2027-pdf-%D8%A7%D8%B9%D8%AF%D8%A7%D8%AF-%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%A7%D8%B0-%D8%B1%D8%B6%D8%A7-%D9%86%D8%B5%D8%A7%D8%B1",
+   "direct": true
+  },
+  {
+   "title": "مراجعة بت باى بت Bit by Bit النهائية في اللغة الانجليزية بالاجابات للصف الثاني الابتدائى الترم الاول 2027 pdf",
+   "url": "https://mozkrat.com/dl.php?id=1179",
+   "kind": "pdf",
+   "stage": "ابتدائي",
+   "grade": 2,
+   "term": 1,
+   "host": "mozkrat.com",
+   "source": "مذكرات - صفحة صف",
+   "sourceUrl": "https://mozkrat.com/grade/primary-2",
+   "trust": "unofficial",
+   "pageUrl": "https://mozkrat.com/file/%D9%85%D8%B1%D8%A7%D8%AC%D8%B9%D8%A9-%D8%A8%D8%AA-%D8%A8%D8%A7%D9%89-%D8%A8%D8%AA-bit-by-bit-%D8%A7%D9%84%D9%86%D9%87%D8%A7%D8%A6%D9%8A%D8%A9-%D9%81%D9%8A-%D8%A7%D9%84%D9%84%D8%BA%D8%A9-%D8%A7%D9%84%D8%A7%D9%86%D8%AC%D9%84%D9%8A%D8%B2%D9%8A%D8%A9-%D8%A8%D8%A7%D9%84%D8%A7%D8%AC%D8%A7%D8%A8%D8%A7%D8%AA-%D9%84%D9%84%D8%B5%D9%81-%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A-%D8%A7%D9%84%D8%A7%D8%A8%D8%AA%D8%AF%D8%A7%D8%A6%D9%89-%D8%A7%D9%84%D8%AA%D8%B1%D9%85-%D8%A7%D9%84%D8%A7%D9%88%D9%84-2027-pdf",
+   "direct": true
+  },
+  {
    "title": "بنك اسئلة احياء تانية ثانوي ترم اول مستر محمد عيد الوكيل.pdf - Google Drive",
    "url": "https://drive.google.com/uc?export=download&id=1jgvglLjluO70JihMHXvC2PKCjpWZZoWA",
    "kind": "pdf",
@@ -5929,20 +5943,6 @@
    "source": "ذاكرولي",
    "sourceUrl": "https://www.zakrooly.com/",
    "trust": "unofficial"
-  },
-  {
-   "title": "مراجعة الشاطر النهائية في التربية الدينية بالاجابات للصف الثالث الاعدادي الترم الاول 2027 pdf",
-   "url": "https://mozkrat.com/dl.php?id=1220",
-   "kind": "pdf",
-   "stage": "إعدادي",
-   "grade": 3,
-   "term": 1,
-   "host": "mozkrat.com",
-   "source": "مذكرات - صفحة صف",
-   "sourceUrl": "https://mozkrat.com/grade/prep-3",
-   "trust": "unofficial",
-   "pageUrl": "https://mozkrat.com/file/%D9%85%D8%B1%D8%A7%D8%AC%D8%B9%D8%A9-%D8%A7%D9%84%D8%B4%D8%A7%D8%B7%D8%B1-%D8%A7%D9%84%D9%86%D9%87%D8%A7%D8%A6%D9%8A%D8%A9-%D9%81%D9%8A-%D8%A7%D9%84%D8%AA%D8%B1%D8%A8%D9%8A%D8%A9-%D8%A7%D9%84%D8%AF%D9%8A%D9%86%D9%8A%D8%A9-%D8%A8%D8%A7%D9%84%D8%A7%D8%AC%D8%A7%D8%A8%D8%A7%D8%AA-%D9%84%D9%84%D8%B5%D9%81-%D8%A7%D9%84%D8%AB%D8%A7%D9%84%D8%AB-%D8%A7%D9%84%D8%A7%D8%B9%D8%AF%D8%A7%D8%AF%D9%8A-%D8%A7%D9%84%D8%AA%D8%B1%D9%85-%D8%A7%D9%84%D8%A7%D9%88%D9%84-2027-pdf",
-   "direct": true
   },
   {
    "title": "مراجعة الشاطر النهائية في الرياضيات بالاجابات للصف الثالث الاعدادي الترم الاول 2027 pdf",
