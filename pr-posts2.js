@@ -109,10 +109,10 @@
   function merge(auto,man){
     var seen={},out={},order=[];
     var byLink={};
-    (man||[]).forEach(function(p){ if(p&&p.link) byLink[String(p.link).slice(0,90)]=p; });
+    (man||[]).forEach(function(p){ if(p&&p.link) byLink[String(p.link).split("?")[0].replace(/\/$/,"").slice(0,90)]=p; });
     function add(p){
       if(!p||!p.text)return;
-      var k=String(p.link||p.text||"").slice(0,90);
+      var k=String(p.link||p.text||"").split("?")[0].replace(/\/$/,"").slice(0,90);
       if(seen[k])return;
       var m=byLink[k];
       if(m&&m.image)p=m;
