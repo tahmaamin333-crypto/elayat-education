@@ -18,11 +18,26 @@
   function onPr(){return (location.hash||"").indexOf("#/pr")===0;}
   function st(){if(document.getElementById("prpcss"))return;var s=document.createElement("style");s.id="prpcss";s.textContent=CSS;document.head.appendChild(s);}
   function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e;}
+  function whenOf(p){
+    if(p.when) return p.when;
+    if(!p.publishedAt) return "";
+    var d=new Date(p.publishedAt);
+    if(isNaN(d.getTime())) return "";
+    try{
+      return d.toLocaleString("ar-EG",{weekday:"long",day:"numeric",month:"long",year:"numeric",hour:"2-digit",minute:"2-digit"});
+    }catch(e){ return d.toISOString().slice(0,16).replace("T"," "); }
+  }
+  function durOf(p){
+    var s=Number(p.duration)||0;
+    if(!s) return "";
+    var m=Math.floor(s/60), r=Math.round(s%60);
+    return " · ⏱ "+m+":"+(r<10?"0"+r:r);
+  }
   function card(p){
     var a=el("article","prp");
     var h=el("div","prph");h.appendChild(el("div","prpa","ع"));
     var m=el("div");m.appendChild(el("b",null,NAME));
-    m.appendChild(el("span","prpm2",(p.when||"")+(p.kind?" · "+p.kind:"")));
+    m.appendChild(el("span","prpm2",whenOf(p)+(p.kind?" · "+p.kind:"")+durOf(p)));
     h.appendChild(m);a.appendChild(h);
     var t=el("p","prpt",p.text||"");
     var long=(p.text||"").length>260;
@@ -88,11 +103,36 @@
     }
     hideEmpty();tk();
   }
+  function grab(file){
+    return fetch(file+"?t="+Date.now(),{cache:"no-store"}).then(function(r){return r.json();})["catch"](function(){return null;});
+  }
+  function merge(auto,man){
+    var seen={},out=[];
+    function add(p){
+      if(!p||!p.text)return;
+      var k=String(p.link||p.text||"").slice(0,90);
+      if(seen[k])return;
+      seen[k]=1;out.push(p);
+    }
+    (auto||[]).slice().sort(function(a,b){
+      var ta=a.publishedAt?new Date(a.publishedAt).getTime():0;
+      var tb=b.publishedAt?new Date(b.publishedAt).getTime():0;
+      return tb-ta;
+    }).forEach(add);
+    (man||[]).forEach(add);
+    return out;
+  }
   function load(){
-    try{fetch("pr-posts.json?t="+Date.now(),{cache:"no-store"}).then(function(r){return r.json();})
-      .then(function(d){if(d&&d.posts&&d.posts.length){posts=d.posts.slice(0,3);var L=document.getElementById("prplist");
-        if(L)L.removeAttribute("data-done");var e=document.getElementById("tk");if(e)e.removeAttribute("data-prsig");draw();}})
-      ["catch"](function(){});}catch(e){}
+    try{
+      Promise.all([grab("pr-posts-auto.json"),grab("pr-posts.json")]).then(function(res){
+        var list=merge(res[0]&&res[0].posts,res[1]&&res[1].posts);
+        if(!list.length)return;
+        posts=list.slice(0,3);
+        var L=document.getElementById("prplist");if(L)L.removeAttribute("data-done");
+        var e=document.getElementById("tk");if(e)e.removeAttribute("data-prsig");
+        draw();
+      });
+    }catch(e){}
   }
   function boot(){draw();load();
     if(!window.__prpObs){window.__prpObs=1;
