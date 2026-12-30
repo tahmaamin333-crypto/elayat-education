@@ -383,7 +383,8 @@ def main() -> int:
     marker = OUT / ".last_run"
 
     if event == "schedule":
-        if not (4 <= now.hour <= 9):
+        # الساعة ٥ القاهرة = 3 UTC شتاءً و2 UTC صيفًا؛ بنسمح لحد 7 عشان تأخير جيت هاب
+        if not (5 <= now.hour <= 7):
             log(f"بره نافذة الصبح (الساعة {now.hour}) — مفيش شغل في التشغيلة دي")
             return 0
         if marker.exists() and marker.read_text().strip() == today.strftime("%Y-%m-%d"):
