@@ -1,11 +1,11 @@
 {
- "generatedAt": "2026-12-30T09:16:13Z",
+ "generatedAt": "2026-12-30T10:14:54Z",
  "generator": "tools/fill_available_courses.py",
  "scope": "دورات في مجال التربية والتعليم داخل مصر — الأولوية للجيزة",
  "counts": {
   "candidates": 20,
   "checked": 20,
-  "published": 18
+  "published": 20
  },
  "gizaNote": "gizaedu: بوابة مديرية التربية والتعليم بالجيزة فتحت — مفيش فيها قائمة دورات مقروءة آليًا؛ giza_gov: صفحة التدريب على موقع محافظة الجيزة فتحت (خطة تدريب سقارة — موظفين، مش دورات معلمين)؛ pat_etraining: منصة المعلم فتحت — قائمة الدورات جواها بعد تسجيل الدخول بس؛ pat: الأكاديمية المهنية للمعلمين فتحت — مفيش منها دورات مقروءة آليًا دلوقتي",
  "sources": [
@@ -15,7 +15,7 @@
    "url": "https://www.rwaq.org/",
    "status": "ok",
    "note": "تصنيف التربية ومناهج وطرق التدريس + بحث بكلمات المجال",
-   "published": 8
+   "published": 10
   },
   {
    "id": "maharatech",
@@ -71,7 +71,7 @@
    "id": "a-fce26043",
    "free": null,
    "cert": null,
-   "verifiedAt": "2026-12-30T09:15:48Z"
+   "verifiedAt": "2026-12-30T10:14:47Z"
   },
   {
    "title": "مقياس الموهبة والإبداع",
@@ -87,7 +87,7 @@
    "id": "a-483ed7c3",
    "free": null,
    "cert": null,
-   "verifiedAt": "2026-12-30T09:15:48Z"
+   "verifiedAt": "2026-12-30T10:14:49Z"
   },
   {
    "title": "منهج منتسوري",
@@ -103,7 +103,7 @@
    "id": "a-274e167d",
    "free": null,
    "cert": null,
-   "verifiedAt": "2026-12-30T09:15:48Z"
+   "verifiedAt": "2026-12-30T10:14:49Z"
   },
   {
    "title": "تأهيل معلمي القرآن الكريم لغير الناطقين باللغة العربية (المستوى الثاني)",
@@ -119,7 +119,7 @@
    "id": "a-28a1a439",
    "free": null,
    "cert": null,
-   "verifiedAt": "2026-12-30T09:16:03Z"
+   "verifiedAt": "2026-12-30T10:14:49Z"
   },
   {
    "title": "تأهيل معلمي القرآن الكريم لغير الناطقين باللغة العربية (المستوى الأول)",
@@ -135,7 +135,7 @@
    "id": "a-96108f48",
    "free": null,
    "cert": null,
-   "verifiedAt": "2026-12-30T09:16:06Z"
+   "verifiedAt": "2026-12-30T10:14:49Z"
   },
   {
    "title": "ممارسات تطبيقات الذكاء الاصطناعي في التعليم",
@@ -151,7 +151,23 @@
    "id": "a-26e837a5",
    "free": null,
    "cert": null,
-   "verifiedAt": "2026-12-30T09:16:06Z"
+   "verifiedAt": "2026-12-30T10:14:49Z"
+  },
+  {
+   "title": "تطبيقات جوجل التعليمية",
+   "url": "https://rwaq.org/course/googleappstutorials3/",
+   "provider": "رواق",
+   "source": "rwaq",
+   "topic": "دورات رواق في التربية ومناهج وطرق التدريس",
+   "kind": "دورة",
+   "giza": false,
+   "httpStatus": 200,
+   "finalUrl": "https://rwaq.org/course/googleappstutorials3/",
+   "verifyNote": "العنوان مطابق في الصفحة · مجاني · بشهادة",
+   "id": "a-7fdd62b7",
+   "free": null,
+   "cert": null,
+   "verifiedAt": "2026-12-30T10:14:49Z"
   },
   {
    "title": "تدريس الصرف للناطقين بغير العربية",
@@ -167,7 +183,7 @@
    "id": "a-d28b061a",
    "free": null,
    "cert": null,
-   "verifiedAt": "2026-12-30T09:16:06Z"
+   "verifiedAt": "2026-12-30T10:14:49Z"
   },
   {
    "title": "تَأْهِيْلُ مُعَلِّمِي الْعَرَبِيَّةِ لِغَيْرِ النَّاطِقِيْنَ بِهَا",
@@ -183,7 +199,23 @@
    "id": "a-e5d66ba6",
    "free": null,
    "cert": null,
-   "verifiedAt": "2026-12-30T09:16:06Z"
+   "verifiedAt": "2026-12-30T10:14:49Z"
+  },
+  {
+   "title": "الأسس المكونة للموهبة والتميز والإبداع",
+   "url": "https://rwaq.org/course/course-v1-rwaq-tm101-tm_2026/",
+   "provider": "رواق",
+   "source": "rwaq",
+   "topic": "دورات رواق في التربية ومناهج وطرق التدريس",
+   "kind": "دورة",
+   "giza": false,
+   "httpStatus": 200,
+   "finalUrl": "https://rwaq.org/course/course-v1-rwaq-tm101-tm_2026/",
+   "verifyNote": "العنوان مطابق في الصفحة · مجاني · بشهادة",
+   "id": "a-f1e6d4f5",
+   "free": null,
+   "cert": null,
+   "verifiedAt": "2026-12-30T10:14:50Z"
   },
   {
    "title": "تطبيقات الذكاء الاصطناعي في تكنولوجيا التعليم للمعلمين والمدربين",
@@ -199,7 +231,7 @@
    "id": "a-3c97a590",
    "free": null,
    "cert": null,
-   "verifiedAt": "2026-12-30T09:16:13Z"
+   "verifiedAt": "2026-12-30T10:14:50Z"
   },
   {
    "title": "خريطة وظائف مجال التعليم الإلكتروني بلغة الاشارة",
@@ -215,7 +247,7 @@
    "id": "a-d3ea7d9a",
    "free": null,
    "cert": null,
-   "verifiedAt": "2026-12-30T09:16:13Z"
+   "verifiedAt": "2026-12-30T10:14:50Z"
   },
   {
    "title": "خريطة وظائف مجال التعليم الإلكتروني",
@@ -231,7 +263,7 @@
    "id": "a-1ba8cc21",
    "free": null,
    "cert": null,
-   "verifiedAt": "2026-12-30T09:16:13Z"
+   "verifiedAt": "2026-12-30T10:14:50Z"
   },
   {
    "title": "التصميم التعليمي بلغة الإشارة",
@@ -247,7 +279,7 @@
    "id": "a-8447ddef",
    "free": null,
    "cert": null,
-   "verifiedAt": "2026-12-30T09:16:13Z"
+   "verifiedAt": "2026-12-30T10:14:50Z"
   },
   {
    "title": "التصميم التعليمي",
@@ -263,7 +295,7 @@
    "id": "a-98aaf26d",
    "free": null,
    "cert": null,
-   "verifiedAt": "2026-12-30T09:16:13Z"
+   "verifiedAt": "2026-12-30T10:14:53Z"
   },
   {
    "title": "وظيفة المصمم التعليمي ووظيفة أخصائي تعليم إلكتروني بلغة الاشارة",
@@ -279,7 +311,7 @@
    "id": "a-664bc9f8",
    "free": null,
    "cert": null,
-   "verifiedAt": "2026-12-30T09:16:13Z"
+   "verifiedAt": "2026-12-30T10:14:53Z"
   },
   {
    "title": "وظيفة المصمم التعليمي ووظيفة أخصائي تعليم إلكترونى",
@@ -295,7 +327,7 @@
    "id": "a-0f0875f4",
    "free": null,
    "cert": null,
-   "verifiedAt": "2026-12-30T09:16:13Z"
+   "verifiedAt": "2026-12-30T10:14:53Z"
   },
   {
    "title": "مصمم تعليمى",
@@ -311,7 +343,7 @@
    "id": "a-7a1626e2",
    "free": null,
    "cert": null,
-   "verifiedAt": "2026-12-30T09:16:13Z"
+   "verifiedAt": "2026-12-30T10:14:53Z"
   },
   {
    "title": "نحو ذكاء اصطناعي مسؤول في التعليم",
@@ -327,7 +359,7 @@
    "id": "a-03b976bd",
    "free": null,
    "cert": null,
-   "verifiedAt": "2026-12-30T09:16:13Z"
+   "verifiedAt": "2026-12-30T10:14:53Z"
   },
   {
    "title": "برنامج تدريب المعلمين على مهارات التعلّم الإلكترونى و التدريب عن بعد",
@@ -343,7 +375,7 @@
    "id": "a-44e80797",
    "free": null,
    "cert": null,
-   "verifiedAt": "2026-12-30T09:16:13Z"
+   "verifiedAt": "2026-12-30T10:14:54Z"
   }
  ]
 }
