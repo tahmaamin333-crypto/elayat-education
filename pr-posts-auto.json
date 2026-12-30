@@ -1,0 +1,52 @@
+{
+  "updated": "2026-12-30T14:32:26.151776Z",
+  "source": "teachers-hub/public-relations.json",
+  "note": "منشورات صفحة العلاقات العامة زي ما بيجيبها السكربت كل ساعتين. لو الملف ده فاضي الموقع بيرجع للملف اليدوي pr-posts.json.",
+  "count": 4,
+  "posts": [
+    {
+      "id": "1555995066373436",
+      "text": "استعدادات مكثفة لاستقبال امتحانات نصف العام بإدارة العياط التعليمية ت",
+      "link": "https://www.facebook.com/reel/1555995066373436/?__cft__[0]=AZiZ9V0CUV0aa4nSH8n1Ehy9E33ozaKQjcl4vxyFYc89yBt2XfYA4ROICRxnr4sIJOjStCUrvXLY2vn2SEse9KxoW9K6XYNnk7J0aRb2IXVpbRAf6ZMQtIOFPywBSu52zUQOmHP9X-0T9IakbuSAfQANtKyNwHtqBI47egLOw9WsuYet7r3VEslo63lYPkPFvUgQ",
+      "image": "pr-auto-1555995066373436.jpg",
+      "video": "https://www.facebook.com/reel/1555995066373436/?__cft__[0]=AZiZ9V0CUV0aa4nSH8n1Ehy9E33ozaKQjcl4vxyFYc89yBt2XfYA4ROICRxnr4sIJOjStCUrvXLY2vn2SEse9KxoW9K6XYNnk7J0aRb2IXVpbRAf6ZMQtIOFPywBSu52zUQOmHP9X-0T9IakbuSAfQANtKyNwHtqBI47egLOw9WsuYet7r3VEslo63lYPkPFvUgQ",
+      "duration": 171,
+      "kind": "فيديو",
+      "publishedAt": null,
+      "source": "ادارة العلاقات العامه بادارة العياط"
+    },
+    {
+      "id": "pfbid0WaH17tNGRCrpeZjGGm332usztDo3XaGcLu5GngtbMtLqfYHfK6a38qamxUFAACpsl",
+      "text": "لفتة وفاء وتقدير.. وعطاء لا يُنسى في أجواء يسودها الود والتقدير والاعتزاز و العطاء، أ",
+      "link": "https://www.facebook.com/permalink.php?story_fbid=pfbid0WaH17tNGRCrpeZjGGm332usztDo3XaGcLu5GngtbMtLqfYHfK6a38qamxUFAACpsl&id=100036605847151",
+      "image": "pr-auto-pfbid0WaH17tNGRCrpeZjGGm332usztDo3XaGcLu.jpg",
+      "video": null,
+      "duration": null,
+      "kind": "صورة",
+      "publishedAt": "2026-12-29T15:21:54.000Z",
+      "source": "ادارة العلاقات العامه بادارة العياط"
+    },
+    {
+      "id": "pfbid06Vb6Ry4ZW5w7QctxbJJXuU7WjNJyMxBvea1Cext9AtcPRbWhcoCby6fv2mJbqx8Ml",
+      "text": "جولات ميدانية متواصلة.. متابعة للعملية التعليمية واستعدادات جادة لامتحانات نصف العام في إطار تنفيذ توجيهات ال",
+      "link": "https://www.facebook.com/permalink.php?story_fbid=pfbid06Vb6Ry4ZW5w7QctxbJJXuU7WjNJyMxBvea1Cext9AtcPRbWhcoCby6fv2mJbqx8Ml&id=100036605847151",
+      "image": "pr-auto-pfbid06Vb6Ry4ZW5w7QctxbJJXuU7WjNJyMxBvea.jpg",
+      "video": null,
+      "duration": null,
+      "kind": "صورة",
+      "publishedAt": "2026-12-28T07:49:51.000Z",
+      "source": "ادارة العلاقات العامه بادارة العياط"
+    },
+    {
+      "id": "pfbid0fiARcm4ZBshcQE3vfHPjzVa6E4WPymzyXqwBYipWRASmAtM6k48cyGZcxRQnUTi6l",
+      "text": "متابعة ميدانية مستمرة… وحضور قيادي فاعل لدعم الانضباط والارتقاء بالعملية التعليمية في إطار الحرص على المتابعة الميدانية المستمرة، والوقوف على انتظام سير العملية التعل",
+      "link": "https://www.facebook.com/permalink.php?story_fbid=pfbid0fiARcm4ZBshcQE3vfHPjzVa6E4WPymzyXqwBYipWRASmAtM6k48cyGZcxRQnUTi6l&id=100036605847151",
+      "image": "pr-auto-pfbid0fiARcm4ZBshcQE3vfHPjzVa6E4WPymzyXq.jpg",
+      "video": null,
+      "duration": null,
+      "kind": "صورة",
+      "publishedAt": "2026-12-27T09:27:55.000Z",
+      "source": "ادارة العلاقات العامه بادارة العياط"
+    }
+  ]
+}
