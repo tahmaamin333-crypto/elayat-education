@@ -107,12 +107,16 @@
     return fetch(file+"?t="+Date.now(),{cache:"no-store"}).then(function(r){return r.json();})["catch"](function(){return null;});
   }
   function merge(auto,man){
-    var seen={},out=[];
+    var seen={},out={},order=[];
+    var byLink={};
+    (man||[]).forEach(function(p){ if(p&&p.link) byLink[String(p.link).slice(0,90)]=p; });
     function add(p){
       if(!p||!p.text)return;
       var k=String(p.link||p.text||"").slice(0,90);
       if(seen[k])return;
-      seen[k]=1;out.push(p);
+      var m=byLink[k];
+      if(m&&m.image&&!p.image)p=m;
+      seen[k]=1;out[k]=p;order.push(k);
     }
     (auto||[]).slice().sort(function(a,b){
       var ta=a.publishedAt?new Date(a.publishedAt).getTime():Infinity;
@@ -121,7 +125,7 @@
       return tb-ta;
     }).forEach(add);
     (man||[]).forEach(add);
-    return out;
+    return order.map(function(k){return out[k];});
   }
   function load(){
     try{
