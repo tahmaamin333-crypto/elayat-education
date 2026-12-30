@@ -1,0 +1,52 @@
+name: جورنال اليوم
+
+# بيشتغل كل يوم ٥ الصبح بتوقيت القاهرة.
+# القاهرة UTC+2 في الشتا وUTC+3 في الصيف، فبنحط تشغيلتين (2 و3 UTC)
+# والسكربت نفسه بيشتغل في اللي بيوافق الساعة ٥ بتوقيت القاهرة بس.
+on:
+  schedule:
+    - cron: '0 2,3 * * *'
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/journal.yml'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: journal
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: سحب الملفات
+        uses: actions/checkout@v4
+
+      - name: تنصيب بايثون
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: تنصيب المكتبات
+        run: pip install --quiet --disable-pip-version-check curl_cffi pymupdf pillow
+
+      - name: جلب أعداد الجرايد
+        env:
+          TZ: Africa/Cairo
+        run: python tools/journal/fetch_journal.py
+
+      - name: نشر النتيجة على الموقع
+        run: |
+          git config user.name "journal-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add -A journal
+          if git diff --cached --quiet; then
+            echo "مفيش جديد النهاردة"
+          else
+            git commit -m "جورنال اليوم $(date +%F)"
+            git push
+          fi
