@@ -115,8 +115,9 @@
       seen[k]=1;out.push(p);
     }
     (auto||[]).slice().sort(function(a,b){
-      var ta=a.publishedAt?new Date(a.publishedAt).getTime():0;
-      var tb=b.publishedAt?new Date(b.publishedAt).getTime():0;
+      var ta=a.publishedAt?new Date(a.publishedAt).getTime():Infinity;
+      var tb=b.publishedAt?new Date(b.publishedAt).getTime():Infinity;
+      if(ta===tb)return 0;
       return tb-ta;
     }).forEach(add);
     (man||[]).forEach(add);
