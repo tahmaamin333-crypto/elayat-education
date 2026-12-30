@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30 20:07",
+ "generated_at": "2026-12-30 20:42",
  "date": "2026-12-30",
  "date_label": "الأربعاء 30 ديسمبر 2026",
  "available": 3,
@@ -9,18 +9,23 @@
    "id": "ahram",
    "name": "الأهرام",
    "status": "missing",
+   "cadence": "daily",
    "reason": "موقع الأهرام محمي بحماية Cloudflare وبيرفض طلبات السيرفرات"
   },
   {
    "id": "akhbar",
    "name": "الأخبار",
    "status": "missing",
+   "cadence": "daily",
    "reason": "موقع الجريدة (akhbarelyom.com) مش بينشر العدد الورقي كملف PDF"
   },
   {
    "id": "gomhuria",
    "name": "الجمهورية",
    "status": "ok",
+   "cadence": "daily",
+   "issue_date": "2026-12-30",
+   "issue_label": "30 ديسمبر 2026",
    "pages": 14,
    "thumb": "journal/2026-12-30/gomhuria/thumb-01.jpg",
    "thumbs": [
@@ -44,12 +49,15 @@
    "pdf_mb": 4.0,
    "source": "https://algomhuria.gomhuriaonline.com/",
    "note": "",
-   "fetched_at": "20:07"
+   "fetched_at": "20:42"
   },
   {
    "id": "shorouk",
    "name": "الشروق",
    "status": "ok",
+   "cadence": "daily",
+   "issue_date": "2026-12-30",
+   "issue_label": "30 ديسمبر 2026",
    "pages": 10,
    "thumb": "journal/2026-12-30/shorouk/thumb-01.jpg",
    "thumbs": [
@@ -69,18 +77,22 @@
    "pdf_mb": 2.7,
    "source": "https://www.shorouknews.com/pdf/",
    "note": "الأربعاء 30 ديسمبر 2026",
-   "fetched_at": "20:08"
+   "fetched_at": "20:43"
   },
   {
    "id": "masry",
    "name": "المصري اليوم",
    "status": "missing",
+   "cadence": "daily",
    "reason": "نسخة المصري اليوم الرقمية على PressReader ومحتاجة اشتراك مدفوع"
   },
   {
    "id": "youm7",
    "name": "اليوم السابع",
    "status": "ok",
+   "cadence": "daily",
+   "issue_date": "2026-12-30",
+   "issue_label": "30 ديسمبر 2026",
    "pages": 8,
    "thumb": "journal/2026-12-30/youm7/thumb-01.jpg",
    "thumbs": [
@@ -98,19 +110,21 @@
    "pdf_mb": 1.8,
    "source": "https://issuu.com/youm7/docs/_30-12-2026",
    "note": "8 صفحة",
-   "fetched_at": "20:08"
+   "fetched_at": "20:43"
   },
   {
    "id": "wafd",
    "name": "الوفد",
    "status": "missing",
+   "cadence": "daily",
    "reason": "موقع الوفد محمي بحماية Cloudflare وبيرفض طلبات السيرفرات"
   },
   {
    "id": "aqidati",
    "name": "عقيدتي",
    "status": "missing",
-   "reason": "عقيدتي أسبوعية، ومفيش عدد رقمي ليوم النهاردة على موقعها"
+   "cadence": "weekly",
+   "reason": "عقيدتي أسبوعية، ومفيش عدد ورقي رقمي متاح على موقعها — بتعرض مقالات بس"
   }
  ]
 }
