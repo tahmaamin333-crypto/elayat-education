@@ -106,15 +106,32 @@
   function grab(file){
     return fetch(file+"?t="+Date.now(),{cache:"no-store"}).then(function(r){return r.json();})["catch"](function(){return null;});
   }
+  function normText(t){
+    return String(t||"")
+      .replace(/[\u064B-\u0652\u0640]/g,"")
+      .replace(/[\u0623\u0625\u0622\u0671]/g,"\u0627")
+      .replace(/\u0649/g,"\u064A")
+      .replace(/\u0626/g,"\u064A")
+      .replace(/\u0624/g,"\u0648")
+      .replace(/\u0629/g,"\u0647")
+      .replace(/[^\u0600-\u06FF0-9a-zA-Z]+/g," ")
+      .replace(/\s+/g," ")
+      .trim();
+  }
+  function keyOf(p){
+    var t=normText(p&&p.text);
+    if(t.length>=25) return "t:"+t.slice(0,40);
+    return "l:"+String((p&&p.link)||"").split("?")[0].replace(/\/$/,"").slice(0,90);
+  }
   function merge(auto,man){
     var seen={},out={},order=[];
-    var byLink={};
-    (man||[]).forEach(function(p){ if(p&&p.link) byLink[String(p.link).split("?")[0].replace(/\/$/,"").slice(0,90)]=p; });
+    var byKey={};
+    (man||[]).forEach(function(p){ if(p) byKey[keyOf(p)]=p; });
     function add(p){
       if(!p||!p.text)return;
-      var k=String(p.link||p.text||"").split("?")[0].replace(/\/$/,"").slice(0,90);
+      var k=keyOf(p);
       if(seen[k])return;
-      var m=byLink[k];
+      var m=byKey[k];
       if(m&&m.image)p=m;
       seen[k]=1;out[k]=p;order.push(k);
     }
@@ -127,6 +144,7 @@
     (man||[]).forEach(add);
     return order.map(function(k){return out[k];});
   }
+
   function load(){
     try{
       Promise.all([grab("pr-posts-auto.json"),grab("pr-posts.json")]).then(function(res){
