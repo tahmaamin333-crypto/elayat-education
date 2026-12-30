@@ -27,14 +27,22 @@
 
     var list = $('list');
     list.innerHTML = '';
-    DATA.papers.forEach(function (p) {
+    var avail = DATA.papers.filter(function (p) { return p.status === 'ok'; });
+    var missing = DATA.papers.filter(function (p) { return p.status !== 'ok'; });
+    avail.forEach(function (p) {
       var card = document.createElement('div');
       card.className = 'card' + (p.status === 'ok' ? '' : ' miss');
       if (p.status === 'ok') {
         var weekly = p.cadence === 'weekly';
-        var meta = (weekly ? 'أسبوعية · عدد ' + esc(p.issue_label || p.issue_date || '') + ' · ' : '') +
-          p.pages + ' صفحة · PDF ' + (p.pdf_mb || '') + ' ميجا' +
-          (p.note ? ' · ' + esc(p.note) : '');
+        var meta;
+        if (p.mode === 'screenshots') {
+          meta = 'صور من المتصفح — ' + p.pages + ' من ' + (p.pages_total || p.pages) + ' صفحة' +
+            (p.note ? ' · ' + esc(p.note) : '');
+        } else {
+          meta = (weekly ? 'أسبوعية · عدد ' + esc(p.issue_label || p.issue_date || '') + ' · ' : '') +
+            p.pages + ' صفحة · PDF ' + (p.pdf_mb || '') + ' ميجا' +
+            (p.note ? ' · ' + esc(p.note) : '');
+        }
         card.innerHTML =
           '<img class="cv" loading="lazy" alt="' + esc(p.name) + '" src="' + esc(p.thumb) + '">' +
           '<div class="body">' +
@@ -43,7 +51,7 @@
             '<div class="meta">' + meta + '</div>' +
             '<div class="acts">' +
               '<button class="btn p" data-open="' + esc(p.id) + '">اقرأ العدد</button>' +
-              '<a class="btn o" href="' + esc(p.pdf) + '" target="_blank" rel="noopener" download>تحميل PDF</a>' +
+              (p.pdf ? '<a class="btn o" href="' + esc(p.pdf) + '" target="_blank" rel="noopener" download>تحميل PDF</a>' : '') +
             '</div>' +
           '</div>';
       } else {
@@ -56,6 +64,21 @@
       }
       list.appendChild(card);
     });
+
+    if (missing.length) {
+      var box = document.createElement('details');
+      box.className = 'missbox';
+      var sum = document.createElement('summary');
+      sum.textContent = 'مش متاح النهاردة (' + missing.length + ')';
+      box.appendChild(sum);
+      missing.forEach(function (p) {
+        var row = document.createElement('div');
+        row.className = 'mrow';
+        row.innerHTML = '<b>' + esc(p.name) + '</b> — ' + esc(p.reason || 'مش قادرين نجيب عدد النهاردة');
+        box.appendChild(row);
+      });
+      list.appendChild(box);
+    }
 
     Array.prototype.forEach.call(list.querySelectorAll('[data-open]'), function (b) {
       b.onclick = function () {
