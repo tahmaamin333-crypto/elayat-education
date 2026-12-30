@@ -33,7 +33,7 @@ from PIL import Image
 
 ROOT = Path(__file__).resolve().parents[2]
 OUT = ROOT / "journal"
-KEEP_DAYS = 1          # عدد الأيام اللي بنحتفظ بيها (اليوم الحالي فقط)
+KEEP_DAYS = 2          # عدد الأيام اللي بنحتفظ بيها (النهاردة وإمبارح)
 PAGE_W = 1000          # عرض صورة الصفحة اللي بتتعرض على الموقع
 THUMB_W = 300          # عرض الصورة المصغّرة
 JPEG_Q = 70
@@ -361,13 +361,17 @@ def publish(spec: dict, data: dict, day_dir: Path, today: datetime) -> dict:
 
 
 def prune(keep_dir: Path) -> None:
+    """بنسيب آخر KEEP_DAYS أيام بس ونمسح الأقدم."""
     if not OUT.is_dir():
         return
-    for child in sorted(OUT.iterdir()):
-        if child.is_dir() and re.fullmatch(r"\d{4}-\d{2}-\d{2}", child.name):
-            if child.name != keep_dir.name:
-                shutil.rmtree(child, ignore_errors=True)
-                log(f"مسحنا مجلد قديم: {child.name}")
+    days = sorted((c for c in OUT.iterdir()
+                   if c.is_dir() and re.fullmatch(r"\d{4}-\d{2}-\d{2}", c.name)),
+                  key=lambda c: c.name, reverse=True)
+    keep = {d.name for d in days[:KEEP_DAYS]} | {keep_dir.name}
+    for child in days:
+        if child.name not in keep:
+            shutil.rmtree(child, ignore_errors=True)
+            log(f"مسحنا مجلد قديم: {child.name}")
 
 
 def main() -> int:
