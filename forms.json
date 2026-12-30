@@ -1,9 +1,9 @@
 {
- "generatedAt": "2026-12-29T23:10:04.502Z",
+ "generatedAt": "2026-12-30T00:11:27.080Z",
  "note": "نماذج PDF جاهزة للطباعة. «رسمي» = موقع حكومي/تعليمي (gov.eg أو edu.eg)، «غير رسمي» = موقع آخر. الموقع بيفتح رابط المصدر ومش بيستضيف نسخة.",
  "total": 309,
  "dead": 0,
- "keptFromPrevious": 254,
+ "keptFromPrevious": 268,
  "cats": [
   {
    "id": "leave",
@@ -108,8 +108,8 @@
   {
    "url": "http://www.benisuef.gov.eg/DocLib9/Forms/AllItems.aspx",
    "note": "مديرية التربية والتعليم ببني سويف - نماذج الخدمات",
-   "status": "ok",
-   "found": 14
+   "status": "unreachable",
+   "found": 0
   },
   {
    "url": "http://www.monofeya.gov.eg/HaykalTanzemy/moderity/education/khadamat/Lists/List/AllItems.aspx",
@@ -2343,7 +2343,8 @@
    "host": "benisuef.gov.eg",
    "source": "مديرية التربية والتعليم ببني سويف - نماذج الخدمات",
    "sourceUrl": "http://www.benisuef.gov.eg/DocLib9/Forms/AllItems.aspx",
-   "firstSeen": "2026-12-25T18:21:16.896Z"
+   "firstSeen": "2026-12-25T18:21:16.896Z",
+   "keptFromPrevious": true
   },
   {
    "title": "طلب عقد لجنة خاصة لامتحان طالب مريض.pdf",
@@ -2465,7 +2466,8 @@
    "host": "benisuef.gov.eg",
    "source": "مديرية التربية والتعليم ببني سويف - نماذج الخدمات",
    "sourceUrl": "http://www.benisuef.gov.eg/DocLib9/Forms/AllItems.aspx",
-   "firstSeen": "2026-12-25T18:21:16.896Z"
+   "firstSeen": "2026-12-25T18:21:16.896Z",
+   "keptFromPrevious": true
   },
   {
    "title": "طلب اعادة قيد طالب بالمدرسة فصل بسبب الغياب",
@@ -2498,7 +2500,8 @@
    "host": "benisuef.gov.eg",
    "source": "مديرية التربية والتعليم ببني سويف - نماذج الخدمات",
    "sourceUrl": "http://www.benisuef.gov.eg/DocLib9/Forms/AllItems.aspx",
-   "firstSeen": "2026-12-25T18:21:16.896Z"
+   "firstSeen": "2026-12-25T18:21:16.896Z",
+   "keptFromPrevious": true
   },
   {
    "title": "طلب الاعتذار عن اداء الامتحانات.pdf",
@@ -3350,7 +3353,8 @@
    "host": "benisuef.gov.eg",
    "source": "مديرية التربية والتعليم ببني سويف - نماذج الخدمات",
    "sourceUrl": "http://www.benisuef.gov.eg/DocLib9/Forms/AllItems.aspx",
-   "firstSeen": "2026-12-25T18:21:16.896Z"
+   "firstSeen": "2026-12-25T18:21:16.896Z",
+   "keptFromPrevious": true
   },
   {
    "title": "طلب صرف تأمين الحوادث لطلبة وطالبات المدارس.pdf",
@@ -3550,7 +3554,8 @@
    "host": "benisuef.gov.eg",
    "source": "مديرية التربية والتعليم ببني سويف - نماذج الخدمات",
    "sourceUrl": "http://www.benisuef.gov.eg/DocLib9/Forms/AllItems.aspx",
-   "firstSeen": "2026-12-25T18:21:16.896Z"
+   "firstSeen": "2026-12-25T18:21:16.896Z",
+   "keptFromPrevious": true
   },
   {
    "title": "طلب استخراج شهادة محو الأمية.pdf",
@@ -3583,7 +3588,8 @@
    "host": "benisuef.gov.eg",
    "source": "مديرية التربية والتعليم ببني سويف - نماذج الخدمات",
    "sourceUrl": "http://www.benisuef.gov.eg/DocLib9/Forms/AllItems.aspx",
-   "firstSeen": "2026-12-25T18:21:16.896Z"
+   "firstSeen": "2026-12-25T18:21:16.896Z",
+   "keptFromPrevious": true
   },
   {
    "title": "طلب الالتحاق بالتعليم الثانوي العام للطلبة المرضى المقبولين بالتعليم الفني.pdf",
@@ -3605,7 +3611,8 @@
    "host": "benisuef.gov.eg",
    "source": "مديرية التربية والتعليم ببني سويف - نماذج الخدمات",
    "sourceUrl": "http://www.benisuef.gov.eg/DocLib9/Forms/AllItems.aspx",
-   "firstSeen": "2026-12-25T18:21:16.896Z"
+   "firstSeen": "2026-12-25T18:21:16.896Z",
+   "keptFromPrevious": true
   },
   {
    "title": "طلب الالتحاق بمرحلة (رياض الأطفال التعليم الأساسى )",
@@ -3616,7 +3623,8 @@
    "host": "benisuef.gov.eg",
    "source": "مديرية التربية والتعليم ببني سويف - نماذج الخدمات",
    "sourceUrl": "http://www.benisuef.gov.eg/DocLib9/Forms/AllItems.aspx",
-   "firstSeen": "2026-12-25T18:21:16.896Z"
+   "firstSeen": "2026-12-25T18:21:16.896Z",
+   "keptFromPrevious": true
   },
   {
    "title": "طلب الالتحاق بمرحلة التعليم الثانوى ( العام  الفنى(",
@@ -3627,7 +3635,8 @@
    "host": "benisuef.gov.eg",
    "source": "مديرية التربية والتعليم ببني سويف - نماذج الخدمات",
    "sourceUrl": "http://www.benisuef.gov.eg/DocLib9/Forms/AllItems.aspx",
-   "firstSeen": "2026-12-25T18:21:16.896Z"
+   "firstSeen": "2026-12-25T18:21:16.896Z",
+   "keptFromPrevious": true
   },
   {
    "title": "طلب الالتحاق بمرحلة التعليم الثانوي - فني.pdf",
@@ -3682,7 +3691,8 @@
    "host": "benisuef.gov.eg",
    "source": "مديرية التربية والتعليم ببني سويف - نماذج الخدمات",
    "sourceUrl": "http://www.benisuef.gov.eg/DocLib9/Forms/AllItems.aspx",
-   "firstSeen": "2026-12-25T18:21:16.896Z"
+   "firstSeen": "2026-12-25T18:21:16.896Z",
+   "keptFromPrevious": true
   },
   {
    "title": "طلب التحاق طالب مصرى عائد من الخارج باحدى المدارس الرسمية",
@@ -3717,7 +3727,8 @@
    "host": "benisuef.gov.eg",
    "source": "مديرية التربية والتعليم ببني سويف - نماذج الخدمات",
    "sourceUrl": "http://www.benisuef.gov.eg/DocLib9/Forms/AllItems.aspx",
-   "firstSeen": "2026-12-25T18:21:16.896Z"
+   "firstSeen": "2026-12-25T18:21:16.896Z",
+   "keptFromPrevious": true
   },
   {
    "title": "طلب الحاق طالب وافد من الخارج بالمدارس الرسمية.pdf",
@@ -3816,7 +3827,8 @@
    "host": "benisuef.gov.eg",
    "source": "مديرية التربية والتعليم ببني سويف - نماذج الخدمات",
    "sourceUrl": "http://www.benisuef.gov.eg/DocLib9/Forms/AllItems.aspx",
-   "firstSeen": "2026-12-25T18:21:16.896Z"
+   "firstSeen": "2026-12-25T18:21:16.896Z",
+   "keptFromPrevious": true
   },
   {
    "title": "طلب تحويل طالب من التعليم الأزهرى للتعليم العام.pdf",
@@ -3860,7 +3872,8 @@
    "host": "benisuef.gov.eg",
    "source": "مديرية التربية والتعليم ببني سويف - نماذج الخدمات",
    "sourceUrl": "http://www.benisuef.gov.eg/DocLib9/Forms/AllItems.aspx",
-   "firstSeen": "2026-12-25T18:21:16.896Z"
+   "firstSeen": "2026-12-25T18:21:16.896Z",
+   "keptFromPrevious": true
   },
   {
    "title": "طلب تحويل من التعليم الأزهرى إلى التعليم العام.pdf",
@@ -3904,7 +3917,8 @@
    "host": "benisuef.gov.eg",
    "source": "مديرية التربية والتعليم ببني سويف - نماذج الخدمات",
    "sourceUrl": "http://www.benisuef.gov.eg/DocLib9/Forms/AllItems.aspx",
-   "firstSeen": "2026-12-25T18:21:16.896Z"
+   "firstSeen": "2026-12-25T18:21:16.896Z",
+   "keptFromPrevious": true
   },
   {
    "title": "فئات تحصيل مبالغ الرسوم ومقابل الخدمات لطلاب الخدمات الثانوي العام",
