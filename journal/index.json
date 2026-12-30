@@ -1,0 +1,116 @@
+{
+ "generated_at": "2026-12-30 20:07",
+ "date": "2026-12-30",
+ "date_label": "الأربعاء 30 ديسمبر 2026",
+ "available": 3,
+ "total": 8,
+ "papers": [
+  {
+   "id": "ahram",
+   "name": "الأهرام",
+   "status": "missing",
+   "reason": "موقع الأهرام محمي بحماية Cloudflare وبيرفض طلبات السيرفرات"
+  },
+  {
+   "id": "akhbar",
+   "name": "الأخبار",
+   "status": "missing",
+   "reason": "موقع الجريدة (akhbarelyom.com) مش بينشر العدد الورقي كملف PDF"
+  },
+  {
+   "id": "gomhuria",
+   "name": "الجمهورية",
+   "status": "ok",
+   "pages": 14,
+   "thumb": "journal/2026-12-30/gomhuria/thumb-01.jpg",
+   "thumbs": [
+    "journal/2026-12-30/gomhuria/thumb-01.jpg",
+    "journal/2026-12-30/gomhuria/thumb-02.jpg",
+    "journal/2026-12-30/gomhuria/thumb-03.jpg",
+    "journal/2026-12-30/gomhuria/thumb-04.jpg",
+    "journal/2026-12-30/gomhuria/thumb-05.jpg",
+    "journal/2026-12-30/gomhuria/thumb-06.jpg",
+    "journal/2026-12-30/gomhuria/thumb-07.jpg",
+    "journal/2026-12-30/gomhuria/thumb-08.jpg",
+    "journal/2026-12-30/gomhuria/thumb-09.jpg",
+    "journal/2026-12-30/gomhuria/thumb-10.jpg",
+    "journal/2026-12-30/gomhuria/thumb-11.jpg",
+    "journal/2026-12-30/gomhuria/thumb-12.jpg",
+    "journal/2026-12-30/gomhuria/thumb-13.jpg",
+    "journal/2026-12-30/gomhuria/thumb-14.jpg"
+   ],
+   "dir": "journal/2026-12-30/gomhuria",
+   "pdf": "journal/2026-12-30/gomhuria/edition.pdf",
+   "pdf_mb": 4.0,
+   "source": "https://algomhuria.gomhuriaonline.com/",
+   "note": "",
+   "fetched_at": "20:07"
+  },
+  {
+   "id": "shorouk",
+   "name": "الشروق",
+   "status": "ok",
+   "pages": 10,
+   "thumb": "journal/2026-12-30/shorouk/thumb-01.jpg",
+   "thumbs": [
+    "journal/2026-12-30/shorouk/thumb-01.jpg",
+    "journal/2026-12-30/shorouk/thumb-02.jpg",
+    "journal/2026-12-30/shorouk/thumb-03.jpg",
+    "journal/2026-12-30/shorouk/thumb-04.jpg",
+    "journal/2026-12-30/shorouk/thumb-05.jpg",
+    "journal/2026-12-30/shorouk/thumb-06.jpg",
+    "journal/2026-12-30/shorouk/thumb-07.jpg",
+    "journal/2026-12-30/shorouk/thumb-08.jpg",
+    "journal/2026-12-30/shorouk/thumb-09.jpg",
+    "journal/2026-12-30/shorouk/thumb-10.jpg"
+   ],
+   "dir": "journal/2026-12-30/shorouk",
+   "pdf": "journal/2026-12-30/shorouk/edition.pdf",
+   "pdf_mb": 2.7,
+   "source": "https://www.shorouknews.com/pdf/",
+   "note": "الأربعاء 30 ديسمبر 2026",
+   "fetched_at": "20:08"
+  },
+  {
+   "id": "masry",
+   "name": "المصري اليوم",
+   "status": "missing",
+   "reason": "نسخة المصري اليوم الرقمية على PressReader ومحتاجة اشتراك مدفوع"
+  },
+  {
+   "id": "youm7",
+   "name": "اليوم السابع",
+   "status": "ok",
+   "pages": 8,
+   "thumb": "journal/2026-12-30/youm7/thumb-01.jpg",
+   "thumbs": [
+    "journal/2026-12-30/youm7/thumb-01.jpg",
+    "journal/2026-12-30/youm7/thumb-02.jpg",
+    "journal/2026-12-30/youm7/thumb-03.jpg",
+    "journal/2026-12-30/youm7/thumb-04.jpg",
+    "journal/2026-12-30/youm7/thumb-05.jpg",
+    "journal/2026-12-30/youm7/thumb-06.jpg",
+    "journal/2026-12-30/youm7/thumb-07.jpg",
+    "journal/2026-12-30/youm7/thumb-08.jpg"
+   ],
+   "dir": "journal/2026-12-30/youm7",
+   "pdf": "journal/2026-12-30/youm7/edition.pdf",
+   "pdf_mb": 1.8,
+   "source": "https://issuu.com/youm7/docs/_30-12-2026",
+   "note": "8 صفحة",
+   "fetched_at": "20:08"
+  },
+  {
+   "id": "wafd",
+   "name": "الوفد",
+   "status": "missing",
+   "reason": "موقع الوفد محمي بحماية Cloudflare وبيرفض طلبات السيرفرات"
+  },
+  {
+   "id": "aqidati",
+   "name": "عقيدتي",
+   "status": "missing",
+   "reason": "عقيدتي أسبوعية، ومفيش عدد رقمي ليوم النهاردة على موقعها"
+  }
+ ]
+}
