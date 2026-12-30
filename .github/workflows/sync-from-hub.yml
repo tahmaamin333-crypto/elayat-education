@@ -61,3 +61,77 @@ jobs:
           done
           echo "فشل الرفع بعد 3 محاولات"
           exit 1
+
+      - name: تجهيز منشورات العلاقات العامة من teachers-hub
+        run: |
+          python3 - <<'PYEOF'
+          import json, urllib.request, datetime
+          BASE = "https://raw.githubusercontent.com/tahmaamin333-crypto/teachers-hub/main"
+          def get(u):
+              req = urllib.request.Request(u, headers={"User-Agent": "sync-bot"})
+              return urllib.request.urlopen(req, timeout=40).read()
+          try:
+              d = json.loads(get(BASE + "/public-relations.json").decode("utf-8"))
+          except Exception as e:
+              print("تعذر تنزيل منشورات العلاقات العامة:", e)
+              raise SystemExit(0)
+          posts = d.get("posts") or []
+          out = []
+          for p in posts[:6]:
+              img = p.get("image") or ""
+              local = ""
+              if img:
+                  try:
+                      b = get(BASE + "/" + img.lstrip("/"))
+                      if 2000 < len(b) < 4000000:
+                          name = "pr-auto-" + str(p.get("id"))[:40] + ".jpg"
+                          open(name, "wb").write(b)
+                          local = name
+                      else:
+                          print("صورة مرفوضة (حجم)", p.get("id"))
+                  except Exception as e:
+                      print("صورة فشلت", p.get("id"), e)
+              out.append({
+                  "id": p.get("id"),
+                  "text": p.get("text") or "",
+                  "link": p.get("url"),
+                  "image": local or None,
+                  "video": p.get("video") or None,
+                  "duration": p.get("duration") or None,
+                  "kind": p.get("kind") or "صورة",
+                  "publishedAt": p.get("publishedAt"),
+                  "source": p.get("sourceName") or ""
+              })
+          if not out:
+              print("مفيش منشورات من الصفحة — الملف اليدوي pr-posts.json هو اللي شغال")
+              raise SystemExit(0)
+          doc = {
+              "updated": datetime.datetime.utcnow().isoformat() + "Z",
+              "source": "teachers-hub/public-relations.json",
+              "note": "منشورات صفحة العلاقات العامة زي ما بيجيبها السكربت كل ساعتين. لو الملف ده فاضي الموقع بيرجع للملف اليدوي pr-posts.json.",
+              "count": len(out),
+              "posts": out
+          }
+          json.dump(doc, open("pr-posts-auto.json", "w", encoding="utf-8"), ensure_ascii=False, indent=2)
+          print("كتب pr-posts-auto.json بعدد", len(out))
+          PYEOF
+
+      - name: حفظ منشورات العلاقات العامة
+        run: |
+          if [ ! -f pr-posts-auto.json ]; then echo "مفيش ملف جديد"; exit 0; fi
+          git config user.name "pr-sync-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add pr-posts-auto.json pr-auto-*.jpg 2>/dev/null || true
+          if git diff --staged --quiet; then
+            echo "مفيش تغيير في منشورات العلاقات العامة"
+            exit 0
+          fi
+          git commit -m "منشورات العلاقات العامة تلقائي"
+          for i in 1 2 3; do
+            if git pull --rebase --autostash origin main && git push; then
+              exit 0
+            fi
+            sleep 5
+          done
+          echo "فشل الرفع بعد 3 محاولات"
+          exit 1
