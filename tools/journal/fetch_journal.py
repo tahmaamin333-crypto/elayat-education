@@ -38,6 +38,7 @@ PAGE_W = 1000          # عرض صورة الصفحة اللي بتتعرض عل
 THUMB_W = 300          # عرض الصورة المصغّرة
 JPEG_Q = 70
 THUMB_Q = 65
+WEEKLY_MAX_AGE_DAYS = 21   # أقدم عدد أسبوعي نقبله
 CAIRO_OFFSET_H = 2     # القاهرة UTC+2 شتاء / UTC+3 صيف — بنحسبها من التاريخ
 
 UA = ("Mozilla/5.0 (Linux; Android 13; Pixel 7) AppleWebKit/537.36 "
@@ -292,22 +293,37 @@ def fetch_wafd(today: datetime) -> dict:
 
 
 def fetch_aqidati(today: datetime) -> dict:
+    """عقيدتي أسبوعية: بندوّر على آخر عدد ورقي متاح (مش شرط عدد النهاردة)."""
     api = ("https://aqidati.gomhuriaonline.com/wp-json/wp/v2/media"
-           "?per_page=40&mime_type=application/pdf&orderby=date&order=desc")
+           "?per_page=100&mime_type=application/pdf&orderby=date&order=desc")
     try:
         r = get(api, timeout=30)
         items = json.loads(r.content.decode("utf-8", "surrogateescape")) if r.status_code == 200 else []
     except Exception:
         items = []
+
+    best = None
     for it in items:
         fname = urllib.parse.unquote((it.get("source_url") or "").rsplit("/", 1)[-1])
-        if name_has_date(fname, today):
-            url = urllib.parse.quote(it["source_url"], safe=":/?&=%")
-            pdf = get(url, timeout=180)
-            if pdf.content[:4] == b"%PDF":
-                return {"pdf": pdf.content,
-                        "source": "https://aqidati.gomhuriaonline.com/", "note": ""}
-    raise Missing("عقيدتي أسبوعية، ومفيش عدد رقمي ليوم النهاردة على موقعها")
+        n = norm_digits(fname)
+        m = re.search(r"(\d{1,2})[-_ ]?(\d{1,2})[-_ ]?(20\d{2})", n)
+        if not m:
+            continue
+        try:
+            d = datetime(int(m.group(3)), int(m.group(2)), int(m.group(1)))
+        except Exception:
+            continue
+        if best is None or d > best[0]:
+            best = (d, it)
+
+    if best and (today - best[0]).days <= WEEKLY_MAX_AGE_DAYS:
+        d, it = best
+        url = urllib.parse.quote(it["source_url"], safe=":/?&=%")
+        pdf = get(url, timeout=180)
+        if pdf.content[:4] == b"%PDF":
+            return {"pdf": pdf.content, "source": "https://aqidati.gomhuriaonline.com/",
+                    "note": "", "issue_date": d}
+    raise Missing("عقيدتي أسبوعية، ومفيش عدد ورقي رقمي متاح على موقعها — بتعرض مقالات بس")
 
 
 PAPERS = [
@@ -318,13 +334,15 @@ PAPERS = [
     {"id": "masry",    "name": "المصري اليوم", "fetch": fetch_masry},
     {"id": "youm7",    "name": "اليوم السابع", "fetch": fetch_youm7},
     {"id": "wafd",     "name": "الوفد",        "fetch": fetch_wafd},
-    {"id": "aqidati",  "name": "عقيدتي",       "fetch": fetch_aqidati},
+    {"id": "aqidati",  "name": "عقيدتي",       "fetch": fetch_aqidati, "cadence": "weekly"},
 ]
 
 
 # ---------------------------------------------------------------- publish
 
 def publish(spec: dict, data: dict, day_dir: Path, today: datetime) -> dict:
+    cadence = spec.get("cadence", "daily")
+    issue_date = data.get("issue_date") or today
     paper_dir = day_dir / spec["id"]
     paper_dir.mkdir(parents=True, exist_ok=True)
 
@@ -348,6 +366,9 @@ def publish(spec: dict, data: dict, day_dir: Path, today: datetime) -> dict:
         "id": spec["id"],
         "name": spec["name"],
         "status": "ok",
+        "cadence": cadence,
+        "issue_date": issue_date.strftime("%Y-%m-%d"),
+        "issue_label": f"{issue_date.day} {AR_MONTHS[issue_date.month - 1]} {issue_date.year}",
         "pages": len(pages),
         "thumb": thumbs[0],
         "thumbs": thumbs,
@@ -405,10 +426,11 @@ def main() -> int:
             log(f"✔ {spec['name']}: {entry['pages']} صفحة ({entry['pdf_mb']} ميجا)")
         except Missing as exc:
             entry = {"id": spec["id"], "name": spec["name"], "status": "missing",
-                     "reason": str(exc)}
+                     "cadence": spec.get("cadence", "daily"), "reason": str(exc)}
             log(f"✘ {spec['name']}: {exc}")
         except Exception as exc:  # أي خطأ غير متوقع ما يوقفش باقي الجرايد
             entry = {"id": spec["id"], "name": spec["name"], "status": "missing",
+                     "cadence": spec.get("cadence", "daily"),
                      "reason": "حصل خطأ غير متوقع أثناء محاولة جلب العدد"}
             log(f"✘ {spec['name']}: خطأ غير متوقع — {exc}")
             traceback.print_exc()
