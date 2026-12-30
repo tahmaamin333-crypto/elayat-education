@@ -46,7 +46,8 @@ def send_message(token: str, chat: str, text: str) -> tuple[int, str]:
                  {"Content-Type": "application/x-www-form-urlencoded"})
 
 
-def send_document(token: str, chat: str, path: Path, caption: str) -> tuple[int, str]:
+def send_document(token: str, chat: str, path: Path, caption: str,
+                  filename: str | None = None) -> tuple[int, str]:
     boundary = "----journal" + uuid.uuid4().hex
     parts: list[bytes] = []
 
@@ -58,9 +59,10 @@ def send_document(token: str, chat: str, path: Path, caption: str) -> tuple[int,
     field("chat_id", chat)
     if caption:
         field("caption", caption[:1000])
+    fname = filename or path.name
     parts.append(
         (f"--{boundary}\r\nContent-Disposition: form-data; name=\"document\"; "
-         f"filename=\"{path.name}\"\r\nContent-Type: application/pdf\r\n\r\n").encode("utf-8"))
+         f"filename=\"{fname}\"\r\nContent-Type: application/pdf\r\n\r\n").encode("utf-8"))
     parts.append(path.read_bytes())
     parts.append(f"\r\n--{boundary}--\r\n".encode("utf-8"))
 
@@ -105,7 +107,8 @@ def main() -> int:
 
     for p in ok:
         path = ROOT / p["pdf"]
-        code, body = send_document(token, chat, path, issue_line(p, day_label))
+        fname = f"{p['id']}-{p.get('issue_date') or idx.get('date')}.pdf"
+        code, body = send_document(token, chat, path, issue_line(p, day_label), fname)
         print(f"تليجرام (ملف {p['name']}):", code, body)
         time.sleep(1)
     return 0
