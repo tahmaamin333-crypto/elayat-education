@@ -31,12 +31,16 @@
       var card = document.createElement('div');
       card.className = 'card' + (p.status === 'ok' ? '' : ' miss');
       if (p.status === 'ok') {
+        var weekly = p.cadence === 'weekly';
+        var meta = (weekly ? 'أسبوعية · عدد ' + esc(p.issue_label || p.issue_date || '') + ' · ' : '') +
+          p.pages + ' صفحة · PDF ' + (p.pdf_mb || '') + ' ميجا' +
+          (p.note ? ' · ' + esc(p.note) : '');
         card.innerHTML =
           '<img class="cv" loading="lazy" alt="' + esc(p.name) + '" src="' + esc(p.thumb) + '">' +
           '<div class="body">' +
-            '<div class="nm">' + esc(p.name) + '<span class="badge ok">متاحة</span></div>' +
-            '<div class="meta">' + p.pages + ' صفحة · PDF ' + (p.pdf_mb || '') + ' ميجا' +
-              (p.note ? ' · ' + esc(p.note) : '') + '</div>' +
+            '<div class="nm">' + esc(p.name) +
+              '<span class="badge ' + (weekly ? 'wk' : 'ok') + '">' + (weekly ? 'أسبوعية' : 'متاحة') + '</span></div>' +
+            '<div class="meta">' + meta + '</div>' +
             '<div class="acts">' +
               '<button class="btn p" data-open="' + esc(p.id) + '">اقرأ العدد</button>' +
               '<a class="btn o" href="' + esc(p.pdf) + '" target="_blank" rel="noopener" download>تحميل PDF</a>' +
@@ -77,7 +81,8 @@
     pg.textContent = p.pages + ' صفحة';
     box.appendChild(pg);
 
-    $('vt').textContent = p.name + ' — ' + (DATA.date_label || DATA.date || '');
+    $('vt').textContent = p.name + ' — ' +
+      (p.cadence === 'weekly' ? 'عدد ' + (p.issue_label || p.issue_date || '') : (DATA.date_label || DATA.date || ''));
     $('vp').href = p.pdf;
     $('vw').className = 'vw on';
     box.scrollTop = 0;
