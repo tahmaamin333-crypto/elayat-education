@@ -115,7 +115,7 @@
       var k=String(p.link||p.text||"").slice(0,90);
       if(seen[k])return;
       var m=byLink[k];
-      if(m&&m.image&&!p.image)p=m;
+      if(m&&m.image)p=m;
       seen[k]=1;out[k]=p;order.push(k);
     }
     (auto||[]).slice().sort(function(a,b){
