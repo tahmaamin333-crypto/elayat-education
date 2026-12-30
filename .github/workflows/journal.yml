@@ -39,6 +39,17 @@ jobs:
           TZ: Africa/Cairo
         run: python tools/journal/fetch_journal.py
 
+      - name: إرسال الأعداد على تليجرام
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: |
+          if [ -f "${RUNNER_TEMP}/journal-ran" ]; then
+            python tools/journal/send_telegram.py || true
+          else
+            echo "التشغيلة دي ما جابتش أعداد — مفيش إرسال"
+          fi
+
       - name: نشر النتيجة على الموقع
         run: |
           git config user.name "journal-bot"
