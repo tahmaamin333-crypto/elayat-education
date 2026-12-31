@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31 05:34",
+ "generated_at": "2026-12-31 10:42",
  "date": "2026-12-31",
  "date_label": "الخميس 31 ديسمبر 2026",
  "available": 2,
@@ -53,7 +53,7 @@
    "pdf_mb": 5.1,
    "source": "https://algomhuria.gomhuriaonline.com/",
    "note": "",
-   "fetched_at": "05:34"
+   "fetched_at": "10:42"
   },
   {
    "id": "shorouk",
@@ -81,7 +81,7 @@
    "pdf_mb": 2.8,
    "source": "https://www.shorouknews.com/pdf/",
    "note": "الخميس 31 ديسمبر 2026",
-   "fetched_at": "05:34"
+   "fetched_at": "10:43"
   },
   {
    "id": "masry",
@@ -100,28 +100,9 @@
   {
    "id": "wafd",
    "name": "الوفد",
-   "status": "ok",
+   "status": "missing",
    "cadence": "daily",
-   "mode": "screenshots",
-   "issue_date": "2026-12-31",
-   "issue_label": "31 ديسمبر 2026",
-   "pages": 8,
-   "pages_total": 8,
-   "thumb": "journal/2026-12-31/wafd/thumb-01.jpg",
-   "thumbs": [
-    "journal/2026-12-31/wafd/thumb-01.jpg",
-    "journal/2026-12-31/wafd/thumb-02.jpg",
-    "journal/2026-12-31/wafd/thumb-03.jpg",
-    "journal/2026-12-31/wafd/thumb-04.jpg",
-    "journal/2026-12-31/wafd/thumb-05.jpg",
-    "journal/2026-12-31/wafd/thumb-06.jpg",
-    "journal/2026-12-31/wafd/thumb-07.jpg",
-    "journal/2026-12-31/wafd/thumb-08.jpg"
-   ],
-   "dir": "journal/2026-12-31/wafd",
-   "pdf": "",
-   "note": "",
-   "fetched_at": "05:41"
+   "reason": "موقع الوفد محمي بحماية Cloudflare وبيرفض طلبات السيرفرات"
   },
   {
    "id": "aqidati",
