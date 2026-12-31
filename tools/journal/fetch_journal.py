@@ -404,16 +404,38 @@ def main() -> int:
     marker = OUT / ".last_run"
     ran_flag = Path(os.environ.get("RUNNER_TEMP", "/tmp")) / "journal-ran"
 
+    fill_mode = False
+    existing: dict = {}
+    try:
+        existing = json.loads((OUT / "index.json").read_text(encoding="utf-8"))
+        if existing.get("date") != today.strftime("%Y-%m-%d"):
+            existing = {}
+    except Exception:
+        existing = {}
+
     if event == "schedule":
-        # الساعة ٥ القاهرة = 3 UTC شتاءً و2 UTC صيفًا؛ بنسمح لحد 7 عشان تأخير جيت هاب
-        if not (5 <= now.hour <= 7):
-            log(f"بره نافذة الصبح (الساعة {now.hour}) — مفيش شغل في التشغيلة دي")
+        primary = 5 <= now.hour <= 7      # ٥ الصبح القاهرة (2/3 UTC حسب الفصل)
+        second = 8 <= now.hour <= 10      # تشغيلة تانية بتكمّل اللي ناقص
+        if not (primary or second):
+            log(f"بره نوافذ التشغيل (الساعة {now.hour}) — مفيش شغل في التشغيلة دي")
             ran_flag.unlink(missing_ok=True)
             return 0
-        if marker.exists() and marker.read_text().strip() == today.strftime("%Y-%m-%d"):
+        already = marker.exists() and marker.read_text().strip() == today.strftime("%Y-%m-%d")
+        if primary and already:
             log("شغلنا النهاردة خلاص — مفيش تكرار")
             ran_flag.unlink(missing_ok=True)
             return 0
+        if second:
+            if not already:
+                log("مفيش تشغيلة أساسية النهاردة — التشغيلة التانية بتشتغل كأساسية")
+            else:
+                still_missing = [p for p in existing.get("papers", []) if p.get("status") != "ok"]
+                if not still_missing:
+                    log("كل الجرايد نزلت — مفيش داعي للتشغيلة التانية")
+                    ran_flag.unlink(missing_ok=True)
+                    return 0
+                fill_mode = True
+                log(f"تشغيلة تكميلية: بنحاول في {len(still_missing)} جريدة ناقصة")
 
     log(f"بداية التشغيل — {today:%Y-%m-%d} (تشغيل: {event or 'يدوي'})")
 
@@ -421,11 +443,18 @@ def main() -> int:
     day_dir.mkdir(parents=True, exist_ok=True)
     results = []
 
+    keep = {p["id"]: p for p in existing.get("papers", []) if p.get("status") == "ok"}
+    new_ids = []
+
     for spec in PAPERS:
+        if fill_mode and spec["id"] in keep:
+            results.append(keep[spec["id"]])
+            continue
         log(f"… {spec['name']}")
         try:
             data = spec["fetch"](today)
             entry = publish(spec, data, day_dir, today)
+            new_ids.append(entry["id"])
             log(f"✔ {spec['name']}: {entry['pages']} صفحة ({entry['pdf_mb']} ميجا)")
         except Missing as exc:
             entry = {"id": spec["id"], "name": spec["name"], "status": "missing",
@@ -452,6 +481,11 @@ def main() -> int:
                                     encoding="utf-8")
     marker.write_text(today.strftime("%Y-%m-%d"), encoding="utf-8")
     ran_flag.write_text(today.strftime("%Y-%m-%d"), encoding="utf-8")
+    try:
+        (Path(os.environ.get("RUNNER_TEMP", "/tmp")) / "journal-new-ids.json").write_text(
+            json.dumps({"fill": fill_mode, "ids": new_ids}, ensure_ascii=False), encoding="utf-8")
+    except Exception:
+        pass
     prune(day_dir)
     log(f"خلصنا: {len(ok)} من {len(results)} جرايد متاحة")
     return 0

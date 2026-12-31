@@ -90,8 +90,22 @@ def main() -> int:
         return 0
 
     day_label = idx.get("date_label") or idx.get("date") or ""
+
+    # في التشغيلة التكميلية بنبعت الجديد بس
+    only_ids = None
+    try:
+        info = json.loads((Path(os.environ.get("RUNNER_TEMP", "/tmp")) / "journal-new-ids.json")
+                          .read_text(encoding="utf-8"))
+        if info.get("fill"):
+            only_ids = set(info.get("ids") or [])
+            if not only_ids:
+                print("تشغيلة تكميلية من غير جديد — مفيش إرسال")
+                return 0
+    except Exception:
+        pass
     ok = [p for p in idx.get("papers", [])
-          if p.get("status") == "ok" and (ROOT / (p.get("pdf") or "")).is_file()]
+          if p.get("status") == "ok" and (ROOT / (p.get("pdf") or "")).is_file()
+          and (only_ids is None or p.get("id") in only_ids)]
 
     if not ok:
         code, body = send_message(token, chat, "مفيش جرايد النهاردة")
