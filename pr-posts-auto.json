@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T18:15:45.485082Z",
+  "updated": "2026-12-31T23:55:10.330903Z",
   "source": "teachers-hub/public-relations.json",
   "note": "منشورات صفحة العلاقات العامة زي ما بيجيبها السكربت كل ساعتين. لو الملف ده فاضي الموقع بيرجع للملف اليدوي pr-posts.json.",
   "count": 4,
@@ -13,6 +13,17 @@
       "duration": 171,
       "kind": "فيديو",
       "publishedAt": null,
+      "source": "ادارة العلاقات العامه بادارة العياط"
+    },
+    {
+      "id": "pfbid02tpvQWGCr8sLHPQYdqw7kkUdsaNRmfnXPkhpyZiqCS3ieV3hDn1w1LwFFGrHmfqAgl",
+      "text": "«تعليم الجيزة» تطلق مبادرة «مصدرك إيه» تحت شعار «فكر قبل ما تشير» لترسيخ أهداف التحقق والوعي الرقمي للطلاب",
+      "link": "https://www.facebook.com/permalink.php?story_fbid=pfbid02tpvQWGCr8sLHPQYdqw7kkUdsaNRmfnXPkhpyZiqCS3ieV3hDn1w1LwFFGrHmfqAgl&id=100036605847151",
+      "image": "pr-auto-pfbid02tpvQWGCr8sLHPQYdqw7kkUdsaNRmfnXPk.jpg",
+      "video": null,
+      "duration": null,
+      "kind": "صورة",
+      "publishedAt": "2026-12-31T17:04:20.000Z",
       "source": "ادارة العلاقات العامه بادارة العياط"
     },
     {
@@ -35,17 +46,6 @@
       "duration": null,
       "kind": "صورة",
       "publishedAt": "2026-12-28T07:49:51.000Z",
-      "source": "ادارة العلاقات العامه بادارة العياط"
-    },
-    {
-      "id": "pfbid0fiARcm4ZBshcQE3vfHPjzVa6E4WPymzyXqwBYipWRASmAtM6k48cyGZcxRQnUTi6l",
-      "text": "متابعة ميدانية مستمرة… وحضور قيادي فاعل لدعم الانضباط والارتقاء بالعملية التعليمية في إطار الحرص على المتابعة الميدانية المستمرة، والوقوف على انتظام سير العملية التعل",
-      "link": "https://www.facebook.com/permalink.php?story_fbid=pfbid0fiARcm4ZBshcQE3vfHPjzVa6E4WPymzyXqwBYipWRASmAtM6k48cyGZcxRQnUTi6l&id=100036605847151",
-      "image": "pr-auto-pfbid0fiARcm4ZBshcQE3vfHPjzVa6E4WPymzyXq.jpg",
-      "video": null,
-      "duration": null,
-      "kind": "صورة",
-      "publishedAt": "2026-12-27T09:27:55.000Z",
       "source": "ادارة العلاقات العامه بادارة العياط"
     }
   ]
