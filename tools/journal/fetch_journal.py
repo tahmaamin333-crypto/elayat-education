@@ -399,6 +399,9 @@ def main() -> int:
     now = datetime.now()  # التوقيت مضبوط على القاهرة من الـ workflow
     today = now.replace(hour=0, minute=0, second=0, microsecond=0)
     event = os.environ.get("GITHUB_EVENT_NAME", "")
+    # التشغيل اليدوي (workflow_dispatch) بيمشي على نفس نوافذ الوقت،
+    # عشان المشغّل الخارجي بينادي كل ساعة. لو عايز تشغيلة قسرية: force=true
+    force = os.environ.get("INPUT_FORCE", "").strip().lower() in ("true", "1")
 
     OUT.mkdir(parents=True, exist_ok=True)
     marker = OUT / ".last_run"
@@ -413,7 +416,7 @@ def main() -> int:
     except Exception:
         existing = {}
 
-    if event == "schedule":
+    if event in ("schedule", "workflow_dispatch", "push") and not force:
         primary = 5 <= now.hour <= 7      # ٥ الصبح القاهرة (2/3 UTC حسب الفصل)
         second = 8 <= now.hour <= 10      # تشغيلة تانية بتكمّل اللي ناقص
         if not (primary or second):
