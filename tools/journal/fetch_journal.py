@@ -217,6 +217,36 @@ def fetch_shorouk(today: datetime) -> dict:
     }
 
 
+def fetch_dostor(today: datetime) -> dict:
+    """الدستور: أرشيف «الدستور الورقي» المفتوح للعامة، وبيتنشر متأخر (بعد ١٠ الصبح)."""
+    api = ("https://www.dostor.org/article/GetNewsPaperByDate?date="
+           + today.strftime("%Y-%m-%d"))
+    r = get(api, headers={"Accept": "application/json",
+                          "Referer": "https://www.dostor.org/custom/digital/"})
+    if is_challenge(r):
+        raise Missing("موقع الدستور محمي بحماية Cloudflare ورفض طلب السيرفر")
+    if r.status_code != 200:
+        raise Missing(f"واجهة موقع الدستور رجّعت خطأ {r.status_code}")
+    try:
+        paper = (json.loads(r.content.decode("utf-8", "surrogateescape")) or {}).get("newspaper")
+    except Exception:
+        raise Missing("أرشيف الدستور ما رجّعش بيانات العدد")
+    if not paper:
+        raise Missing("عدد النهاردة لسه ما اتنشرش على موقع الدستور")
+    url = paper.get("filePath") or paper.get("customFilePath") or ""
+    if not url:
+        raise Missing("أرشيف الدستور رجّع العدد من غير ملف")
+    url = urllib.parse.quote(url, safe=":/?&=%")
+    pdf = get(url, timeout=180)
+    if pdf.status_code != 200 or pdf.content[:4] != b"%PDF":
+        raise Missing("ملف PDF لعدد الدستور مش قابل للتحميل")
+    return {
+        "pdf": pdf.content,
+        "source": "https://www.dostor.org/custom/digital/",
+        "note": "",
+    }
+
+
 def fetch_youm7(today: datetime) -> dict:
     """اليوم السابع: العدد منشور على Issuu باسم _DD-MM-YYYY."""
     doc = "_%02d-%02d-%04d" % (today.day, today.month, today.year)
@@ -331,6 +361,7 @@ PAPERS = [
     {"id": "akhbar",   "name": "الأخبار",      "fetch": fetch_ahbar},
     {"id": "gomhuria", "name": "الجمهورية",    "fetch": fetch_gomhuria},
     {"id": "shorouk",  "name": "الشروق",       "fetch": fetch_shorouk},
+    {"id": "dostor",   "name": "الدستور",      "fetch": fetch_dostor},
     {"id": "masry",    "name": "المصري اليوم", "fetch": fetch_masry},
     {"id": "youm7",    "name": "اليوم السابع", "fetch": fetch_youm7},
     {"id": "wafd",     "name": "الوفد",        "fetch": fetch_wafd},
@@ -418,7 +449,7 @@ def main() -> int:
 
     if event in ("schedule", "workflow_dispatch", "push") and not force:
         primary = 5 <= now.hour <= 7      # ٥ الصبح القاهرة (2/3 UTC حسب الفصل)
-        second = 8 <= now.hour <= 10      # تشغيلة تانية بتكمّل اللي ناقص
+        second = 8 <= now.hour <= 12      # تشغيلة تانية بتكمّل اللي ناقص (الدستور بينشر متأخر)
         if not (primary or second):
             log(f"بره نوافذ التشغيل (الساعة {now.hour}) — مفيش شغل في التشغيلة دي")
             ran_flag.unlink(missing_ok=True)
