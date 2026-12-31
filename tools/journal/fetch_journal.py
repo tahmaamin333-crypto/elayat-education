@@ -502,6 +502,15 @@ def main() -> int:
             traceback.print_exc()
         results.append(entry)
 
+    # الجرايد اللي بتتصوّر من المتصفح (mode=screenshots) زي الوفد والدستور
+    # مش من مسؤولية السكربت. بنحافظ على مدخلاتها زي ما هي،
+    # وإلا كل تشغيلة بتكتب index.json من الأول فبتمسحها.
+    for _p in existing.get("papers", []):
+        if _p.get("mode") == "screenshots" and _p.get("status") == "ok":
+            results = [r for r in results if r["id"] != _p.get("id")]
+            results.append(_p)
+            log(f"↺ محتفظ بمدخل «{_p.get('name')}» (صور من المتصفح)")
+
     ok = [r for r in results if r["status"] == "ok"]
     index = {
         "generated_at": now.strftime("%Y-%m-%d %H:%M"),
