@@ -224,7 +224,7 @@ def fetch_dostor(today: datetime) -> dict:
     r = get(api, headers={"Accept": "application/json",
                           "Referer": "https://www.dostor.org/custom/digital/"})
     if is_challenge(r):
-        raise Missing("موقع الدستور محمي بحماية Cloudflare ورفض طلب السيرفر")
+        raise Missing("عدد الدستور مفتوح للعامة في المتصفح بس — سيرفر الجريدة بيرفض طلبات السيرفرات (Cloudflare)")
     if r.status_code != 200:
         raise Missing(f"واجهة موقع الدستور رجّعت خطأ {r.status_code}")
     try:
