@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31 12:39",
+ "generated_at": "2026-12-31 12:50",
  "date": "2026-12-31",
  "date_label": "الخميس 31 ديسمبر 2026",
  "available": 2,
@@ -86,9 +86,29 @@
   {
    "id": "dostor",
    "name": "الدستور",
-   "status": "missing",
+   "status": "ok",
    "cadence": "daily",
-   "reason": "عدد الدستور مفتوح للعامة في المتصفح بس — سيرفر الجريدة بيرفض طلبات السيرفرات (Cloudflare)"
+   "mode": "screenshots",
+   "issue_date": "2026-12-31",
+   "issue_label": "31 ديسمبر 2026",
+   "pages": 8,
+   "pages_total": 8,
+   "thumb": "journal/2026-12-31/dostor/thumb-01.jpg",
+   "thumbs": [
+    "journal/2026-12-31/dostor/thumb-01.jpg",
+    "journal/2026-12-31/dostor/thumb-02.jpg",
+    "journal/2026-12-31/dostor/thumb-03.jpg",
+    "journal/2026-12-31/dostor/thumb-04.jpg",
+    "journal/2026-12-31/dostor/thumb-05.jpg",
+    "journal/2026-12-31/dostor/thumb-06.jpg",
+    "journal/2026-12-31/dostor/thumb-07.jpg",
+    "journal/2026-12-31/dostor/thumb-08.jpg"
+   ],
+   "dir": "journal/2026-12-31/dostor",
+   "pdf": "",
+   "note": "",
+   "source": "https://www.dostor.org/custom/digital/",
+   "fetched_at": "12:50"
   },
   {
    "id": "masry",
@@ -107,9 +127,28 @@
   {
    "id": "wafd",
    "name": "الوفد",
-   "status": "missing",
+   "status": "ok",
    "cadence": "daily",
-   "reason": "موقع الوفد محمي بحماية Cloudflare وبيرفض طلبات السيرفرات"
+   "mode": "screenshots",
+   "issue_date": "2026-12-31",
+   "issue_label": "31 ديسمبر 2026",
+   "pages": 8,
+   "pages_total": 8,
+   "thumb": "journal/2026-12-31/wafd/thumb-01.jpg",
+   "thumbs": [
+    "journal/2026-12-31/wafd/thumb-01.jpg",
+    "journal/2026-12-31/wafd/thumb-02.jpg",
+    "journal/2026-12-31/wafd/thumb-03.jpg",
+    "journal/2026-12-31/wafd/thumb-04.jpg",
+    "journal/2026-12-31/wafd/thumb-05.jpg",
+    "journal/2026-12-31/wafd/thumb-06.jpg",
+    "journal/2026-12-31/wafd/thumb-07.jpg",
+    "journal/2026-12-31/wafd/thumb-08.jpg"
+   ],
+   "dir": "journal/2026-12-31/wafd",
+   "pdf": "",
+   "note": "صور من المتصفح — ٨ من ٨",
+   "fetched_at": "05:41"
   },
   {
    "id": "aqidati",
