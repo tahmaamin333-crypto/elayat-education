@@ -36,8 +36,10 @@
         var weekly = p.cadence === 'weekly';
         var meta;
         if (p.mode === 'screenshots') {
+          var _n = (p.note || '').trim();
+          if (_n.indexOf('صور من المتصفح') === 0 || _n.indexOf('صور من المتصفح') > -1) _n = '';
           meta = 'صور من المتصفح — ' + p.pages + ' من ' + (p.pages_total || p.pages) + ' صفحة' +
-            (p.note ? ' · ' + esc(p.note) : '');
+            (_n ? ' · ' + esc(_n) : '');
         } else {
           meta = (weekly ? 'أسبوعية · عدد ' + esc(p.issue_label || p.issue_date || '') + ' · ' : '') +
             p.pages + ' صفحة · PDF ' + (p.pdf_mb || '') + ' ميجا' +
