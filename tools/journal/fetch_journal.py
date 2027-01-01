@@ -440,12 +440,15 @@ def main() -> int:
 
     fill_mode = False
     existing: dict = {}
+    prev: dict = {}
     try:
-        existing = json.loads((OUT / "index.json").read_text(encoding="utf-8"))
-        if existing.get("date") != today.strftime("%Y-%m-%d"):
-            existing = {}
+        prev = json.loads((OUT / "index.json").read_text(encoding="utf-8")) or {}
     except Exception:
-        existing = {}
+        prev = {}
+    # مدخلات اللي بيتصوّروا من المتصفح (mode=screenshots) بتتاخد من آخر ملف
+    # مهما كان تاريخه — التشغيلة دي مسؤوليتها جرايدها هي بس، وممنوع تمسح شغل غيرها.
+    shots = [p for p in (prev.get("papers") or []) if p.get("mode") == "screenshots"]
+    existing = prev if prev.get("date") == today.strftime("%Y-%m-%d") else {}
 
     if event in ("schedule", "workflow_dispatch", "push") and not force:
         primary = 5 <= now.hour <= 7      # ٥ الصبح القاهرة (2/3 UTC حسب الفصل)
@@ -505,11 +508,10 @@ def main() -> int:
     # الجرايد اللي بتتصوّر من المتصفح (mode=screenshots) زي الوفد والدستور
     # مش من مسؤولية السكربت. بنحافظ على مدخلاتها زي ما هي،
     # وإلا كل تشغيلة بتكتب index.json من الأول فبتمسحها.
-    for _p in existing.get("papers", []):
-        if _p.get("mode") == "screenshots" and _p.get("status") == "ok":
-            results = [r for r in results if r["id"] != _p.get("id")]
-            results.append(_p)
-            log(f"↺ محتفظ بمدخل «{_p.get('name')}» (صور من المتصفح)")
+    for _p in shots:
+        results = [r for r in results if r["id"] != _p.get("id")]
+        results.append(_p)
+        log(f"↺ محتفظ بمدخل «{_p.get('name')}» (صور من المتصفح، حالة: {_p.get('status')})")
 
     ok = [r for r in results if r["status"] == "ok"]
     index = {
@@ -536,3 +538,4 @@ def main() -> int:
 
 if __name__ == "__main__":
     sys.exit(main())
+
