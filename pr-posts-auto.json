@@ -1,9 +1,20 @@
 {
-  "updated": "2027-01-01T07:41:44.283921Z",
+  "updated": "2027-01-01T16:56:46.830394Z",
   "source": "teachers-hub/public-relations.json",
   "note": "منشورات صفحة العلاقات العامة زي ما بيجيبها السكربت كل ساعتين. لو الملف ده فاضي الموقع بيرجع للملف اليدوي pr-posts.json.",
   "count": 4,
   "posts": [
+    {
+      "id": "1675841903511654",
+      "text": "موجز العياط الأسبوعي الإدارة التعليمية بالعياط أسبوع من العمل والإنجاز.. وخطوات متواصلة نحو التميز في",
+      "link": "https://www.facebook.com/reel/1675841903511654/?__cft__[0]=AZgdA9heiWU0-Fn3xmUzXWrvDDACNYsLyMp5FEewnrMm-w2ci04rL4hi_gw0Hl3sqVLwqzyAOxTA5Pg8OFoCZaemhxfpInZ8FPMDvf4gSiXIHND8CC7qiIf98pWq7UrrkZ_I7aNcHSKgcg5JVIMIpbrI-RcrCb_28jVCwaWjw3c_V1itqLTKyIv3vkbkrQPdQsbI",
+      "image": "pr-auto-1675841903511654.jpg",
+      "video": "https://www.facebook.com/reel/1675841903511654/?__cft__[0]=AZgdA9heiWU0-Fn3xmUzXWrvDDACNYsLyMp5FEewnrMm-w2ci04rL4hi_gw0Hl3sqVLwqzyAOxTA5Pg8OFoCZaemhxfpInZ8FPMDvf4gSiXIHND8CC7qiIf98pWq7UrrkZ_I7aNcHSKgcg5JVIMIpbrI-RcrCb_28jVCwaWjw3c_V1itqLTKyIv3vkbkrQPdQsbI",
+      "duration": 299,
+      "kind": "فيديو",
+      "publishedAt": null,
+      "source": "ادارة العلاقات العامه بادارة العياط"
+    },
     {
       "id": "1555995066373436",
       "text": "استعدادات مكثفة لاستقبال امتحانات نصف العام بإدارة العياط التعليمية ت",
@@ -35,17 +46,6 @@
       "duration": null,
       "kind": "صورة",
       "publishedAt": "2026-12-29T15:21:54.000Z",
-      "source": "ادارة العلاقات العامه بادارة العياط"
-    },
-    {
-      "id": "pfbid06Vb6Ry4ZW5w7QctxbJJXuU7WjNJyMxBvea1Cext9AtcPRbWhcoCby6fv2mJbqx8Ml",
-      "text": "جولات ميدانية متواصلة.. متابعة للعملية التعليمية واستعدادات جادة لامتحانات نصف العام في إطار تنفيذ توجيهات ال",
-      "link": "https://www.facebook.com/permalink.php?story_fbid=pfbid06Vb6Ry4ZW5w7QctxbJJXuU7WjNJyMxBvea1Cext9AtcPRbWhcoCby6fv2mJbqx8Ml&id=100036605847151",
-      "image": "pr-auto-pfbid06Vb6Ry4ZW5w7QctxbJJXuU7WjNJyMxBvea.jpg",
-      "video": null,
-      "duration": null,
-      "kind": "صورة",
-      "publishedAt": "2026-12-28T07:49:51.000Z",
       "source": "ادارة العلاقات العامه بادارة العياط"
     }
   ]
