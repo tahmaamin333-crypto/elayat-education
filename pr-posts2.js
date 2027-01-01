@@ -123,6 +123,32 @@
     if(t.length>=25) return "t:"+t.slice(0,40);
     return "l:"+String((p&&p.link)||"").split("?")[0].replace(/\/$/,"").slice(0,90);
   }
+
+  var AR_MONTHS={"\u064a\u0646\u0627\u064a\u0631":0,"\u0641\u0628\u0631\u0627\u064a\u0631":1,"\u0645\u0627\u0631\u0633":2,"\u0623\u0628\u0631\u064a\u0644":3,"\u0627\u0628\u0631\u064a\u0644":3,"\u0645\u0627\u064a\u0648":4,"\u064a\u0648\u0646\u064a\u0648":5,"\u064a\u0648\u0644\u064a\u0648":6,"\u0623\u063a\u0633\u0637\u0633":7,"\u0627\u063a\u0633\u0637\u0633":7,"\u0633\u0628\u062a\u0645\u0628\u0631":8,"\u0623\u0643\u062a\u0648\u0628\u0631":9,"\u0627\u0643\u062a\u0648\u0628\u0631":9,"\u0646\u0648\u0641\u0645\u0628\u0631":10,"\u062f\u064a\u0633\u0645\u0628\u0631":11};
+  function arDigits(s){return String(s||"").replace(/[\u0660-\u0669]/g,function(c){return String(c.charCodeAt(0)-0x0660);});}
+  function parseWhen(w){
+    var s=arDigits(w||"");
+    if(!s)return -Infinity;
+    var d=/(\d{1,2})\s*([\u0600-\u06FF]+)\s*(\d{4})/.exec(s);
+    if(!d)return -Infinity;
+    var mon=AR_MONTHS[d[2]];
+    if(mon==null)return -Infinity;
+    var t=/(\d{1,2}):(\d{2})\s*(\u0635|\u0645)/.exec(s);
+    var hh=0,mm=0;
+    if(t){hh=(+t[1])%12;mm=+t[2];if(t[3]==="\u0645")hh+=12;}
+    return new Date(+d[3],mon,+d[1],hh,mm,0).getTime();
+  }
+  function postDate(p){
+    if(!p)return -Infinity;
+    if(p.publishedAt){var t=new Date(p.publishedAt).getTime();if(!isNaN(t))return t;}
+    return parseWhen(p.when);
+  }
+  function byDateDesc(a,b){
+    var ta=postDate(a),tb=postDate(b);
+    if(ta===tb)return 0;
+    return tb-ta;
+  }
+
   function merge(auto,man){
     var seen={},out={},order=[];
     var byKey={};
@@ -135,12 +161,7 @@
       if(m&&m.image)p=m;
       seen[k]=1;out[k]=p;order.push(k);
     }
-    (auto||[]).slice().sort(function(a,b){
-      var ta=a.publishedAt?new Date(a.publishedAt).getTime():Infinity;
-      var tb=b.publishedAt?new Date(b.publishedAt).getTime():Infinity;
-      if(ta===tb)return 0;
-      return tb-ta;
-    }).forEach(add);
+    (auto||[]).slice().sort(byDateDesc).forEach(add);
     (man||[]).forEach(add);
     return order.map(function(k){return out[k];});
   }
@@ -149,6 +170,7 @@
     try{
       Promise.all([grab("pr-posts-auto.json"),grab("pr-posts.json")]).then(function(res){
         var list=merge(res[0]&&res[0].posts,res[1]&&res[1].posts);
+        list.sort(byDateDesc);
         if(!list.length)return;
         posts=list.slice(0,3);
         var L=document.getElementById("prplist");if(L)L.removeAttribute("data-done");
