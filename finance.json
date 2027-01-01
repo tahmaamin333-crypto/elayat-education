@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T23:33:09.894Z",
+  "generatedAt": "2027-01-01T06:48:32.759Z",
   "version": 1,
   "title": "التوجيه المالي والإداري",
   "subtitle": "قسم داخل بوابة إدارة العياط التعليمية",
@@ -218,14 +218,7 @@
         }
       ],
       "notes": "المراجعة بتتم بمعرفة جهة مستقلة عن اللي عمل الشغل، وتشكيل اللجان وصلاحياتها بتصدر بقرار من الإدارة.",
-      "updates": [
-        {
-          "t": "معهد بحوث البترول ينشر 490 بحثًا دوليًا خلال 2026.. و25 عالمًا بقائمة ستانفورد",
-          "url": "https://www.masrawy.com/news/education-universityeducation/details/2026/12/30/3101294/%D9%85%D8%B9%D9%87%D8%AF-%D8%A8%D8%AD%D9%88%D8%AB-%D8%A7%D9%84%D8%A8%D8%AA%D8%B1%D9%88%D9%84-%D9%8A%D9%86%D8%B4%D8%B1-490-%D8%A8%D8%AD%D8%AB-%D8%A7-%D8%AF%D9%88%D9%84%D9%8A-%D8%A7-%D8%AE%D9%84%D8%A7%D9%84-2026-%D9%8825-%D8%B9%D8%A7%D9%84%D9%85-%D8%A7-%D8%A8%D9%82%D8%A7%D8%A6%D9%85%D8%A9-%D8%B3%D8%AA%D8%A7%D9%86%D9%81%D9%88%D8%B1%D8%AF#education-latestNews",
-          "date": "2026-12-30T00:00:00.000Z",
-          "src": "مصراوي - التعليم"
-        }
-      ]
+      "updates": []
     },
     {
       "id": "fund",
@@ -379,7 +372,14 @@
       ],
       "links": [],
       "notes": "الصفحة بتشرح المسار العام للإجراء، ومش بتعرض حالات أو أسماء.",
-      "updates": []
+      "updates": [
+        {
+          "t": "فصل 9 طلاب بجامعة كفر الشيخ الأهلية بعد ثبوت مخالفات خلال الامتحانات",
+          "url": "https://www.masrawy.com/news/education-universityeducation/details/2026/12/31/3102122/%D9%81%D8%B5%D9%84-9-%D8%B7%D9%84%D8%A7%D8%A8-%D8%A8%D8%AC%D8%A7%D9%85%D8%B9%D8%A9-%D9%83%D9%81%D8%B1-%D8%A7%D9%84%D8%B4%D9%8A%D8%AE-%D8%A7%D9%84%D8%A3%D9%87%D9%84%D9%8A%D8%A9-%D8%A8%D8%B9%D8%AF-%D8%AB%D8%A8%D9%88%D8%AA-%D9%85%D8%AE%D8%A7%D9%84%D9%81%D8%A7%D8%AA-%D8%AE%D9%84%D8%A7%D9%84-%D8%A7%D9%84%D8%A7%D9%85%D8%AA%D8%AD%D8%A7%D9%86%D8%A7%D8%AA#education-latestNews",
+          "date": "2026-12-31T00:00:00.000Z",
+          "src": "مصراوي - التعليم"
+        }
+      ]
     },
     {
       "id": "forms",
@@ -468,35 +468,35 @@
       "status": "blocked",
       "code": 403,
       "note": "بيرفض القراءة الآلية (بيتفتح من المتصفح)",
-      "checkedAt": "2026-12-31T23:33:05.195Z"
+      "checkedAt": "2027-01-01T06:48:30.696Z"
     },
     {
       "url": "https://moe.gov.eg/ar/important-links/",
       "status": "blocked",
       "code": 403,
       "note": "بيرفض القراءة الآلية (بيتفتح من المتصفح)",
-      "checkedAt": "2026-12-31T23:33:05.706Z"
+      "checkedAt": "2027-01-01T06:48:31.132Z"
     },
     {
       "url": "https://www.gizaedu.net/",
       "status": "ok",
       "code": 200,
       "note": "مقروء",
-      "checkedAt": "2026-12-31T23:33:06.556Z"
+      "checkedAt": "2027-01-01T06:48:31.917Z"
     },
     {
       "url": "https://emis.gov.eg/",
       "status": "ok",
       "code": 200,
       "note": "مقروء",
-      "checkedAt": "2026-12-31T23:33:09.616Z"
+      "checkedAt": "2027-01-01T06:48:32.428Z"
     },
     {
       "url": "https://docs.google.com/forms/d/e/1FAIpQLSdtDb9L6FHlTaaOyPecjlzyE3qB8osutUb_hcB_rrHD5pdgJw/viewform",
       "status": "ok",
       "code": 200,
       "note": "مقروء",
-      "checkedAt": "2026-12-31T23:33:09.894Z"
+      "checkedAt": "2027-01-01T06:48:32.759Z"
     }
   ]
 }
