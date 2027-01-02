@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02 05:39",
+ "generated_at": "2027-01-02 05:40",
  "date": "2027-01-02",
  "date_label": "السبت 2 يناير 2027",
  "available": 3,
@@ -110,26 +110,26 @@
    "name": "الوفد",
    "status": "ok",
    "cadence": "daily",
-   "issue_date": "2027-01-01",
-   "issue_label": "1 يناير 2027",
+   "issue_date": "2027-01-02",
+   "issue_label": "2 يناير 2027",
    "pages": 8,
    "pages_total": 8,
-   "thumb": "journal/2027-01-01/wafd/thumb-01.jpg",
+   "thumb": "journal/2027-01-02/wafd/thumb-01.jpg",
    "thumbs": [
-    "journal/2027-01-01/wafd/thumb-01.jpg",
-    "journal/2027-01-01/wafd/thumb-02.jpg",
-    "journal/2027-01-01/wafd/thumb-03.jpg",
-    "journal/2027-01-01/wafd/thumb-04.jpg",
-    "journal/2027-01-01/wafd/thumb-05.jpg",
-    "journal/2027-01-01/wafd/thumb-06.jpg",
-    "journal/2027-01-01/wafd/thumb-07.jpg",
-    "journal/2027-01-01/wafd/thumb-08.jpg"
+    "journal/2027-01-02/wafd/thumb-01.jpg",
+    "journal/2027-01-02/wafd/thumb-02.jpg",
+    "journal/2027-01-02/wafd/thumb-03.jpg",
+    "journal/2027-01-02/wafd/thumb-04.jpg",
+    "journal/2027-01-02/wafd/thumb-05.jpg",
+    "journal/2027-01-02/wafd/thumb-06.jpg",
+    "journal/2027-01-02/wafd/thumb-07.jpg",
+    "journal/2027-01-02/wafd/thumb-08.jpg"
    ],
-   "dir": "journal/2027-01-01/wafd",
+   "dir": "journal/2027-01-02/wafd",
    "mode": "screenshots",
-   "source": "https://www.alwafd.news/Upload/pdf/01-01-2027/1.pdf",
+   "source": "https://www.alwafd.news/Upload/pdf/02-01-2027/1.pdf",
    "note": "صور من المتصفح — ٨ من ٨",
-   "fetched_at": "06:03"
+   "fetched_at": "05:40"
   }
  ]
 }
