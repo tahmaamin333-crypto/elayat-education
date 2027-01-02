@@ -1,8 +1,8 @@
 {
- "generated_at": "2027-01-02 12:39",
+ "generated_at": "2027-01-02 14:07",
  "date": "2027-01-02",
  "date_label": "السبت 2 يناير 2027",
- "available": 3,
+ "available": 4,
  "total": 9,
  "papers": [
   {
@@ -61,9 +61,28 @@
   {
    "id": "dostor",
    "name": "الدستور",
-   "status": "missing",
+   "status": "ok",
    "cadence": "daily",
-   "reason": "عدد الدستور مفتوح للعامة في المتصفح بس — سيرفر الجريدة بيرفض طلبات السيرفرات (Cloudflare)"
+   "issue_date": "2027-01-02",
+   "issue_label": "2 يناير 2027",
+   "pages": 8,
+   "pages_total": 8,
+   "thumb": "journal/2027-01-02/dostor/thumb-01.jpg",
+   "thumbs": [
+    "journal/2027-01-02/dostor/thumb-01.jpg",
+    "journal/2027-01-02/dostor/thumb-02.jpg",
+    "journal/2027-01-02/dostor/thumb-03.jpg",
+    "journal/2027-01-02/dostor/thumb-04.jpg",
+    "journal/2027-01-02/dostor/thumb-05.jpg",
+    "journal/2027-01-02/dostor/thumb-06.jpg",
+    "journal/2027-01-02/dostor/thumb-07.jpg",
+    "journal/2027-01-02/dostor/thumb-08.jpg"
+   ],
+   "dir": "journal/2027-01-02/dostor",
+   "mode": "screenshots",
+   "source": "https://cdn.dostor.org/media/img/large/2027/1/2/2027_1_2_11_59_25_542_3714.pdf",
+   "note": "",
+   "fetched_at": "14:07"
   },
   {
    "id": "masry",
