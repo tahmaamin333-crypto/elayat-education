@@ -471,6 +471,14 @@ function ytInfo(url){
   return {kind:"other", id:null, embed:null};
 }
 let LKST = null;
+let LKX = null;
+const LKXURL = "https://tahmaamin333-crypto.github.io/teachers-hub/links-extra.json";
+async function loadExtra(){
+  if(LKX) return LKX;
+  try{ const r = await fetch(LKXURL+"?t="+Math.floor(Date.now()/600000)); const d = await r.json(); LKX = (d && d.items) || []; }
+  catch(e){ LKX = []; }
+  return LKX;
+}
 async function loadStatus(){
   if(LKST) return LKST;
   try{ const r = await fetch("links-status.json?t="+Math.floor(Date.now()/300000)); const d = await r.json(); LKST = {}; (d.links||[]).forEach(x=>{ LKST[x.url]=x; }); }
@@ -548,11 +556,16 @@ function linksPage(sid){
     const q = S.visitorsEndpoint+"?action=links&stage="+encodeURIComponent(stg.value)+"&grade="+encodeURIComponent(gr.value)+"&term="+encodeURIComponent(tr.value)+(sub.value?"&subject="+encodeURIComponent(sub.value):"")+"&_="+Date.now();
     const rows0 = await jsonp(q,"l");
     if(req!==LKREQ) return;
-    if(!rows0){ out.innerHTML = `<p class="muted">مش قادر أحمّل الروابط دلوقتي. جرّب تاني بعد شوية.</p>`; return; }
+    const extra = await loadExtra();
+    if(req!==LKREQ) return;
+    const local = (extra||[]).filter(x=> x.grade===gr.value && (x.term===tr.value || x.term==="العام") && (!sub.value || x.subject===sub.value) && (!stg.value || !x.stage || x.stage===stg.value));
+    const seenU = new Set((rows0||[]).map(r=>r.url));
+    const rows = (rows0||[]).concat(local.filter(x=>!seenU.has(x.url)));
+    if(!rows.length){ out.innerHTML = `<p class="muted">مش قادر أحمّل الروابط دلوقتي. جرّب تاني بعد شوية.</p>`; return; }
     const ST = await loadStatus();
     if(req!==LKREQ) return;
-    const alive = rows0.filter(r=>{ const st=ST[r.url]; return !(st && st.ok===false); });
-    const bad = rows0.length - alive.length;
+    const alive = rows.filter(r=>{ const st=ST[r.url]; return !(st && st.ok===false); });
+    const bad = rows.length - alive.length;
     const vids = alive.filter(r=>{ const st=ST[r.url]; const k=(st&&st.kind)||ytInfo(r.url).kind; return k!=="other"; });
     const others = alive.filter(r=>{ const st=ST[r.url]; const k=(st&&st.kind)||ytInfo(r.url).kind; return k==="other"; });
     if(!alive.length){ out.innerHTML = `<div class="box"><b>لسه مفيش فيديوهات للجزء ده</b><p class="muted">إحنا بنجمع فيديوهات لكل مادة وصف وفصل، وبتتضاف أول بأول. جرّب تاني بعد يومين، ولو عندك قناة بتفيدك ابعتلنا على واتساب ${esc(S.phone)}.</p></div>`; return; }
