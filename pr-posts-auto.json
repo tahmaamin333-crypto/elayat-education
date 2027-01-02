@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T16:56:46.830394Z",
+  "updated": "2027-01-02T00:15:19.786120Z",
   "source": "teachers-hub/public-relations.json",
   "note": "منشورات صفحة العلاقات العامة زي ما بيجيبها السكربت كل ساعتين. لو الملف ده فاضي الموقع بيرجع للملف اليدوي pr-posts.json.",
   "count": 4,
@@ -27,6 +27,17 @@
       "source": "ادارة العلاقات العامه بادارة العياط"
     },
     {
+      "id": "pfbid0VsenTSAWRWR5UH6dpbXE8S3GGbYG2xYei3K6bfXVdXRCMCQ9D8ZYHkvnd7LdmtMdl",
+      "text": "نَعْيٌ وَعَزَاءٌ بقلوبٍ مؤمنة بقضاء الله وقدره، وببالغ الحزن والأسى، يتقدم ا",
+      "link": "https://www.facebook.com/permalink.php?story_fbid=pfbid0VsenTSAWRWR5UH6dpbXE8S3GGbYG2xYei3K6bfXVdXRCMCQ9D8ZYHkvnd7LdmtMdl&id=100036605847151",
+      "image": "pr-auto-pfbid0VsenTSAWRWR5UH6dpbXE8S3GGbYG2xYei3.jpg",
+      "video": null,
+      "duration": null,
+      "kind": "صورة",
+      "publishedAt": "2027-01-01T13:28:11.000Z",
+      "source": "ادارة العلاقات العامه بادارة العياط"
+    },
+    {
       "id": "pfbid02tpvQWGCr8sLHPQYdqw7kkUdsaNRmfnXPkhpyZiqCS3ieV3hDn1w1LwFFGrHmfqAgl",
       "text": "«تعليم الجيزة» تطلق مبادرة «مصدرك إيه» تحت شعار «فكر قبل ما تشير» لترسيخ أهداف التحقق والوعي الرقمي للطلاب",
       "link": "https://www.facebook.com/permalink.php?story_fbid=pfbid02tpvQWGCr8sLHPQYdqw7kkUdsaNRmfnXPkhpyZiqCS3ieV3hDn1w1LwFFGrHmfqAgl&id=100036605847151",
@@ -35,17 +46,6 @@
       "duration": null,
       "kind": "صورة",
       "publishedAt": "2026-12-31T17:04:20.000Z",
-      "source": "ادارة العلاقات العامه بادارة العياط"
-    },
-    {
-      "id": "pfbid0WaH17tNGRCrpeZjGGm332usztDo3XaGcLu5GngtbMtLqfYHfK6a38qamxUFAACpsl",
-      "text": "لفتة وفاء وتقدير.. وعطاء لا يُنسى في أجواء يسودها الود والتقدير والاعتزاز و العطاء، أ",
-      "link": "https://www.facebook.com/permalink.php?story_fbid=pfbid0WaH17tNGRCrpeZjGGm332usztDo3XaGcLu5GngtbMtLqfYHfK6a38qamxUFAACpsl&id=100036605847151",
-      "image": "pr-auto-pfbid0WaH17tNGRCrpeZjGGm332usztDo3XaGcLu.jpg",
-      "video": null,
-      "duration": null,
-      "kind": "صورة",
-      "publishedAt": "2026-12-29T15:21:54.000Z",
       "source": "ادارة العلاقات العامه بادارة العياط"
     }
   ]
