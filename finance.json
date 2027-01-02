@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T06:03:46.311Z",
+  "generatedAt": "2027-01-02T13:38:08.432Z",
   "version": 1,
   "title": "التوجيه المالي والإداري",
   "subtitle": "قسم داخل بوابة إدارة العياط التعليمية",
@@ -431,14 +431,7 @@
         }
       ],
       "notes": "الموقع بيفتح رابط النموذج عند صاحبه الأصلي ومش بيستضيف نسخة، فاتأكد من النسخة السارية.",
-      "updates": [
-        {
-          "t": "تحديث رابط موحد لتسجيل استمارات امتحانات الشهادات العامة للعام الدراسي الحالي",
-          "url": "https://edu-news.org/ar/news/2026-12-30/%D8%B1%D8%A7%D8%A8%D8%B7-%D9%85%D9%88%D8%AD%D8%AF-%D9%84%D8%AA%D8%B3%D8%AC%D9%8A%D9%84-%D8%A7%D8%B3%D8%AA%D9%85%D8%A7%D8%B1%D8%A7%D8%AA-%D8%A7%D9%85%D8%AA%D8%AD%D8%A7%D9%86%D8%A7%D8%AA-%D8%A7%D9%84%D8%B4%D9%87%D8%A7%D8%AF%D8%A7%D8%AA-%D8%A7%D9%84%D8%B9%D8%A7%D9%85%D8%A9-%D9%84%D9%84%D8%B9%D8%A7%D9%85-%D8%A7%D9%84%D8%AF/",
-          "date": null,
-          "src": "أخبار التعليم"
-        }
-      ]
+      "updates": []
     },
     {
       "id": "governance",
@@ -495,35 +488,35 @@
       "status": "blocked",
       "code": 403,
       "note": "بيرفض القراءة الآلية (بيتفتح من المتصفح)",
-      "checkedAt": "2027-01-02T06:03:41.533Z"
+      "checkedAt": "2027-01-02T13:38:05.709Z"
     },
     {
       "url": "https://moe.gov.eg/ar/important-links/",
       "status": "blocked",
       "code": 403,
       "note": "بيرفض القراءة الآلية (بيتفتح من المتصفح)",
-      "checkedAt": "2027-01-02T06:03:42.253Z"
+      "checkedAt": "2027-01-02T13:38:06.342Z"
     },
     {
       "url": "https://www.gizaedu.net/",
       "status": "ok",
       "code": 200,
       "note": "مقروء",
-      "checkedAt": "2027-01-02T06:03:42.948Z"
+      "checkedAt": "2027-01-02T13:38:07.270Z"
     },
     {
       "url": "https://emis.gov.eg/",
       "status": "ok",
       "code": 200,
       "note": "مقروء",
-      "checkedAt": "2027-01-02T06:03:46.051Z"
+      "checkedAt": "2027-01-02T13:38:07.988Z"
     },
     {
       "url": "https://docs.google.com/forms/d/e/1FAIpQLSdtDb9L6FHlTaaOyPecjlzyE3qB8osutUb_hcB_rrHD5pdgJw/viewform",
       "status": "ok",
       "code": 200,
       "note": "مقروء",
-      "checkedAt": "2027-01-02T06:03:46.311Z"
+      "checkedAt": "2027-01-02T13:38:08.432Z"
     }
   ]
 }
