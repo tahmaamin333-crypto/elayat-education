@@ -412,6 +412,15 @@ def publish(spec: dict, data: dict, day_dir: Path, today: datetime) -> dict:
     }
 
 
+def entry_day(p: dict) -> str:
+    """تاريخ المدخل: issue_date، وإلا التاريخ اللي في مسار المجلد."""
+    d = str(p.get("issue_date") or "").strip()
+    if re.fullmatch(r"\d{4}-\d{2}-\d{2}", d):
+        return d
+    m = re.search(r"(\d{4}-\d{2}-\d{2})", str(p.get("dir") or ""))
+    return m.group(1) if m else ""
+
+
 def prune(keep_dir: Path) -> None:
     """بنسيب آخر KEEP_DAYS أيام بس ونمسح الأقدم."""
     if not OUT.is_dir():
@@ -508,10 +517,39 @@ def main() -> int:
     # الجرايد اللي بتتصوّر من المتصفح (mode=screenshots) زي الوفد والدستور
     # مش من مسؤولية السكربت. بنحافظ على مدخلاتها زي ما هي،
     # وإلا كل تشغيلة بتكتب index.json من الأول فبتمسحها.
+    today_s = today.strftime("%Y-%m-%d")
     for _p in shots:
         results = [r for r in results if r["id"] != _p.get("id")]
-        results.append(_p)
-        log(f"↺ محتفظ بمدخل «{_p.get('name')}» (صور من المتصفح، حالة: {_p.get('status')})")
+        d = entry_day(_p)
+        if d == today_s:
+            results.append(_p)
+            log(f"↺ محتفظ بمدخل «{_p.get('name')}» (صور من المتصفح، حالة: {_p.get('status')})")
+        else:
+            # مدخل مش بتاع النهاردة مايتنقلش كإنه عدد النهاردة — يتحوّل لـ«مش متاح»
+            results.append({
+                "id": _p.get("id"),
+                "name": _p.get("name"),
+                "status": "missing",
+                "cadence": _p.get("cadence", "daily"),
+                "mode": "screenshots",
+                "reason": "مش متاح — آخر عدد متاح بتاريخ %s" % (d or "غير معروف"),
+                "stale_from": d,
+            })
+            log(f"✘ مدخل «{_p.get('name')}» تاريخه {d or 'غير معروف'} مش النهاردة — اتحوّل لـ«مش متاح»")
+
+    # بوابة أمان: ممنوع index.json يطلع وفيه مدخل بيشاور على يوم تاني
+    problems = []
+    for _r in results:
+        if _r.get("dir") and not str(_r["dir"]).startswith("journal/%s/" % today_s):
+            problems.append("«%s» مجلده %s مش بتاع النهاردة" % (_r.get("name"), _r.get("dir")))
+        if _r.get("status") == "ok" and _r.get("mode") == "screenshots" and entry_day(_r) != today_s:
+            problems.append("«%s» صور بتاريخ %s اتحطّت كعدد النهاردة"
+                            % (_r.get("name"), entry_day(_r) or "غير معروف"))
+    if problems:
+        log("⛔ التشغيل اتوقف: index.json كان هيطلع بمدخلات مش بتاعة النهاردة:")
+        for _x in problems:
+            log("   - " + _x)
+        return 1
 
     ok = [r for r in results if r["status"] == "ok"]
     index = {
@@ -538,4 +576,5 @@ def main() -> int:
 
 if __name__ == "__main__":
     sys.exit(main())
+
 
